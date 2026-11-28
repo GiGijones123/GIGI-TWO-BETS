@@ -132,6 +132,19 @@ function hurtWeight(g, sum, x) {
   return { w: 0, role: '' };
 }
 
+// Spreads and totals are set so both sides are close to 50/50, and at -110 you need 52.4% to break
+// even. Even sharp bettors hit about 54-57%. So we only trust a quarter of how far our projection is
+// from the line, turn that into a chance with a normal curve, and never go above 57% (56% for totals).
+const TRUST = 0.25;
+const SPREAD_SD = { nfl: 13.5, cfb: 16, nba: 12, nhl: 2 };
+const TOTAL_SD = { nfl: 13, cfb: 16, nba: 18, nhl: 2.2 };
+function sideChance(gap, league, kind) {
+  const sd = (kind === 'total' ? TOTAL_SD : SPREAD_SD)[league] || 13.5;
+  return clamp(100 * normCdf((TRUST * gap) / sd), 50, kind === 'total' ? 56 : 57);
+}
+// Player props: a few hot games don't make a 85% bet. Pull the hit rate most of the way back toward
+// what the price already says, and cap the edge at 8 points.
+function propChance(raw, odds) { const be = breakEven(odds); return clamp(be + (raw - be) * 0.4, 45, be + 8); }
 function estimate(g, sum, nA, nH, { ignoreHurt = false } = {}) {
   const L = LG[g.league];
   const o = sum?.odds?.[0] || g.odds;
@@ -166,7 +179,7 @@ function estimate(g, sum, nA, nH, { ignoreHurt = false } = {}) {
   if (shift) { if (margin === null && hs !== null) margin = -hs; if (margin !== null) margin += shift; }
   if (margin !== null && hs !== null && g.league !== 'nhl') {
     const diff = margin + hs; // > 0 means home beats the number
-    const pct = clamp(50 + Math.abs(diff) * L.cover, 50, 66);
+    const pct = sideChance(Math.abs(diff), g.league, 'spread');
     const homeSide = diff > 0;
     const t = homeSide ? g.home : g.away;
     const line = homeSide ? hs : -hs;
@@ -175,7 +188,7 @@ function estimate(g, sum, nA, nH, { ignoreHurt = false } = {}) {
   if (o?.overUnder && nA?.ppg && nH?.ppg && nA?.oppg && nH?.oppg) {
     const proj = (nH.ppg + nA.oppg) / 2 + (nA.ppg + nH.oppg) / 2;
     const d = proj - o.overUnder;
-    picks.push({ kind: 'total', pick: `${d > 0 ? 'Over' : 'Under'} ${o.overUnder}`, est: Math.round(clamp(50 + Math.abs(d) * L.tot, 50, 64)), proj });
+    picks.push({ kind: 'total', pick: `${d > 0 ? 'Over' : 'Under'} ${o.overUnder}`, est: Math.round(sideChance(Math.abs(d), g.league, 'total')), proj });
     reasons.push(`Season scoring points to about ${proj.toFixed(1)} total points; the line is ${o.overUnder}.`);
   }
   if (nA?.ppg && nH?.ppg) {
@@ -193,7 +206,7 @@ function estimate(g, sum, nA, nH, { ignoreHurt = false } = {}) {
   if (cur && !(hurt.length && picks[0])) {
     if (hurt.length) reasons.push('Someone got hurt after this pick was made, so double-check it before betting.');
     const kind = /^(over|under)\b/i.test(cur.pick) ? 'total' : 'spread';
-    return { top: { pick: cur.pick, est: cur.est, odds: cur.odds, book: cur.book, why: cur.why, curated: true, kind }, alt: picks.filter((x) => x.kind !== kind), reasons, hurt, margin };
+    return { top: { pick: cur.pick, est: Math.min(Number(cur.est) || 52, kind === 'total' ? 56 : 57), odds: cur.odds, book: cur.book, why: cur.why, curated: true, kind }, alt: picks.filter((x) => x.kind !== kind), reasons, hurt, margin };
   }
   // After an injury, lead with the side pick so it is clear how the injury moved it.
   if (cur && hurt.length) { const sp = picks.find((x) => x.kind === 'spread'); if (sp) return { top: sp, alt: picks.filter((x) => x !== sp), reasons, hurt, margin }; }
@@ -207,7 +220,7 @@ const amOdds = (dec) => (dec >= 2 ? Math.round((dec - 1) * 100) : Math.round(-10
 const breakEven = (am) => 100 / decOdds(am);
 function gradeOf(est, odds = -110) {
   const edge = est - breakEven(odds);
-  return edge >= 6 ? 'A' : edge >= 3.5 ? 'B' : edge >= 1.5 ? 'C' : edge >= 0 ? 'D' : 'F';
+  return edge >= 5 ? 'A' : edge >= 2.5 ? 'B' : edge >= 1 ? 'C' : edge >= 0 ? 'D' : 'F';
 }
 const kindLabel = { spread: 'Side', total: 'Total', prop: 'Player prop' };
 
@@ -408,8 +421,8 @@ async function autoProps(g) {
     const oppN = (x.team.id === g.home.id ? tA : tH)?.numbers;
     const prior = await loadPlayerSeason(g.league, x.id, currentSeason(g.league) - 1);
     const rs = propReasons({ p, prior, st: best.st, line: best.line, g, sum: S.sums[g.id]?.data, team: x.team, opp, oppN, pos: x.pos });
-    const est = Math.round(clamp(best.est + rs.adj, 50, 86));
-    if (est < 62 || rs.up.length < 2) return;
+    const est = Math.round(propChance(best.est + rs.adj, PROP_ODDS));
+    if (est < breakEven(PROP_ODDS) + 1.5 || rs.up.length < 2) return;
     const name = p.bio?.name || x.name;
     const lbl = (STAT_LABEL[best.st] || best.st).toLowerCase();
     list.push({ id: `${g.id}:prop:${x.id}:${best.st}`, gameId: g.id, league: g.league, game: `${g.away.abbr} @ ${g.home.abbr}`, kind: 'prop', pick: `${name} over ${best.line} ${lbl}`, player: name, playerId: x.id, est, odds: PROP_ODDS, why: `${rs.up[0]}. This is a safer line than most apps post, so check yours; it may be higher.`, reasons: rs, auto: true });
@@ -434,7 +447,7 @@ function gamePicks(g, sum, nA, nH) {
   }
   for (const x of (S.daily?.props || []).filter((y) => y.game === gameKey(g))) {
     const bad = hurt.has(x.player) || out.has(x.player);
-    list.push({ id: `${g.id}:prop:${x.player}:${x.stat}`, gameId: g.id, league: g.league, game: label, kind: 'prop', pick: `${x.player} ${x.lean} ${x.line} ${String(x.stat).toLowerCase()}`, est: x.est, odds: x.odds || -115, why: x.why, bad });
+    list.push({ id: `${g.id}:prop:${x.player}:${x.stat}`, gameId: g.id, league: g.league, game: label, kind: 'prop', pick: `${x.player} ${x.lean} ${x.line} ${String(x.stat).toLowerCase()}`, est: Math.round(propChance(Number(x.est) || 50, x.odds || -115)), odds: x.odds || -115, why: x.why, bad });
   }
   const have = new Set(list.filter((x) => x.kind === 'prop').map((x) => x.pick.split(' ').slice(0, 2).join(' ')));
   for (const x of S.autoProps[g.id]?.list || []) if (!have.has(x.player.split(' ').slice(0, 2).join(' ')) && !hurt.has(x.player) && !out.has(x.player)) list.push(x);
@@ -1595,19 +1608,23 @@ function parlayGrade(legs) {
   const dec = legs.reduce((t, x) => t * decOdds(x.odds), 1);
   const ev = p * dec - 1;
   const worst = legs.reduce((w, x) => ('ABCDF'.indexOf(gradeOf(x.est, x.odds)) > 'ABCDF'.indexOf(w) ? gradeOf(x.est, x.odds) : w), 'A');
-  let g = ev >= 0.08 ? 'A' : ev >= 0.02 ? 'B' : ev >= -0.05 ? 'C' : ev >= -0.15 ? 'D' : 'F';
+  let g = ev >= 0.12 ? 'A' : ev >= 0.04 ? 'B' : ev >= -0.04 ? 'C' : ev >= -0.12 ? 'D' : 'F';
   const order = 'ABCDF';
   if (legs.length >= 4 && order.indexOf(g) < 2) g = order[Math.min(4, order.indexOf(g) + 1)];
   if (legs.length >= 6) g = order[Math.min(4, Math.max(order.indexOf(g), 3))];
   if (order.indexOf(worst) > order.indexOf(g) + 1) g = order[order.indexOf(worst) - 1];
+  // A long shot is never an A, even when the payout looks fair: you'd lose most of the time.
+  const cap = p < 0.08 ? 'D' : p < 0.15 ? 'C' : p < 0.3 ? 'B' : 'A';
+  if (order.indexOf(cap) > order.indexOf(g)) g = cap;
   const notes = [];
   if (legs.length === 1) notes.push('One pick is a straight bet, not a parlay. Add a second leg to build one.');
   if (legs.length >= 4) notes.push(`${legs.length} legs is a lot. Every extra leg makes it much less likely to hit.`);
   const weak = legs.filter((x) => 'DF'.includes(gradeOf(x.est, x.odds)));
   if (weak.length) notes.push(`Weakest leg${weak.length > 1 ? 's' : ''}: ${weak.map((x) => x.pick).join(', ')}. Dropping ${weak.length > 1 ? 'them' : 'it'} would raise the grade.`);
+  if (legs.length > 1 && p < 0.3) notes.push(`Hits about 1 in ${Math.max(2, Math.round(1 / Math.max(p, 0.001)))} times. Even good parlays lose most of the time, so bet small.`);
   if (sameGame) notes.push('Two legs from the same game often move together, so the real chance can differ from this estimate.');
   if (!notes.length && legs.length >= 2) notes.push('Every leg grades well on its own. Keep the stake small anyway, parlays swing hard.');
-  return { grade: g, chance: p * 100, dec, am: amOdds(dec), ev, notes };
+  return { grade: g, chance: p * 100, dec, am: amOdds(dec), ev, need: 100 / dec, notes };
 }
 
 // Work out the picks for every game today (and live ones), so bets and the builder can use them.
@@ -1645,7 +1662,7 @@ function drawBuilderPicks() {
   const el = $('#bPicks');
   if (!el) return;
   const f = S.bFilter || 'all';
-  const all = Object.values(S.pickLists).flat().filter((p) => !p.bad && (f === 'all' || (f === 'props' ? p.kind === 'prop' : p.league === f)) && S.games.some((g) => g.id === p.gameId && g.state === 'pre'));
+  const all = Object.values(S.pickLists).flat().filter((p) => !p.bad && gradeOf(p.est, p.odds) !== 'F' && (f === 'all' || (f === 'props' ? p.kind === 'prop' : p.league === f)) && S.games.some((g) => g.id === p.gameId && g.state === 'pre'));
   all.sort((a, b) => (b.est - breakEven(b.odds)) - (a.est - breakEven(a.odds)));
   const inSlip = new Set(S.slip.map((x) => x.id));
   el.innerHTML = all.length ? `<div class="blist">${all.map((p) => { const gr = gradeOf(p.est, p.odds); const why = reasonsHTML(p.reasons); return `<div class="bitem"><button class="bpick ${inSlip.has(p.id) ? 'on' : ''}" data-addleg="${esc(p.id)}"><span class="grade g${gr}">${gr}</span><span class="bp"><b>${esc(p.pick)}</b><small>${esc(LG[p.league].label)} · ${esc(p.game)} · ${esc(kindLabel[p.kind])}${p.auto ? ' (safe line)' : ''} · ${p.est}% · ${esc(ml(p.odds))}</small></span><span class="plus">${inSlip.has(p.id) ? '✓' : '+'}</span></button>${why ? `<details class="bwhy"><summary>Why it could hit</summary>${why}</details>` : p.why ? `<details class="bwhy"><summary>Why</summary><p class="pw">${esc(p.why)}</p></details>` : ''}</div>`; }).join('')}</div>` : '<div class="empty">No picks for upcoming games right now. Check back closer to game time.</div>';
@@ -1660,12 +1677,12 @@ function drawSlip() {
   const stake = Number(store.get('slipStake', 0)) || (unit ? Math.max(1, Math.round(unit * (legs.length > 1 ? 0.5 : 1) * 100) / 100) : 5);
   if (!legs.length) { el.innerHTML = `<div class="slip empty-slip"><b>Your parlay is empty</b><span>Tap + on a pick below, or let us start one.</span><button class="pri" data-autobuild>⚡ Build one for me</button></div>`; return; }
   el.innerHTML = `<div class="slip">
-    <div class="slipgrade"><span class="grade big g${pg.grade}">${pg.grade}</span><div><b>${legs.length === 1 ? 'Straight bet' : `${legs.length}-leg parlay`} · ${esc(ml(pg.am))}</b><small>About ${pg.chance < 1 ? '<1' : Math.round(pg.chance)}% chance to hit (estimate)</small></div></div>
+    <div class="slipgrade"><span class="grade big g${pg.grade}">${pg.grade}</span><div><b>${legs.length === 1 ? 'Straight bet' : `${legs.length}-leg parlay`} · ${esc(ml(pg.am))}</b><small>About ${pg.chance < 1 ? '<1' : Math.round(pg.chance)}% to hit (estimate) · needs ${pg.need < 1 ? '<1' : r1(pg.need)}% to break even</small></div></div>
     <div class="legs">${legs.map((x) => { const gr = gradeOf(x.est, x.odds); const live = Object.values(S.pickLists).flat().find((y) => y.id === x.id); const why = reasonsHTML(live?.reasons || x.reasons, { max: 3 }); return `<div class="leg"><span class="grade g${gr}">${gr}</span><div><b>${esc(x.pick)}</b><small>${esc(x.game)} · ${x.est}% · ${esc(ml(x.odds))}</small>${why ? `<details class="bwhy"><summary>Why it could hit</summary>${why}</details>` : ''}</div><button class="ghost x" data-addleg="${esc(x.id)}" aria-label="Remove">✕</button></div>`; }).join('')}</div>
     <ul class="tips">${pg.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
     <form id="slipForm" class="slipbet"><label class="appsel">App<select name="app">${['DraftKings', 'FanDuel', 'PrizePicks', 'Other'].map((a) => `<option ${store.get('lastApp', 'DraftKings') === a ? 'selected' : ''}>${a}</option>`).join('')}</select></label><label>Bet ($)<input name="stake" inputmode="decimal" value="${stake}"></label><div class="pays">Pays <b>${usd(stake * pg.dec)}</b>${unit ? `<small>${(stake / unit).toFixed(2).replace(/\.?0+$/, '')} units</small>` : ''}</div><button class="pri" type="submit">Save to My bets</button></form>
     <div class="ckbtns"><button data-shareslip>🔗 Share</button><button data-autobuild>⚡ Rebuild</button><button data-clearslip>Clear</button></div>
-    <p class="est">Grades and chances are estimates from ESPN numbers, not sure things.</p></div>`;
+    <p class="est">Grades compare our chance to what the odds need. Spreads and totals are close to 50/50 by design, so 54-57% is a strong pick. Lines come from ESPN's odds feed and move; check your app's line first.</p></div>`;
 }
 
 function autoBuild() {
