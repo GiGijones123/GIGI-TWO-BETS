@@ -1476,7 +1476,7 @@ function drawBets() {
       const row = (b) => `
       <div class="betrow"><div><button class="ds dsbtn" data-openbet="${esc(b.id)}">${esc(b.desc)} <span class="open">›</span></button>${b.status === 'pending' ? `<div class="lc" data-lc="${esc(b.id)}">${liveChanceText(b)}</div>` : ''}<div class="mt">${esc(b.date)} · ${esc(b.app)} · ${esc(b.sport)} · ${b.odds ? esc(ml(Number(b.odds))) + ' · ' : ''}$${esc(b.stake)}</div>
         <div style="display:flex;gap:6px;margin-top:6px"><select data-status="${esc(b.id)}" aria-label="Result">${['pending', 'won', 'lost', 'push', 'cashout'].map((s) => `<option value="${s}" ${b.status === s ? 'selected' : ''}>${s === 'cashout' ? 'Cashed out' : s[0].toUpperCase() + s.slice(1)}</option>`).join('')}</select><button class="ghost" style="min-height:36px;padding:4px 8px" data-del="${esc(b.id)}">Delete</button></div></div>
-        <div class="pl ${profit(b) > 0 ? 'pos' : profit(b) < 0 ? 'neg' : ''}">${b.status === 'pending' ? '<span class="tag">Open</span>' : money(profit(b))}</div></div>`;
+        <div class="pl ${profit(b) > 0 ? 'pos' : profit(b) < 0 ? 'neg' : ''}">${b.status === 'pending' ? '<span class="tag">Open</span>' : `<span class="res r-${esc(b.status)}">${{ won: 'Won ✓', lost: 'Lost ✕', push: 'Push', cashout: 'Cashed out' }[b.status] || esc(b.status)}</span>${money(profit(b))}`}</div></div>`;
       const sorted = S.bets.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
       const open = sorted.filter((b) => b.status === 'pending');
       const done = sorted.filter((b) => b.status !== 'pending');
@@ -1502,7 +1502,7 @@ function drawBets() {
       <button class="pri wide" type="submit">Save bet</button>
     </form>
     </div>
-    ${done.length ? `<h2>Settled <span class="count">${done.length}</span></h2><div style="display:grid;gap:8px">${done.map(row).join('')}</div>` : ''}
+    ${done.length ? `<h2>Past bets <span class="count">${done.length}</span></h2><div style="display:grid;gap:8px">${done.map(row).join('')}</div>` : ''}
     <div class="note" style="margin-top:14px">${S.betsMode === 'cloud' ? '☁️ Saved to your account, so you see the same bets on any phone.' : '📱 Saved on this phone.'}</div>
     ${S.betsMode === 'cloud' && localCount ? `<button style="margin-top:8px" data-migrate>Move ${localCount} bets from this phone to the cloud</button>` : ''}`;
     })()}`;
@@ -1815,7 +1815,7 @@ function betLegs(b) {
   return body.split(';').map((t) => ({ pick: t.trim() })).filter((x) => x.pick);
 }
 function findLegGame(leg) {
-  if (leg.gameId) { const g = S.games.find((x) => x.id === leg.gameId); if (g) return g; }
+  if (leg.gameId) { const g = S.games.find((x) => x.id === leg.gameId) || S.sums[leg.gameId]?.data?.game; return g || null; }
   const t = String(leg.pick).toLowerCase();
   return S.games.find((g) => [g.home, g.away].some((tm) => [tm.abbr, tm.name].some((n) => n && new RegExp(`\\b${n.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(t)))) || null;
 }
@@ -1844,7 +1844,7 @@ function legChance(leg, g) {
   if (tot) {
     const line = parseFloat(tot[2]); const sum = a + h;
     const over = /over/i.test(tot[1]);
-    if (f <= 0) return sum === line ? 0.5 : (over ? sum > line : sum < line) ? 1 : 0;
+    if (f <= 0) return sum === line ? 1 : (over ? sum > line : sum < line) ? 1 : 0;
     const full = g.odds?.overUnder || line;
     const mu = sum + full * f;
     const pOver = normCdf((mu - line) / (sdT * Math.sqrt(f)));
@@ -1858,7 +1858,7 @@ function legChance(leg, g) {
     if (isHome || isAway) {
       const line = /^[+-]/.test(sp[2]) ? parseFloat(sp[2]) : 0;
       const cur = isHome ? h - a : a - h;
-      if (f <= 0) return cur + line === 0 ? 0.5 : cur + line > 0 ? 1 : 0;
+      if (f <= 0) return cur + line === 0 ? 1 : cur + line > 0 ? 1 : 0;
       const hs = homeSpread(g, g.odds);
       const exp = hs === null ? -line : isHome ? -hs : hs; // expected full-game margin for this team
       const mu = cur + exp * f + line;
@@ -1902,6 +1902,58 @@ function legStatus(leg, g) {
   }
   return { cls: 'wait', text: g.state === 'in' ? 'Game is live' : 'Game over' };
 }
+
+// ---------- auto-settle: when every game in a bet is over, mark it won, lost or push ----------
+// Sides and totals are settled from the final score. Player props can't be read from the score,
+// so a bet with a prop stays open until it's marked by hand (unless another leg already lost).
+const DAY = 864e5;
+async function legFinal(leg, b) {
+  let g = findLegGame(leg);
+  // a game that's no longer on the scoreboard: fetch its final once in a while
+  const stale = g && g.state !== 'post' && Date.now() - new Date(g.date) > 3.5 * 3600e3;
+  if (leg.gameId && leg.league && (!g || stale)) {
+    const c = S.sums[leg.gameId];
+    if (!c || Date.now() - c.at > 5 * 60e3) await loadSum(leg.league, leg.gameId, 0).catch(() => null);
+    g = S.games.find((x) => x.id === leg.gameId) || S.sums[leg.gameId]?.data?.game || g;
+  }
+  if (!g || g.state !== 'post') return null;
+  // a leg matched by team name only: the game must be from around the bet's date
+  if (!leg.gameId && b.date) { const d = new Date(g.date) - new Date(b.date + 'T00:00:00'); if (d < -DAY || d > 3 * DAY) return null; }
+  const st = legStatus(leg, g);
+  return { win: 'won', lose: 'lost', push: 'push' }[st?.cls] || null;
+}
+let settling = false;
+async function autoSettle() {
+  if (settling) return 0;
+  settling = true;
+  const done = [];
+  try {
+    for (const b of (S.bets || []).filter((x) => x.status === 'pending')) {
+      const legs = betLegs(b);
+      if (!legs.length) continue;
+      const res = [];
+      for (const l of legs) res.push(await legFinal(l, b));
+      let status = null;
+      if (res.includes('lost')) status = 'lost';
+      else if (res.every(Boolean)) status = res.every((r) => r === 'push') ? 'push' : 'won';
+      if (!status) continue;
+      const nb = { ...b, status, auto: true, settled: new Date().toISOString(), legs: legs.map((l, i) => (res[i] ? { ...l, result: res[i] } : l)) };
+      if (status === 'won' && legs.length > 1 && res.includes('push') && legs.every((l, i) => res[i] === 'push' || l.odds)) {
+        // a pushed leg drops out, so the payout shrinks to the legs that won
+        const dec = legs.reduce((m, l, i) => (res[i] === 'won' ? m * decOdds(l.odds) : m), 1);
+        nb.payout = Math.round((Number(b.stake) || 0) * dec * 100) / 100;
+        nb.odds = amOdds(dec);
+      }
+      done.push(nb);
+    }
+    if (done.length) {
+      await Bets.put(done);
+      const w = done.filter((x) => x.status === 'won').length, l = done.filter((x) => x.status === 'lost').length;
+      toast(done.length === 1 ? `Bet settled: ${done[0].status === 'won' ? 'won ✓' : done[0].status === 'lost' ? 'lost' : 'push'}` : `${done.length} bets settled: ${w} won, ${l} lost`);
+    }
+  } finally { settling = false; }
+  return done.length;
+}
 // Fill in game, grade and chance for every open bet, so the % shows without opening it.
 let fillingAll = false;
 async function fillAllOpen() {
@@ -1909,7 +1961,10 @@ async function fillAllOpen() {
   fillingAll = true;
   try {
     for (const b of (S.bets || []).filter((x) => x.status === 'pending')) await fillLegs(b).catch(() => false);
+    const n = await autoSettle().catch(() => 0);
     const r = route().name;
+    if (n && r === 'bets') drawBets();
+    if (n && $('#sheet').open && $('#sheet')._bet) openBet($('#sheet')._bet, true);
     if (r === 'games') renderGamesBody();
     else if (r === 'bets') for (const el of $$('[data-lc]')) { const b = S.bets.find((x) => x.id === el.dataset.lc); if (b) el.innerHTML = liveChanceText(b); }
   } finally { fillingAll = false; }
@@ -2435,6 +2490,7 @@ window.addEventListener('hashchange', render);
 (async () => {
   render();
   swReg();
+  setInterval(() => { if (document.visibilityState === 'visible' && S.bets?.some((b) => b.status === 'pending')) fillAllOpen(); }, 120e3);
   Bets.load().then(() => { if (route().name === 'games') renderGamesBody(); fillAllOpen(); }).catch((e) => console.warn('open bets strip', e));
   await loadDaily();
   if (route().name === 'games' && !$('.rptcard')) $('#view').insertAdjacentHTML('afterbegin', reportCard());

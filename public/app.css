@@ -722,3 +722,7 @@ dialog#sheet .sheet { border-radius: 22px 22px 0 0; }
 .nimg { aspect-ratio: 16/9; display: grid; place-items: center; background: radial-gradient(circle at 30% 20%, #ffffff14, transparent 60%), var(--s2); }
 .nimg img { width: 34%; max-width: 140px; aspect-ratio: 1; object-fit: contain; background: none; }
 .nimg-nfl { background-color: #13294b; } .nimg-nba { background-color: #1d428a; } .nimg-cfb { background-color: #3a2a12; } .nimg-nhl { background-color: #1f2530; }
+.betrow .pl .res { display: block; width: max-content; margin: 0 0 4px auto; font: 800 12px/1 var(--head); padding: 5px 9px; border-radius: 99px; letter-spacing: .02em; }
+.res.r-won { background: color-mix(in srgb, var(--win) 18%, transparent); color: var(--win); }
+.res.r-lost { background: color-mix(in srgb, var(--loss) 18%, transparent); color: var(--loss); }
+.res.r-push, .res.r-cashout { background: var(--s3); color: var(--mute); }
