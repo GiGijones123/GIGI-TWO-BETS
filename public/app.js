@@ -1980,16 +1980,18 @@ async function renderNews() {
     try { S.news = { at: Date.now(), list: (await api('/api/news?leagues=nfl,nba,cfb,nhl')).articles }; } catch { S.news = { at: 0, list: [] }; }
   }
   if (route().name !== 'news') return;
-  const ours = (S.daily && !S.daily.stale ? S.daily.news || [] : []).map((n) => ({ league: n.league, head: n.head, body: n.body, url: n.url, src: n.src }));
+  const ours = (S.daily && !S.daily.stale ? S.daily.news || [] : []).map((n) => ({ league: n.league, head: n.head, body: n.body, url: n.url, src: n.src, img: n.img || '' }));
   const lk = (n) => { const x = String(n.league || '').toUpperCase(); return x.startsWith('NFL') ? 'nfl' : x.startsWith('NBA') ? 'nba' : x.startsWith('NHL') ? 'nhl' : /^(CFB|COLLEGE)/.test(x) ? 'cfb' : ''; };
   const seen = new Set();
-  const all = [...ours, ...S.news.list].filter((n) => lk(n) && !seen.has(n.head) && seen.add(n.head));
+  const all0 = [...S.news.list, ...ours].filter((n) => lk(n) && !seen.has(lk(n) + n.head) && seen.add(lk(n) + n.head));
+  const all = [...all0.filter((n) => n.img), ...all0.filter((n) => !n.img)];
+  const LOGO = { nfl: 'nfl', nba: 'nba', cfb: 'ncaa', nhl: 'nhl' };
   const f = S.newsFilter || 'all';
   const list = all.filter((n) => f === 'all' || lk(n) === f);
   const chips = `<div class="chips" role="group" aria-label="League">${['all', 'nfl', 'nba', 'cfb', 'nhl'].map((k) => `<button data-newsf="${k}" aria-pressed="${f === k}">${k === 'all' ? 'All' : LG[k].label}</button>`).join('')}</div>`;
   $('#newsBody').innerHTML = chips + (list.length ? `<div class="news">${list.map((n, i) => `
     <a class="story ${i === 0 ? 'lead' : ''}" href="${esc(n.url || '#')}" target="_blank" rel="noopener">
-      ${n.img ? `<img src="${esc(n.img)}" alt="" loading="lazy">` : ''}
+      ${n.img ? `<img src="${esc(n.img)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;nimg&quot;><img src=&quot;https://a.espncdn.com/i/teamlogos/leagues/500/${LOGO[lk(n)]}.png&quot; alt=&quot;&quot;></div>'">` : `<div class="nimg nimg-${lk(n)}"><img src="https://a.espncdn.com/i/teamlogos/leagues/500/${LOGO[lk(n)]}.png" alt="" loading="lazy" onerror="this.remove()"></div>`}
       <div class="in"><span class="k">${esc(n.league)}${n.date ? ' · ' + esc(fmtDay(n.date)) : ''}${n.src ? ' · ' + esc(n.src) : ''}</span><h3>${esc(n.head)}</h3>${n.body ? `<p>${esc(n.body)}</p>` : ''}</div>
     </a>`).join('')}</div>` : '<div class="empty">No headlines right now.</div>');
 }
@@ -2436,5 +2438,6 @@ window.addEventListener('hashchange', render);
   Bets.load().then(() => { if (route().name === 'games') renderGamesBody(); fillAllOpen(); }).catch((e) => console.warn('open bets strip', e));
   await loadDaily();
   if (route().name === 'games' && !$('.rptcard')) $('#view').insertAdjacentHTML('afterbegin', reportCard());
+  if (route().name === 'news') renderNews();
   loadScoreboard();
 })();

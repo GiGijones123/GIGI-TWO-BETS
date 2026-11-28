@@ -719,3 +719,6 @@ dialog#sheet .sheet { border-radius: 22px 22px 0 0; }
 .verd .kpis b { color: var(--ink); }
 .empty-slip { border-style: dashed !important; border-color: var(--line) !important; background: var(--s1) !important; }
 .pslides { overflow-y: hidden; transition: height .25s var(--ease); }
+.nimg { aspect-ratio: 16/9; display: grid; place-items: center; background: radial-gradient(circle at 30% 20%, #ffffff14, transparent 60%), var(--s2); }
+.nimg img { width: 34%; max-width: 140px; aspect-ratio: 1; object-fit: contain; background: none; }
+.nimg-nfl { background-color: #13294b; } .nimg-nba { background-color: #1d428a; } .nimg-cfb { background-color: #3a2a12; } .nimg-nhl { background-color: #1f2530; }

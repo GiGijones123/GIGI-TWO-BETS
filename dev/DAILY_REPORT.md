@@ -67,7 +67,7 @@ picks that make money over time, not exciting ones.
   "games": [{ "key": "NBA:BOS@NY", "id": "bos-ny", "note": "One line of context", "books": [{ "book": "DraftKings", "spread": "NY -3.5", "ml": "NY -160 / BOS +135", "total": "221.5" }] }],
   "picks": [{ "game": "NBA:BOS@NY", "pick": "Knicks -3.5", "est": 55, "odds": -110, "book": "DraftKings", "why": "One or two sentences" }],
   "props": [{ "game": "NBA:BOS@NY", "player": "Jalen Brunson", "lean": "over", "line": 26.5, "stat": "points", "est": 58, "odds": -115, "why": "Short reason" }],
-  "news": [{ "league": "NBA", "head": "Headline", "body": "One or two sentences", "url": "https://...", "src": "ESPN" }],
+  "news": [{ "league": "NBA", "head": "Headline", "body": "One or two sentences", "url": "https://...", "src": "ESPN", "img": "https://... (the story's main picture, from its og:image tag)" }],
   "players": { "Jalen Brunson": { "why": "One line on form or matchup" } }
 }
 ```
@@ -75,4 +75,4 @@ picks that make money over time, not exciting ones.
 Game keys are `LEAGUE:AWAY@HOME` with ESPN team abbreviations. League is `NFL`, `NBA`, `NHL`, or
 `COLLEGE` for college football (for example `COLLEGE:MICH@OSU`, `NFL:KC@BUF`, `NBA:LAL@GS`).
 `picks` holds the best side or total per game shown on game pages; `report.picks` is the short list
-of the day's best bets. Keep 6 to 10 `news` items with real links.
+of the day's best bets. Keep 6 to 10 `news` items with real links. Give each one an `img`: the story page's main picture (its `og:image`). If a story has none, leave `img` empty and the site shows the league logo.
