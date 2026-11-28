@@ -193,11 +193,11 @@ function estimate(g, sum, nA, nH, { ignoreHurt = false } = {}) {
   if (cur && !(hurt.length && picks[0])) {
     if (hurt.length) reasons.push('Someone got hurt after this pick was made, so double-check it before betting.');
     const kind = /^(over|under)\b/i.test(cur.pick) ? 'total' : 'spread';
-    return { top: { pick: cur.pick, est: cur.est, odds: cur.odds, book: cur.book, why: cur.why, curated: true, kind }, alt: picks.filter((x) => x.kind !== kind), reasons, hurt };
+    return { top: { pick: cur.pick, est: cur.est, odds: cur.odds, book: cur.book, why: cur.why, curated: true, kind }, alt: picks.filter((x) => x.kind !== kind), reasons, hurt, margin };
   }
   // After an injury, lead with the side pick so it is clear how the injury moved it.
-  if (cur && hurt.length) { const sp = picks.find((x) => x.kind === 'spread'); if (sp) return { top: sp, alt: picks.filter((x) => x !== sp), reasons, hurt }; }
-  return { top: picks[0] || null, alt: picks.slice(1), reasons, hurt };
+  if (cur && hurt.length) { const sp = picks.find((x) => x.kind === 'spread'); if (sp) return { top: sp, alt: picks.filter((x) => x !== sp), reasons, hurt, margin }; }
+  return { top: picks[0] || null, alt: picks.slice(1), reasons, hurt, margin };
 }
 
 // ---------- grades + parlay math ----------
@@ -236,6 +236,153 @@ function propFromLog(p, stats) {
   }
   return best;
 }
+
+// ---------- WHY A PICK COULD HIT ----------
+// Every reason here comes from real numbers the site reads from ESPN: game logs, splits, team
+// scoring and defense ranks, the spread and injuries. Nothing is made up; thin data is said out loud.
+const STAT_WORD = { passingYards: 'passing yards', rushingYards: 'rushing yards', receivingYards: 'receiving yards', receptions: 'catches', points: 'points', rebounds: 'rebounds', assists: 'assists', threePointFieldGoalsMade: 'threes' };
+const VOL_STAT = { receivingYards: ['receivingTargets', 'targets'], receptions: ['receivingTargets', 'targets'], rushingYards: ['rushingAttempts', 'carries'], passingYards: ['passingAttempts', 'pass attempts'], points: ['fieldGoalsAttempted', 'shots'], rebounds: ['minutes', 'minutes'], assists: ['minutes', 'minutes'], threePointFieldGoalsMade: ['threePointFieldGoalsAttempted', 'three-point tries'] };
+const avgOf = (a) => (a.length ? a.reduce((t, x) => t + x, 0) / a.length : null);
+const r1 = (v) => Math.round(v * 10) / 10;
+const ordn = (n) => { const t = ['th', 'st', 'nd', 'rd']; const v = n % 100; return n + (t[(v - 20) % 10] || t[v] || t[0]); };
+const leagueName = (lg) => ({ nfl: 'NFL', nba: 'NBA', cfb: 'college football', nhl: 'NHL' }[lg] || '');
+function statVals(games, st) { return (games || []).map((x) => ({ v: x.stats?.[st], g: x })).filter((x) => x.v !== null && x.v !== undefined && !Number.isNaN(x.v)); }
+// How a defense ranks for points allowed: "9th most" or "4th fewest".
+function defenseRank(n) {
+  if (!n?.oppg || !n.oppgRank || !n.teams) return null;
+  const most = n.teams - n.oppgRank + 1;
+  return { oppg: r1(n.oppg), most, fewest: n.oppgRank, soft: most <= Math.ceil(n.teams / 3), tough: n.oppgRank <= Math.ceil(n.teams / 3) };
+}
+function teamLineOf(g, sum, team) {
+  const hs = homeSpread(g, sum?.odds?.[0] || g.odds);
+  if (hs === null || hs === undefined) return null;
+  return team.id === g.home.id ? hs : -hs;
+}
+// Player prop: last 5, home/away, vs this team, trend, volume, defense, game script, teammates out.
+function propReasons({ p, prior, st, line, g, sum, team, opp, oppN, pos }) {
+  const up = []; const down = []; const note = [];
+  let adj = 0;
+  const word = STAT_WORD[st] || st;
+  const all = statVals(p?.log?.games, st);
+  const l5 = all.slice(0, 5).map((x) => x.v);
+  const l10 = all.slice(0, 10).map((x) => x.v);
+  const isHome = team.id === g.home.id;
+  if (l5.length) {
+    const h = l5.filter((v) => v > line).length;
+    (h / l5.length >= 0.6 ? up : down).push(`Over ${line} in ${h} of his last ${l5.length} games, averaging ${r1(avgOf(l5))} ${word}`);
+  }
+  const side = all.filter((x) => (isHome ? x.g.atVs !== '@' : x.g.atVs === '@')).map((x) => x.v);
+  if (side.length >= 2) {
+    const h = side.filter((v) => v > line).length; const r = h / side.length;
+    const txt = `Over in ${h} of ${side.length} ${isHome ? 'home' : 'road'} games this season, averaging ${r1(avgOf(side))}`;
+    if (r >= 0.6) { up.push(txt); adj += 1; } else if (r <= 0.4) { down.push(txt); adj -= 2; } else note.push(txt);
+  }
+  const vs = [...all, ...statVals(prior?.log?.games, st)].filter((x) => x.g.opp && x.g.opp === opp.abbr).map((x) => x.v);
+  if (vs.length) {
+    const h = vs.filter((v) => v > line).length;
+    const txt = `Over in ${h} of ${vs.length} game${vs.length === 1 ? '' : 's'} vs ${opp.abbr} (last two seasons), averaging ${r1(avgOf(vs))}`;
+    if (h / vs.length >= 0.6) up.push(txt); else if (h / vs.length <= 0.4) down.push(txt); else note.push(txt);
+  }
+  if (l10.length >= 6) {
+    const a3 = avgOf(l10.slice(0, 3)); const a10 = avgOf(l10);
+    if (a3 > a10 * 1.15) { up.push(`Trending up: ${r1(a3)} a game over his last 3, vs ${r1(a10)} over his last ${l10.length}`); adj += 1; }
+    else if (a3 < a10 * 0.85) { down.push(`Cooling off: ${r1(a3)} a game over his last 3, vs ${r1(a10)} over his last ${l10.length}`); adj -= 2; }
+  }
+  const [vk, vw] = VOL_STAT[st] || [];
+  const vol = vk ? statVals(p?.log?.games, vk).map((x) => x.v) : [];
+  if (vol.length >= 3) {
+    const v3 = avgOf(vol.slice(0, 3)); const vAll = avgOf(vol);
+    const txt = `Getting ${r1(v3)} ${vw} a game over his last 3${vol.length > 3 ? ` (season ${r1(vAll)})` : ''}`;
+    if (v3 >= vAll * 1.1) { up.push(`Volume is up: ${txt.charAt(0).toLowerCase() + txt.slice(1)}`); adj += 1; } else if (v3 < vAll * 0.85) { down.push(`Less work lately: ${txt.charAt(0).toLowerCase() + txt.slice(1)}`); adj -= 1; } else note.push(txt);
+  }
+  const d = defenseRank(oppN);
+  if (d?.soft) { up.push(`${opp.name} give up ${d.oppg} points a game, ${ordn(d.most)} most in the ${leagueName(g.league)}`); adj += 2; }
+  else if (d?.tough) { down.push(`${opp.name} allow only ${d.oppg} points a game, ${ordn(d.fewest)} fewest in the ${leagueName(g.league)}`); adj -= 2; }
+  const tl = teamLineOf(g, sum, team);
+  if (tl !== null) {
+    const fav = tl < 0; const by = Math.abs(tl);
+    if (g.league === 'nba') { if (by >= 11) { down.push(`Possible blowout (${team.abbr} ${sgn(tl)}): starters can sit the 4th quarter`); adj -= 2; } }
+    else if (pos === 'RB' && /rushing/.test(st)) {
+      if (fav && by >= 3) { up.push(`${team.name} are ${by}-point favorites, so they should lean on the run late`); adj += 2; }
+      else if (!fav && by >= 7) { down.push(`${team.name} are ${by}-point underdogs and may have to pass more`); adj -= 2; }
+    } else if (/receiv|receptions|passing/.test(st)) {
+      if (!fav && by >= 3) { up.push(`${team.name} are ${by}-point underdogs, so they'll likely throw more to keep up`); adj += 1; }
+      else if (fav && by >= 10 && pos === 'QB') { down.push(`${team.name} are big favorites and may not need to throw late`); adj -= 1; }
+    }
+  }
+  const group = pos === 'NBA' ? /./ : pos === 'RB' ? /^(RB|HB)$/ : /^(WR|TE)$/;
+  const outs = (sum?.injuries?.[team.id] || []).filter((i) => /out|injured reserve|\bir\b|doubt/i.test(i.status) && i.name !== p?.bio?.name && group.test(i.pos || ''));
+  if (outs.length && pos !== 'QB') { up.push(`With ${outs.slice(0, 2).map((i) => i.name).join(' and ')} out, more ${pos === 'NBA' ? 'shots' : 'touches'} could go his way`); adj += 1; }
+  if (all.length < 5) note.push(`Only ${all.length} game${all.length === 1 ? '' : 's'} this season, so this is a small sample`);
+  return { up, down, note, adj };
+}
+// Side or total: our projection vs the line, ESPN's model, scoring, defense, form, injuries.
+function gameReasons(pk, g, sum, nA, nH, e) {
+  const up = []; const down = []; const note = [];
+  const o = sum?.odds?.[0] || g.odds;
+  const lf = (tid) => { const l = sum?.lastFive?.[tid] || []; const w = l.filter((x) => x.result === 'W').length; return l.length ? { w, n: l.length } : null; };
+  const outs = (tid) => (sum?.injuries?.[tid] || []).filter((i) => /out|injured reserve|\bir\b|doubt|susp/i.test(i.status));
+  const teams = nA?.teams || nH?.teams;
+  const third = teams ? Math.ceil(teams / 3) : 0;
+  if (pk.kind === 'total') {
+    const over = /^over/i.test(pk.pick);
+    const line = o?.overUnder;
+    if (nA?.ppg && nH?.ppg && nA?.oppg && nH?.oppg && line) {
+      const proj = (nH.ppg + nA.oppg) / 2 + (nA.ppg + nH.oppg) / 2;
+      const gap = r1(Math.abs(proj - line));
+      ((proj > line) === over ? up : down).push(`Both teams' season numbers point to about ${r1(proj)} points, ${gap} ${proj > line ? 'over' : 'under'} the ${line} line`);
+    }
+    for (const [t, n] of [[g.away, nA], [g.home, nH]]) {
+      if (!n?.ppg || !third) continue;
+      if (n.ppgRank && n.ppgRank <= third) (over ? up : down).push(`${t.name} score ${r1(n.ppg)} a game, ${ordn(n.ppgRank)} in the ${leagueName(g.league)}`);
+      const d = defenseRank(n);
+      if (d?.soft) (over ? up : down).push(`${t.name} give up ${d.oppg} a game, ${ordn(d.most)} most`);
+      if (d?.tough) (over ? down : up).push(`${t.name} allow only ${d.oppg} a game, ${ordn(d.fewest)} fewest`);
+    }
+    const keyOut = [...outs(g.away.id), ...outs(g.home.id)].filter((i) => g.league === 'nba' || /^(QB|RB|WR|TE)$/.test(i.pos || ''));
+    if (keyOut.length) (over ? down : up).push(`Scorers missing: ${keyOut.slice(0, 3).map((i) => `${i.name}${i.pos ? ` (${i.pos})` : ''}`).join(', ')}`);
+    if (/rain|snow|wind/i.test(g.weather || '')) (over ? down : up).push(`Weather: ${g.weather}. Bad weather usually means fewer points`);
+  } else {
+    const ab = pk.pick.split(' ')[0];
+    const t = g.home.abbr === ab ? g.home : g.away; const op = t === g.home ? g.away : g.home;
+    const nT = t === g.home ? nH : nA; const nO = t === g.home ? nA : nH;
+    const lineV = parseFloat(pk.pick.split(' ')[1]) || 0;
+    if (e?.margin !== null && e?.margin !== undefined) {
+      const proj = t === g.home ? e.margin : -e.margin;
+      const cush = r1(proj + lineV);
+      (cush > 0 ? up : down).push(proj >= 0 ? `Our numbers have ${t.abbr} winning by about ${r1(proj)}; at ${sgn(lineV)} that's ${Math.abs(cush)} points of ${cush > 0 ? 'cushion' : 'shortfall'}` : `Our numbers have ${t.abbr} losing by only about ${r1(-proj)}, and ${sgn(lineV)} covers that with ${cush} to spare`);
+    }
+    let pH = sum?.predictor?.home;
+    if (pH !== null && pH !== undefined) { pH = pH > 1 ? pH / 100 : pH; const pT = t === g.home ? pH : 1 - pH; if (pT >= 0.55) up.push(`ESPN's model gives ${t.name} a ${Math.round(pT * 100)}% chance to win`); else if (lineV < 0) down.push(`ESPN's model only gives ${t.name} ${Math.round(pT * 100)}% to win`); else note.push(`ESPN's model gives ${t.name} ${Math.round(pT * 100)}% to win outright`); }
+    if (nT?.ppg && nT?.oppg && nO?.ppg && nO?.oppg) note.push(`Points per game, scored minus allowed: ${t.abbr} ${sgn(r1(nT.ppg - nT.oppg))}, ${op.abbr} ${sgn(r1(nO.ppg - nO.oppg))}`);
+    if (nT?.ppgRank && third && nT.ppgRank <= third) up.push(`${t.name} score ${r1(nT.ppg)} a game, ${ordn(nT.ppgRank)} in the ${leagueName(g.league)}`);
+    const dT = defenseRank(nT); const dO = defenseRank(nO);
+    if (dT?.tough) up.push(`${t.name}' defense allows only ${dT.oppg} a game, ${ordn(dT.fewest)} fewest`);
+    if (dO?.soft) up.push(`${op.name} give up ${dO.oppg} a game, ${ordn(dO.most)} most`);
+    if (nO?.ppgRank && third && nO.ppgRank <= third) down.push(`${op.name} can score too: ${r1(nO.ppg)} a game, ${ordn(nO.ppgRank)} in the ${leagueName(g.league)}`);
+    const fT = lf(t.id); const fO = lf(op.id);
+    if (fT && fT.w >= 4) up.push(`${t.name} won ${fT.w} of their last ${fT.n}`); else if (fT && fT.w <= 1) down.push(`${t.name} won just ${fT.w} of their last ${fT.n}`);
+    if (fO && fO.w <= 1) up.push(`${op.name} won just ${fO.w} of their last ${fO.n}`);
+    if (t === g.home) note.push(`${t.name} are at home`);
+    const oO = outs(op.id); const oT = outs(t.id);
+    if (oO.length) up.push(`${op.abbr} missing ${oO.length}: ${oO.slice(0, 3).map((i) => i.name).join(', ')}`);
+    if (oT.length >= 2) down.push(`${t.abbr} missing ${oT.length}: ${oT.slice(0, 3).map((i) => i.name).join(', ')}`);
+  }
+  if (!nA?.ppg || !nH?.ppg) note.push("Season numbers aren't in yet, so this leans on the line and ESPN's model");
+  return { up, down, note };
+}
+function reasonsHTML(r, { max = 4 } = {}) {
+  if (!r || (!r.up?.length && !r.down?.length && !r.note?.length)) return '';
+  const li = (cls, ic, t) => `<li class="${cls}"><span>${ic}</span>${esc(t)}</li>`;
+  return `<ul class="whyl">${(r.up || []).slice(0, max).map((t) => li('up', '✅', t)).join('')}${(r.note || []).slice(0, 2).map((t) => li('nt', '•', t)).join('')}${(r.down || []).slice(0, 2).map((t) => li('dn', '⚠️', t)).join('')}</ul>`;
+}
+async function loadPlayerSeason(league, id, season) {
+  const k = `${league}:${id}:${season}`;
+  if (S.players[k] !== undefined) return S.players[k];
+  try { S.players[k] = await api(`/api/player?league=${league}&id=${id}&season=${season}`); } catch { S.players[k] = null; }
+  return S.players[k];
+}
+
 async function autoProps(g) {
   const c = S.autoProps[g.id];
   if (c && Date.now() - c.at < 20 * 60e3) return c.list;
@@ -256,10 +403,16 @@ async function autoProps(g) {
     const p = await loadPlayer(g.league, x.id);
     if (!p || /out|doubt|injured reserve/i.test(p.bio?.injury || '')) return;
     const best = propFromLog(p, PROP_STATS[x.pos] || []);
-    if (!best || best.est < 62) return;
+    if (!best || best.est < 56) return;
+    const opp = x.team.id === g.home.id ? g.away : g.home;
+    const oppN = (x.team.id === g.home.id ? tA : tH)?.numbers;
+    const prior = await loadPlayerSeason(g.league, x.id, currentSeason(g.league) - 1);
+    const rs = propReasons({ p, prior, st: best.st, line: best.line, g, sum: S.sums[g.id]?.data, team: x.team, opp, oppN, pos: x.pos });
+    const est = Math.round(clamp(best.est + rs.adj, 50, 86));
+    if (est < 62 || rs.up.length < 2) return;
     const name = p.bio?.name || x.name;
     const lbl = (STAT_LABEL[best.st] || best.st).toLowerCase();
-    list.push({ id: `${g.id}:prop:${x.id}:${best.st}`, gameId: g.id, league: g.league, game: `${g.away.abbr} @ ${g.home.abbr}`, kind: 'prop', pick: `${name} over ${best.line} ${lbl}`, player: name, playerId: x.id, est: best.est, odds: PROP_ODDS, why: `Went over ${best.line} in ${best.hits} of his last ${best.n} games (averages ${best.avg}). Check your app's line; it may be higher.`, auto: true });
+    list.push({ id: `${g.id}:prop:${x.id}:${best.st}`, gameId: g.id, league: g.league, game: `${g.away.abbr} @ ${g.home.abbr}`, kind: 'prop', pick: `${name} over ${best.line} ${lbl}`, player: name, playerId: x.id, est, odds: PROP_ODDS, why: `${rs.up[0]}. This is a safer line than most apps post, so check yours; it may be higher.`, reasons: rs, auto: true });
   }));
   const seen = new Set();
   const uniq = list.filter((x) => (seen.has(x.player) ? false : seen.add(x.player)));
@@ -277,7 +430,7 @@ function gamePicks(g, sum, nA, nH) {
   const label = `${g.away.abbr} @ ${g.home.abbr}`;
   for (const p of [e.top, ...e.alt].filter(Boolean)) {
     const kind = p.kind || (/^(over|under)\b/i.test(p.pick) ? 'total' : 'spread');
-    list.push({ id: `${g.id}:${kind}:${p.pick}`, gameId: g.id, league: g.league, game: label, kind, pick: p.pick, est: p.est, odds: p.odds || -110, why: p.why || (kind === 'total' && p.proj ? `Season scoring points to about ${p.proj.toFixed(1)} total points.` : kind === 'spread' ? "From ESPN's win model and both teams' season scoring." : ''), curated: !!p.curated });
+    list.push({ id: `${g.id}:${kind}:${p.pick}`, gameId: g.id, league: g.league, game: label, kind, pick: p.pick, est: p.est, odds: p.odds || -110, reasons: gameReasons({ kind, pick: p.pick }, g, sum, nA, nH, e), why: p.why || (kind === 'total' && p.proj ? `Season scoring points to about ${p.proj.toFixed(1)} total points.` : kind === 'spread' ? "From ESPN's win model and both teams' season scoring." : ''), curated: !!p.curated });
   }
   for (const x of (S.daily?.props || []).filter((y) => y.game === gameKey(g))) {
     const bad = hurt.has(x.player) || out.has(x.player);
@@ -572,7 +725,7 @@ async function renderGamePick(r) {
       <div class="p ${p.bad ? 'struck' : ''}">${esc(p.pick)}</div>
       <div class="pm"><span class="tag t-pick">${p.est}% estimated</span>${p.odds ? `<span class="est">${esc(ml(p.odds))}</span>` : ''}</div>
       ${changed && p.pick === e.top?.pick ? `<div class="chg">🔄 Changed after an injury · was ${esc(base.top.pick)}</div>` : ''}
-      <p class="pw">${p.bad ? '⚠️ Hurt or ruled out, skip this one.' : esc(p.why || '')}</p>
+      ${p.bad ? '<p class="pw">⚠️ Hurt or ruled out, skip this one.</p>' : p.reasons && (p.reasons.up.length || p.reasons.down.length) ? `<div class="whyhd">Why it could hit</div>${reasonsHTML(p.reasons)}${p.curated && p.why ? `<p class="pw">${esc(p.why)}</p>` : ''}` : `<p class="pw">${esc(p.why || '')}</p>`}
       ${p.bad || g.state === 'post' ? '' : `<button class="addleg ${inSlip.has(p.id) ? 'on' : ''}" data-addleg="${esc(p.id)}">${inSlip.has(p.id) ? '✓ In your parlay' : '+ Add to parlay'}</button>`}
     </div>`).join('');
   const html = `<div class="sec pickcard">
@@ -580,8 +733,8 @@ async function renderGamePick(r) {
     <div class="pop-in"><div class="pslides">${slides}</div>
     ${list.length > 1 ? `<div class="dots">${list.map((_, k) => `<i class="${k === 0 ? 'on' : ''}"></i>`).join('')}</div>` : ''}
     ${e.reasons.filter((x) => x.startsWith('🚑')).map((x) => `<p class="hurtnote">${esc(x)}</p>`).join('')}
-    ${e.reasons.some((x) => !x.startsWith('🚑')) ? `<details class="whyd"><summary>Why these picks</summary><ul class="why">${e.reasons.filter((x) => !x.startsWith('🚑')).map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}</div>
-    <div class="est">Estimates from ESPN's win model, season scoring, the line and injuries. Not a sure thing.</div></div>`;
+    </div>
+    <div class="est">Reasons come from ESPN numbers: game logs, team scoring and defense, the spread and injuries. Estimates, not sure things.</div></div>`;
   S.pickLists[g.id] = list;
   const sc0 = $('.pslides', box); const x0 = sc0?.scrollLeft || 0;
   swapIn(box, html, `${e.top?.pick}|${(e.hurt || []).length}|${list.length}`);
@@ -1495,7 +1648,7 @@ function drawBuilderPicks() {
   const all = Object.values(S.pickLists).flat().filter((p) => !p.bad && (f === 'all' || (f === 'props' ? p.kind === 'prop' : p.league === f)) && S.games.some((g) => g.id === p.gameId && g.state === 'pre'));
   all.sort((a, b) => (b.est - breakEven(b.odds)) - (a.est - breakEven(a.odds)));
   const inSlip = new Set(S.slip.map((x) => x.id));
-  el.innerHTML = all.length ? `<div class="blist">${all.map((p) => { const gr = gradeOf(p.est, p.odds); return `<button class="bpick ${inSlip.has(p.id) ? 'on' : ''}" data-addleg="${esc(p.id)}"><span class="grade g${gr}">${gr}</span><span class="bp"><b>${esc(p.pick)}</b><small>${esc(LG[p.league].label)} · ${esc(p.game)} · ${esc(kindLabel[p.kind])}${p.auto ? ' (safe line)' : ''} · ${p.est}% · ${esc(ml(p.odds))}</small></span><span class="plus">${inSlip.has(p.id) ? '✓' : '+'}</span></button>`; }).join('')}</div>` : '<div class="empty">No picks for upcoming games right now. Check back closer to game time.</div>';
+  el.innerHTML = all.length ? `<div class="blist">${all.map((p) => { const gr = gradeOf(p.est, p.odds); const why = reasonsHTML(p.reasons); return `<div class="bitem"><button class="bpick ${inSlip.has(p.id) ? 'on' : ''}" data-addleg="${esc(p.id)}"><span class="grade g${gr}">${gr}</span><span class="bp"><b>${esc(p.pick)}</b><small>${esc(LG[p.league].label)} · ${esc(p.game)} · ${esc(kindLabel[p.kind])}${p.auto ? ' (safe line)' : ''} · ${p.est}% · ${esc(ml(p.odds))}</small></span><span class="plus">${inSlip.has(p.id) ? '✓' : '+'}</span></button>${why ? `<details class="bwhy"><summary>Why it could hit</summary>${why}</details>` : p.why ? `<details class="bwhy"><summary>Why</summary><p class="pw">${esc(p.why)}</p></details>` : ''}</div>`; }).join('')}</div>` : '<div class="empty">No picks for upcoming games right now. Check back closer to game time.</div>';
 }
 
 function drawSlip() {
@@ -1508,7 +1661,7 @@ function drawSlip() {
   if (!legs.length) { el.innerHTML = `<div class="slip empty-slip"><b>Your parlay is empty</b><span>Tap + on a pick below, or let us start one.</span><button class="pri" data-autobuild>⚡ Build one for me</button></div>`; return; }
   el.innerHTML = `<div class="slip">
     <div class="slipgrade"><span class="grade big g${pg.grade}">${pg.grade}</span><div><b>${legs.length === 1 ? 'Straight bet' : `${legs.length}-leg parlay`} · ${esc(ml(pg.am))}</b><small>About ${pg.chance < 1 ? '<1' : Math.round(pg.chance)}% chance to hit (estimate)</small></div></div>
-    <div class="legs">${legs.map((x) => { const gr = gradeOf(x.est, x.odds); return `<div class="leg"><span class="grade g${gr}">${gr}</span><div><b>${esc(x.pick)}</b><small>${esc(x.game)} · ${x.est}% · ${esc(ml(x.odds))}</small></div><button class="ghost x" data-addleg="${esc(x.id)}" aria-label="Remove">✕</button></div>`; }).join('')}</div>
+    <div class="legs">${legs.map((x) => { const gr = gradeOf(x.est, x.odds); const live = Object.values(S.pickLists).flat().find((y) => y.id === x.id); const why = reasonsHTML(live?.reasons || x.reasons, { max: 3 }); return `<div class="leg"><span class="grade g${gr}">${gr}</span><div><b>${esc(x.pick)}</b><small>${esc(x.game)} · ${x.est}% · ${esc(ml(x.odds))}</small>${why ? `<details class="bwhy"><summary>Why it could hit</summary>${why}</details>` : ''}</div><button class="ghost x" data-addleg="${esc(x.id)}" aria-label="Remove">✕</button></div>`; }).join('')}</div>
     <ul class="tips">${pg.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
     <form id="slipForm" class="slipbet"><label class="appsel">App<select name="app">${['DraftKings', 'FanDuel', 'PrizePicks', 'Other'].map((a) => `<option ${store.get('lastApp', 'DraftKings') === a ? 'selected' : ''}>${a}</option>`).join('')}</select></label><label>Bet ($)<input name="stake" inputmode="decimal" value="${stake}"></label><div class="pays">Pays <b>${usd(stake * pg.dec)}</b>${unit ? `<small>${(stake / unit).toFixed(2).replace(/\.?0+$/, '')} units</small>` : ''}</div><button class="pri" type="submit">Save to My bets</button></form>
     <div class="ckbtns"><button data-shareslip>🔗 Share</button><button data-autobuild>⚡ Rebuild</button><button data-clearslip>Clear</button></div>

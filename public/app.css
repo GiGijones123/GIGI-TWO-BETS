@@ -671,3 +671,18 @@ body.wl-open { overflow: hidden; }
 .wpdot { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px #c8ff4d33; pointer-events: none; transition: left .08s linear, top .08s linear; }
 .wpteams { display: flex; justify-content: space-between; font-size: 12px; font-weight: 800; margin-top: 4px; }
 .btnlink { display: inline-grid; place-items: center; min-height: 36px; padding: 4px 14px; border-radius: 99px; background: var(--lime); color: #0a0d14; font-weight: 800; text-decoration: none; }
+
+/* why it could hit */
+.whyhd { margin-top: 10px; font: 800 13px/1 Figtree, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--lime); }
+.whyl { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 7px; font-size: 14px; line-height: 1.35; text-align: left; }
+.whyl li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 6px; align-items: start; }
+.whyl li span { font-size: 13px; line-height: 1.5; text-align: center; }
+.whyl li.nt { color: var(--mute); } .whyl li.nt span { color: var(--dim); }
+.whyl li.dn { color: #ffd9a8; }
+.bitem { display: grid; gap: 0; background: var(--s1); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+.bitem .bpick { border: 0; border-radius: 0; background: transparent; }
+.bwhy { padding: 0 12px 10px; }
+.bwhy summary { cursor: pointer; list-style: none; font-size: 13px; font-weight: 800; color: var(--cyan); padding: 2px 0; }
+.bwhy summary::-webkit-details-marker { display: none; }
+.bwhy summary::after { content: ' ›'; } .bwhy[open] summary::after { content: ' ⌄'; }
+.leg .bwhy { padding: 4px 0 0; }
