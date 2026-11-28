@@ -799,15 +799,18 @@ async function renderGamePick(r) {
     ${list.length > 1 ? `<div class="dots">${list.map((_, k) => `<i class="${k === 0 ? 'on' : ''}"></i>`).join('')}</div>` : ''}
     ${e.reasons.filter((x) => x.startsWith('🚑')).map((x) => `<p class="hurtnote">${esc(x)}</p>`).join('')}
     </div>
-    <div class="est">Reasons come from ESPN numbers: game logs, team scoring and defense, the spread and injuries. Estimates, not sure things.</div></div>`;
+    <div class="est">Estimates from ESPN stats, odds and injuries. Not sure things.</div></div>`;
   S.pickLists[g.id] = list;
   const sc0 = $('.pslides', box); const x0 = sc0?.scrollLeft || 0;
   swapIn(box, html, `${e.top?.pick}|${(e.hurt || []).length}|${list.length}`);
   const sc = $('.pslides', box);
   if (sc && sc !== sc0) { sc.scrollLeft = x0; }
+  // the box takes the height of the pick on screen, so short picks leave no empty space
+  const fit = () => { if (!sc) return 0; const k = Math.round(sc.scrollLeft / (sc.clientWidth || 1)); const el = sc.children[k]; if (el) sc.style.height = el.scrollHeight + 'px'; return k; };
+  fit();
   if (sc && !sc._l) {
     sc._l = true;
-    sc.addEventListener('scroll', () => { const k = Math.round(sc.scrollLeft / sc.clientWidth); $$('.dots i', box).forEach((d, n) => d.classList.toggle('on', n === k)); }, { passive: true });
+    sc.addEventListener('scroll', () => { const k = fit(); $$('.dots i', box).forEach((d, n) => d.classList.toggle('on', n === k)); }, { passive: true });
   }
 }
 
@@ -1366,15 +1369,8 @@ function drawPlayer(dlg, league, p, stats, state, curated) {
 const Bets = {
   local() { return store.get('bets', []); },
   saveLocal(list) { store.set('bets', list); },
-  async load() {
-    try {
-      const r = await fetch('/api/bets');
-      if (r.status === 501) { S.betsMode = 'local'; S.bets = this.local(); return; }
-      const j = await r.json();
-      if (!r.ok) throw new Error(j.error);
-      S.betsMode = 'cloud'; S.betsNeedPass = !!j.needsPass; S.bets = j.bets || [];
-    } catch { S.betsMode = 'local'; S.bets = this.local(); }
-  },
+  // Accounts are off, so bets live on this phone only (no server call).
+  async load() { S.betsMode = 'local'; S.bets = this.local(); },
   async put(list) {
     if (S.betsMode === 'cloud') {
       const r = await fetch('/api/bets', { method: 'POST', headers: { 'content-type': 'application/json', 'x-bets-pass': store.get('pass', '') }, body: JSON.stringify({ bets: list }) });
@@ -1463,8 +1459,8 @@ function drawBets() {
   const bw = (W - 20) / buckets.length;
   const svg = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Profit and loss chart">
     <line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#ffffff33"/>
-    ${buckets.map((b, i) => `<rect x="${10 + i * bw + bw * 0.15}" width="${bw * 0.7}" y="${Math.min(y(0), y(b.v))}" height="${Math.abs(y(b.v) - y(0)) || 0}" rx="3" fill="${b.v >= 0 ? '#34e39a' : '#ff4d6a'}"/>`).join('')}
-    <polyline fill="none" stroke="#b6ff3b" stroke-width="3" stroke-linejoin="round" points="${buckets.map((b, i) => `${10 + i * bw + bw / 2},${y(b.cum)}`).join(' ')}"/>
+    ${buckets.map((b, i) => `<rect x="${10 + i * bw + bw * 0.15}" width="${bw * 0.7}" y="${Math.min(y(0), y(b.v))}" height="${Math.abs(y(b.v) - y(0)) || 0}" rx="3" fill="${b.v >= 0 ? '#2fe0a0' : '#ff5468'}"/>`).join('')}
+    <polyline fill="none" stroke="#c4f24a" stroke-width="2.5" stroke-linejoin="round" points="${buckets.map((b, i) => `${10 + i * bw + bw / 2},${y(b.cum)}`).join(' ')}"/>
     ${buckets.map((b, i) => (buckets.length <= 12 || i % 5 === 0 ? `<text x="${10 + i * bw + bw / 2}" y="${H - 4}" text-anchor="middle">${esc(b.label)}</text>` : '')).join('')}
   </svg>`;
 
@@ -1474,7 +1470,7 @@ function drawBets() {
     <div class="zone">
       <div class="verd ${zone}"><div class="zl">${zone === 'up' ? "You're up" : zone === 'down' ? "You're down" : 'Even'}</div><div class="bn">${money(net)}</div>
         <div class="kpis"><div>Record<b>${w}-${l}${pu ? '-' + pu : ''}</b></div><div>Win rate<b>${w + l ? Math.round((w / (w + l)) * 100) : 0}%</b></div><div>Return<b>${staked ? Math.round((net / staked) * 100) : 0}%</b></div><div>Pending<b>${pending.length}</b></div></div></div>
-      <div class="chart"><div class="est">Bars: profit or loss per ${S.period === 'year' || S.period === 'all' ? 'month' : 'day'}. Line: running total.</div>${svg}</div>
+      ${settled.length ? `<div class="chart"><div class="est">Bars: profit or loss per ${S.period === 'year' || S.period === 'all' ? 'month' : 'day'}. Line: running total.</div>${svg}</div>` : `<div class="chart empty-chart">Your profit and loss chart shows up here after your first bet is settled.</div>`}
     </div>
     ${(() => {
       const row = (b) => `
@@ -1648,6 +1644,7 @@ function toggleLeg(id) {
     if (!p) return;
     // one side or total per game (the other side would cancel out)
     S.slip = S.slip.filter((x) => !(x.gameId === p.gameId && x.kind === p.kind && p.kind !== 'prop'));
+    S.slip = S.slip.filter((x) => x.pick !== p.pick); // same pick twice adds no value
     S.slip.push(p);
   }
   slipSave();
@@ -1984,12 +1981,17 @@ async function renderNews() {
   }
   if (route().name !== 'news') return;
   const ours = (S.daily && !S.daily.stale ? S.daily.news || [] : []).map((n) => ({ league: n.league, head: n.head, body: n.body, url: n.url, src: n.src }));
-  const list = [...S.news.list, ...ours];
-  $('#newsBody').innerHTML = list.length ? `<div class="news">${list.map((n, i) => `
+  const lk = (n) => { const x = String(n.league || '').toUpperCase(); return x.startsWith('NFL') ? 'nfl' : x.startsWith('NBA') ? 'nba' : x.startsWith('NHL') ? 'nhl' : /^(CFB|COLLEGE)/.test(x) ? 'cfb' : ''; };
+  const seen = new Set();
+  const all = [...ours, ...S.news.list].filter((n) => lk(n) && !seen.has(n.head) && seen.add(n.head));
+  const f = S.newsFilter || 'all';
+  const list = all.filter((n) => f === 'all' || lk(n) === f);
+  const chips = `<div class="chips" role="group" aria-label="League">${['all', 'nfl', 'nba', 'cfb', 'nhl'].map((k) => `<button data-newsf="${k}" aria-pressed="${f === k}">${k === 'all' ? 'All' : LG[k].label}</button>`).join('')}</div>`;
+  $('#newsBody').innerHTML = chips + (list.length ? `<div class="news">${list.map((n, i) => `
     <a class="story ${i === 0 ? 'lead' : ''}" href="${esc(n.url || '#')}" target="_blank" rel="noopener">
       ${n.img ? `<img src="${esc(n.img)}" alt="" loading="lazy">` : ''}
       <div class="in"><span class="k">${esc(n.league)}${n.date ? ' · ' + esc(fmtDay(n.date)) : ''}${n.src ? ' · ' + esc(n.src) : ''}</span><h3>${esc(n.head)}</h3>${n.body ? `<p>${esc(n.body)}</p>` : ''}</div>
-    </a>`).join('')}</div>` : '<div class="empty">No headlines right now.</div>';
+    </a>`).join('')}</div>` : '<div class="empty">No headlines right now.</div>');
 }
 
 // ---------- events ----------
@@ -2015,6 +2017,7 @@ document.addEventListener('click', async (e) => {
   if (t.hasAttribute('data-homehow')) { openAccount(); return; }
   if (t.hasAttribute('data-homehide')) { store.set('hideHome', true); t.closest('.homebn')?.remove(); return; }
   if (t.hasAttribute('data-report')) { openReport(); return; }
+  if (t.dataset.newsf) { S.newsFilter = t.dataset.newsf; renderNews(); return; }
   if (t.hasAttribute('data-shareslip')) { const f = $('#slipForm'); shareParlay(S.slip, { app: f ? new FormData(f).get('app') : '', stake: f ? Number(new FormData(f).get('stake')) : 0 }); return; }
   if (t.dataset.sharebet) { const b = S.bets.find((x) => x.id === t.dataset.sharebet); if (b) shareParlay(betLegs(b), { app: b.app, stake: b.stake }); return; }
   if (t.hasAttribute('data-sharecopy')) { const sh = $('#view')._share; if (sh) { S.slip = sh.legs.map((x) => ({ ...x, game: x.game || '' })); slipSave(); location.hash = '#/builder'; } return; }
