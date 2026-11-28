@@ -24,7 +24,7 @@ const S = {
   filter: store.get('filter', 'all'),
   gameTab: 'matchup', side: 'away', unit: 'offense',
   bets: [], betsMode: 'local', betsNeedPass: false, period: 'week',
-  lastSeen: {}, flash: new Set(), pickLists: {}, slip: [], autoProps: {}, user: null, noDB: false,
+  lastSeen: {}, flash: new Set(), buildType: store.get('buildType', 'mix'), pickLists: {}, slip: [], autoProps: {}, user: null, noDB: false,
 };
 
 async function api(path, opts) {
@@ -472,7 +472,8 @@ async function autoProps(g) {
     const oppN = (x.team.id === g.home.id ? tA : tH)?.numbers;
     const prior = await loadPlayerSeason(g.league, x.id, currentSeason(g.league) - 1);
     const rs = propReasons({ p, prior, st: best.st, line: best.line, g, sum: S.sums[g.id]?.data, team: x.team, opp, oppN, pos: x.pos });
-    const est = Math.round(propChance(best.est + rs.adj, PROP_ODDS));
+    const be0 = breakEven(PROP_ODDS);
+    const est = Math.round(clamp(be0 + (best.est + rs.adj - be0) * 0.2, 45, be0 + 4.5));
     if (est < breakEven(PROP_ODDS) + 1.5 || rs.up.length < 2) return;
     const name = p.bio?.name || x.name;
     const lbl = (STAT_LABEL[best.st] || best.st).toLowerCase();
@@ -1459,8 +1460,8 @@ function drawBets() {
   const bw = (W - 20) / buckets.length;
   const svg = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Profit and loss chart">
     <line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" stroke="#ffffff33"/>
-    ${buckets.map((b, i) => `<rect x="${10 + i * bw + bw * 0.15}" width="${bw * 0.7}" y="${Math.min(y(0), y(b.v))}" height="${Math.abs(y(b.v) - y(0)) || 0}" rx="3" fill="${b.v >= 0 ? '#2fe0a0' : '#ff5468'}"/>`).join('')}
-    <polyline fill="none" stroke="#c4f24a" stroke-width="2.5" stroke-linejoin="round" points="${buckets.map((b, i) => `${10 + i * bw + bw / 2},${y(b.cum)}`).join(' ')}"/>
+    ${buckets.map((b, i) => `<rect x="${10 + i * bw + bw * 0.15}" width="${bw * 0.7}" y="${Math.min(y(0), y(b.v))}" height="${Math.abs(y(b.v) - y(0)) || 0}" rx="3" fill="${b.v >= 0 ? '#3fcf8e' : '#ff5a52'}"/>`).join('')}
+    <polyline fill="none" stroke="#ff7a2f" stroke-width="2.5" stroke-linejoin="round" points="${buckets.map((b, i) => `${10 + i * bw + bw / 2},${y(b.cum)}`).join(' ')}"/>
     ${buckets.map((b, i) => (buckets.length <= 12 || i % 5 === 0 ? `<text x="${10 + i * bw + bw / 2}" y="${H - 4}" text-anchor="middle">${esc(b.label)}</text>` : '')).join('')}
   </svg>`;
 
@@ -1724,23 +1725,41 @@ function drawSlip() {
   const pg = parlayGrade(legs);
   const unit = (() => { const roll = Number(store.get('bankroll', 0)) || 0; const r = RISK[store.get('risk', 'standard')] || RISK.standard; return roll ? (roll * r.pct) / 100 : 0; })();
   const stake = Number(store.get('slipStake', 0)) || (unit ? Math.max(1, Math.round(unit * (legs.length > 1 ? 0.5 : 1) * 100) / 100) : 5);
-  if (!legs.length) { el.innerHTML = `<div class="slip empty-slip"><b>Your parlay is empty</b><span>Tap + on a pick below, or let us start one.</span><button class="pri" data-autobuild>⚡ Build one for me</button></div>`; return; }
+  if (!legs.length) { el.innerHTML = `<div class="slip empty-slip"><b>Your parlay is empty</b><span>Tap + on a pick below, or pick a kind and let us build one.</span><div class="buildopts" role="group" aria-label="Build from">${BUILD_TYPES.map(([k, l]) => `<button data-buildtype="${k}" aria-pressed="${(S.buildType || 'mix') === k}">${l}</button>`).join('')}</div><button class="pri" data-autobuild>⚡ Build one for me</button></div>`; return; }
   el.innerHTML = `<div class="slip">
     <div class="slipgrade"><span class="grade big g${pg.grade}">${pg.grade}</span><div><b>${legs.length === 1 ? 'Straight bet' : `${legs.length}-leg parlay`} · ${esc(ml(pg.am))}</b><small>About ${pg.chance < 1 ? '<1' : Math.round(pg.chance)}% to hit (estimate) · needs ${pg.need < 1 ? '<1' : r1(pg.need)}% to break even</small></div></div>
     <div class="legs">${legs.map((x) => { const gr = gradeOf(x.est, x.odds); const live = Object.values(S.pickLists).flat().find((y) => y.id === x.id); const why = reasonsHTML(live?.reasons || x.reasons, { max: 3 }); return `<div class="leg"><span class="grade g${gr}">${gr}</span><div><b>${esc(x.pick)}</b><small>${esc(x.game)} · ${x.est}% · ${esc(ml(x.odds))}</small>${why ? `<details class="bwhy"><summary>Why it could hit</summary>${why}</details>` : ''}</div><button class="ghost x" data-addleg="${esc(x.id)}" aria-label="Remove">✕</button></div>`; }).join('')}</div>
     <ul class="tips">${pg.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
     <form id="slipForm" class="slipbet"><label class="appsel">App<select name="app">${['DraftKings', 'FanDuel', 'PrizePicks', 'Other'].map((a) => `<option ${store.get('lastApp', 'DraftKings') === a ? 'selected' : ''}>${a}</option>`).join('')}</select></label><label>Bet ($)<input name="stake" inputmode="decimal" value="${stake}"></label><div class="pays">Pays <b>${usd(stake * pg.dec)}</b>${unit ? `<small>${(stake / unit).toFixed(2).replace(/\.?0+$/, '')} units</small>` : ''}</div><button class="pri" type="submit">Save to My bets</button></form>
-    <div class="ckbtns"><button data-shareslip>🔗 Share</button><button data-autobuild>⚡ Rebuild</button><button data-clearslip>Clear</button></div>
+    <div class="buildopts" role="group" aria-label="Build from">${BUILD_TYPES.map(([k, l]) => `<button data-buildtype="${k}" aria-pressed="${(S.buildType || 'mix') === k}">${l}</button>`).join('')}</div>
+    <div class="ckbtns"><button data-shareslip>🔗 Share</button><button data-autobuild>⚡ New one</button><button data-clearslip>Clear</button></div>
     <p class="est">Grades compare our chance to what the odds need. Spreads and totals are close to 50/50 by design, so 54-57% is a strong pick. Lines come from ESPN's odds feed and move; check your app's line first.</p></div>`;
 }
 
+const BUILD_TYPES = [['mix', '🎲 Any sport'], ['nfl', 'NFL'], ['nba', 'NBA'], ['cfb', 'College FB'], ['nhl', 'NHL'], ['props', 'Players']];
+// Builds a random 2 or 3 leg parlay from good picks of the chosen kind (one pick per game).
+// Better picks are more likely to be chosen, and it avoids handing back a parlay it just built.
+if (location.hostname === 'localhost') window.S = S; // for local testing only
 function autoBuild() {
-  const all = Object.values(S.pickLists).flat().filter((p) => !p.bad && S.games.some((g) => g.id === p.gameId && g.state === 'pre') && 'AB'.includes(gradeOf(p.est, p.odds)));
-  all.sort((a, b) => (b.est - breakEven(b.odds)) - (a.est - breakEven(a.odds)));
-  const used = new Set(); const legs = [];
-  for (const p of all) { if (used.has(p.gameId)) continue; used.add(p.gameId); legs.push(p); if (legs.length === 3) break; }
-  if (legs.length < 2) { const more = Object.values(S.pickLists).flat().filter((p) => !p.bad && !used.has(p.gameId) && S.games.some((g) => g.id === p.gameId && g.state === 'pre')).sort((a, b) => b.est - a.est); for (const p of more) { if (used.has(p.gameId)) continue; used.add(p.gameId); legs.push(p); if (legs.length === 2) break; } }
+  const type = S.buildType || 'mix';
+  const pool = Object.values(S.pickLists).flat().filter((p) => !p.bad && S.games.some((g) => g.id === p.gameId && g.state === 'pre')
+    && 'ABC'.includes(gradeOf(p.est, p.odds))
+    && (type === 'mix' || (type === 'props' ? p.kind === 'prop' : p.league === type)));
+  const seen = S.builtSeen || (S.builtSeen = []);
+  const games = new Set(pool.map((p) => p.gameId));
+  if (games.size < 2) { toast(pool.length ? 'Only one game has a good pick of that kind right now. Try another kind.' : 'No good picks of that kind right now. Try another kind.'); return false; }
+  const pickOne = (list) => { const w = list.map((p) => Math.max(0.5, p.est - breakEven(p.odds))); let r = Math.random() * w.reduce((a, b) => a + b, 0); for (let i = 0; i < list.length; i++) { r -= w[i]; if (r <= 0) return list[i]; } return list[list.length - 1]; };
+  let legs = [];
+  for (let tries = 0; tries < 30; tries++) {
+    const n = Math.min(games.size, Math.random() < 0.55 ? 2 : 3);
+    const out = []; let left = pool.slice();
+    while (out.length < n && left.length) { const p = pickOne(left); out.push(p); left = left.filter((x) => x.gameId !== p.gameId && x.pick !== p.pick); }
+    const key = out.map((p) => p.id).sort().join('|');
+    legs = out;
+    if (!seen.includes(key)) { seen.push(key); if (seen.length > 40) seen.shift(); break; }
+  }
   S.slip = legs; slipSave();
+  return true;
 }
 
 // ---------- MONEY GUIDE ----------
@@ -2110,7 +2129,8 @@ document.addEventListener('click', async (e) => {
     else { const on = S.slip.some((x) => x.id === t.dataset.addleg); t.classList.toggle('on', on); t.textContent = on ? '✓ In your parlay' : '+ Add to parlay'; $('#gpick')._h = null; }
     return;
   }
-  if (t.hasAttribute('data-autobuild')) { autoBuild(); drawSlip(); drawBuilderPicks(); return; }
+  if (t.dataset.buildtype) { S.buildType = t.dataset.buildtype; store.set('buildType', S.buildType); $$('[data-buildtype]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.buildtype === S.buildType)); return; }
+  if (t.hasAttribute('data-autobuild')) { if (autoBuild()) { drawSlip(); drawBuilderPicks(); } return; }
   if (t.hasAttribute('data-clearslip')) { S.slip = []; slipSave(); drawSlip(); drawBuilderPicks(); return; }
   if (t.dataset.bfilter) { S.bFilter = t.dataset.bfilter; $$('[data-bfilter]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.bfilter === S.bFilter)); drawBuilderPicks(); return; }
   if (t.dataset.risk) { store.set('risk', t.dataset.risk); drawGuide(); return; }
