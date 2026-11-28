@@ -99,6 +99,57 @@ async function loadDaily() {
 const gameKey = (g) => `${LG[g.league].label.split(' ')[0].toUpperCase()}:${g.away.abbr}@${g.home.abbr}`;
 const curatedGame = (g) => S.daily?.games?.find((x) => x.key === gameKey(g));
 const curatedPick = (g) => S.daily?.picks?.find((x) => x.game === gameKey(g));
+// ---------- daily report (written each morning into daily.json) ----------
+// Chances are capped to stay honest: sides 57%, totals 56%, props break-even + 8.
+function reportPicks() {
+  const r = S.daily && !S.daily.stale ? S.daily.report : null;
+  return (r?.picks || []).map((p) => {
+    const odds = Number(p.odds) || -110;
+    const cap = p.kind === 'total' ? 56 : p.kind === 'prop' ? breakEven(odds) + 8 : 57;
+    const est = Math.round(Math.min(Number(p.est) || 50, cap) * 10) / 10;
+    return { ...p, odds, est, grade: gradeOf(est, odds), need: Math.round(breakEven(odds) * 10) / 10 };
+  });
+}
+const reportGame = (key) => S.games.find((g) => gameKey(g) === key);
+const reportTime = () => { const u = S.daily?.updated; return u ? new Date(u).toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' }) : ''; };
+function reportCard() {
+  const r = S.daily && !S.daily.stale ? S.daily.report : null;
+  if (!r) return '';
+  const picks = reportPicks().filter((p) => p.grade !== 'F').slice(0, 3);
+  return `<button class="card rptcard" data-report>
+    <div class="rpthd"><span class="rpttag">📋 Today's report</span><span class="est">${esc(reportTime())}</span></div>
+    <h3>${esc(r.headline || 'Today\'s slate')}</h3>
+    ${r.summary ? `<p class="rptsum">${esc(r.summary)}</p>` : ''}
+    ${picks.length ? `<div class="rptpk">${picks.map((p) => `<div><span class="grade g${p.grade}">${p.grade}</span><b>${esc(p.pick)}</b><small>${p.est}%</small></div>`).join('')}</div>` : ''}
+    <span class="rptmore">Read the full report ›</span>
+  </button>`;
+}
+function openReport() {
+  const r = S.daily?.report; if (!r) return;
+  const dlg = $('#sheet'); dlg._bet = null;
+  const picks = reportPicks();
+  const list = (t, a, ic) => a?.length ? `<h2 style="margin-top:18px">${t}</h2><ul class="whyl">${a.map((x) => `<li class="${ic === '⚠️' ? 'dn' : 'nt'}"><span>${ic}</span>${esc(x)}</li>`).join('')}</ul>` : '';
+  dlg.innerHTML = `<div class="sheet">
+    <div class="grab"><button data-close>Close</button></div>
+    <p class="rpttag">📋 Today's report · ${esc(reportTime())}</p>
+    <h1 class="rpth">${esc(r.headline || 'Today\'s slate')}</h1>
+    ${r.summary ? `<p class="rptsum">${esc(r.summary)}</p>` : ''}
+    ${(r.slate || []).length ? `<div class="rptslate">${r.slate.map((x) => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
+    <h2 style="margin-top:18px">Best picks <span class="count">${picks.length}</span></h2>
+    ${picks.map((p) => { const g = reportGame(p.game); return `<div class="card rptpick">
+      <div class="pk"><span>${esc(p.label || (p.game || '').replace(':', ' · ').replace('@', ' at '))}${p.book ? ` · ${esc(p.book)}` : ''}</span><span class="grade g${p.grade}">${p.grade}</span></div>
+      <div class="rptp">${esc(p.pick)} <small>${esc(ml(p.odds))}</small></div>
+      <div class="est">About ${p.est}% to hit · needs ${p.need}% to break even</div>
+      ${reasonsHTML({ up: p.up, down: p.down, note: p.note }, { max: 5 })}
+      ${g ? `<button class="ghost golink" data-go="${esc(g.league)}/${esc(g.id)}">Game ›</button>` : ''}
+    </div>`; }).join('') || '<div class="empty">No pick is worth it today. Sitting out is a win too.</div>'}
+    ${list('Stay away from', r.avoid, '⚠️')}
+    ${list('Worth watching', r.watch, '•')}
+    <p class="foot">${esc(r.note || 'These are estimates from public stats, odds and news. Even a good pick loses often. Bet small.')}</p>
+  </div>`;
+  if (!dlg.open) dlg.showModal();
+}
+
 
 // ---------- estimates ----------
 function homeSpread(g, o) {
@@ -574,6 +625,7 @@ function onData() {
 function renderGames() {
   const v = $('#view');
   v.innerHTML = `
+    ${reportCard()}
     ${viewSwitch('today')}
     <div id="myOpen"></div>
     <div id="tickerWrap"></div>
@@ -1962,6 +2014,7 @@ document.addEventListener('click', async (e) => {
   if (t.hasAttribute('data-install')) { S.installEvt?.prompt(); S.installEvt = null; return; }
   if (t.hasAttribute('data-homehow')) { openAccount(); return; }
   if (t.hasAttribute('data-homehide')) { store.set('hideHome', true); t.closest('.homebn')?.remove(); return; }
+  if (t.hasAttribute('data-report')) { openReport(); return; }
   if (t.hasAttribute('data-shareslip')) { const f = $('#slipForm'); shareParlay(S.slip, { app: f ? new FormData(f).get('app') : '', stake: f ? Number(new FormData(f).get('stake')) : 0 }); return; }
   if (t.dataset.sharebet) { const b = S.bets.find((x) => x.id === t.dataset.sharebet); if (b) shareParlay(betLegs(b), { app: b.app, stake: b.stake }); return; }
   if (t.hasAttribute('data-sharecopy')) { const sh = $('#view')._share; if (sh) { S.slip = sh.legs.map((x) => ({ ...x, game: x.game || '' })); slipSave(); location.hash = '#/builder'; } return; }
@@ -2379,5 +2432,6 @@ window.addEventListener('hashchange', render);
   swReg();
   Bets.load().then(() => { if (route().name === 'games') renderGamesBody(); fillAllOpen(); }).catch((e) => console.warn('open bets strip', e));
   await loadDaily();
+  if (route().name === 'games' && !$('.rptcard')) $('#view').insertAdjacentHTML('afterbegin', reportCard());
   loadScoreboard();
 })();

@@ -686,3 +686,23 @@ body.wl-open { overflow: hidden; }
 .bwhy summary::-webkit-details-marker { display: none; }
 .bwhy summary::after { content: ' ›'; } .bwhy[open] summary::after { content: ' ⌄'; }
 .leg .bwhy { padding: 4px 0 0; }
+
+/* ---------- daily report ---------- */
+.rptcard { display: block; width: 100%; text-align: left; margin: 0 0 12px; padding: 14px; border-radius: 20px; background: linear-gradient(135deg, #c8ff4d1f, #ff5c8a14 60%, #4fc3ff14); border: 1px solid #c8ff4d55; color: var(--ink); font: inherit; }
+.rpthd { display: flex; justify-content: space-between; align-items: center; }
+.rpttag { font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--lime); margin: 0; }
+.rptcard h3 { margin: 6px 0 2px; font: italic 900 24px/1.05 var(--disp); text-transform: uppercase; }
+.rptsum { color: var(--mute); font-size: 14px; margin: 4px 0 0; line-height: 1.4; }
+.rptcard .rptsum { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.rptpk { display: grid; gap: 6px; margin-top: 10px; }
+.rptpk div { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+.rptpk b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rptpk small { color: var(--mute); font-weight: 700; }
+.rptmore { display: block; margin-top: 10px; font-weight: 800; font-size: 14px; color: var(--lime); }
+.rpth { margin: 4px 0 0; font: italic 900 30px/1.05 var(--disp); text-transform: uppercase; }
+.rptslate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.rptslate span { background: var(--s2); border-radius: 99px; padding: 4px 10px; font-size: 12px; font-weight: 700; color: var(--mute); }
+.rptpick { margin-top: 10px; }
+.rptp { font: italic 900 24px/1.1 var(--disp); text-transform: uppercase; color: var(--lime); margin: 4px 0 2px; }
+.rptp small { font-style: normal; font-size: 16px; color: var(--mute); }
+.rptpick .pk { display: flex; justify-content: space-between; align-items: center; gap: 8px; color: var(--mute); font-size: 13px; font-weight: 700; }
