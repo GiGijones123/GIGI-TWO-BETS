@@ -1,562 +1,132 @@
 {
- "date": "2026-11-29",
- "updated": "2026-11-29T13:15:00Z",
- "label": "Sunday, Nov 29",
+ "date": "2026-11-30",
+ "updated": "2026-11-30T13:30:00Z",
+ "label": "Monday, Nov 30",
  "report": {
-  "headline": "Two small NBA edges, no NFL bets",
-  "summary": "Sunday's NFL lines already moved hard after quarterback injuries (Purdy, Herbert, Maye, Beck), so the value there is gone. The best numbers are in the NBA: Nuggets -3.5 in Toronto and the under in Hawks at Knicks, a B and a C, so keep stakes small.",
+  "headline": "One small edge: MNF under 43.5",
+  "summary": "A light Monday: Panthers at Buccaneers on Monday Night Football, 7 NBA games and a handful of NHL games. The only bet with a confirmed price at more than one book and a real reason behind it is the under in Panthers at Bucs, a B, so keep the stake small.",
   "slate": [
-   "11 NFL games (10 today, 1 Monday)",
-   "10 NBA games",
-   "2 NHL games",
+   "1 NFL game (Monday Night Football)",
+   "7 NBA games",
+   "NHL games (only 2 previews confirmed)",
    "No college football today"
   ],
   "picks": [
    {
-    "game": "NBA:DEN@TOR",
-    "label": "NBA · Nuggets at Raptors",
-    "kind": "spread",
-    "pick": "Nuggets -3.5",
-    "est": 55,
-    "odds": -110,
-    "book": "Bang The Book listing",
-    "up": [
-     "Toronto is without Kawhi Leonard and RJ Barrett, and Immanuel Quickley is day-to-day",
-     "Denver is 6-2 on the road this year; Toronto is 3-7 at home",
-     "Denver won the first meeting 128-109, and the line is the same 3.5 at two sources with moneylines near -165"
-    ],
-    "down": [
-     "Neither preview listed Denver's injury report, so check that Jokic and Jamal Murray play",
-     "Scottie Barnes is averaging 25.5 and Toronto beat Brooklyn by 24 last game"
-    ]
-   },
-   {
-    "game": "NBA:ATL@NY",
-    "label": "NBA · Hawks at Knicks",
+    "game": "NFL:CAR@TB",
+    "label": "NFL · Panthers at Buccaneers",
     "kind": "total",
-    "pick": "Under 218.5",
+    "pick": "Under 43.5",
     "est": 54,
-    "odds": -110,
-    "book": "Bang The Book listing",
+    "odds": -105,
+    "book": "FanDuel",
     "up": [
-     "Knicks games have gone under 12 times in 18, and only 3 of 11 Knicks home games went over 220",
-     "Both defenses are top 6 in efficiency (Knicks 4th, Hawks 6th), and the Knicks play slow",
-     "New York is missing four rotation players, including OG Anunoby, so it has fewer scorers"
+     "The under has hit in all five Panthers road games this season, and 10 of their last 11 road games overall",
+     "Tampa Bay runs the ball more than any team in the league and has the third-highest time of possession, which keeps the clock moving",
+     "Tampa Bay's defense is third in the league in points-saved-per-play (EPA) over the last six weeks and second against the pass",
+     "About 92% of the money is on the over, yet the total is still 43.5 at several books, so the books are not afraid of the over"
     ],
     "down": [
-     "Atlanta scores 115.1 a game and has won five straight",
-     "Some books post 217.5, so look for 218.5 or higher before betting"
+     "Carolina games this season average about 52 combined points (254 scored, 269 allowed in 10 games)",
+     "Bryce Young has thrown 5 interceptions in his last 5 games, and short fields after turnovers can push a total up (Tampa scored 43 on Carolina in October)"
     ]
    }
   ],
   "avoid": [
-   "Patriots at Chargers. Both starting QBs are out and the total already fell 10 points to 35.5. Whatever edge existed has been bet.",
-   "Seahawks at 49ers. The line flipped more than 3 points when Purdy was ruled out, so you are paying the full price for the news.",
-   "Heavy favorites like Jaguars -910, Bengals -546, Bruins -285 and Wild -250. You risk a lot to win a little.",
-   "Big NFL Sunday parlays. Every leg must hit and the book keeps extra on each one."
+   "The Panthers at Bucs spread. It moved from Tampa -2.5 to -3.5 at some books, right through the key number 3, so the value on Tampa is gone.",
+   "Spurs -13.5 at Milwaukee (moneyline -719). San Antonio played Sunday and big spreads like this rarely carry value.",
+   "Big Monday parlays that tie the NFL game to a pile of NBA sides. Every leg must hit and the book keeps extra on each one."
   ],
   "watch": [
-   "Denver injury report before 6 PM tip (Jokic and Jamal Murray)",
-   "Josh Hart (day-to-day) for the Knicks",
-   "Tee Higgins (hamstring) before 1 PM",
-   "Brock Bowers (ankle) before 8:20 PM",
-   "Warriors -2.5 vs Clippers: Curry is out, but Golden State is 8-1 at home and the Clippers are 0-9 on the road. No confirmed price, so it is not on the list."
+   "Panthers LB Bobby Okereke (foot) and Bucs S Antoine Winfield Jr. (ankle) and CBs Benjamin Morrison and Jacob Parrish are all questionable for tonight",
+   "Rain chance near 38% in Tampa around kickoff; storms would help the under",
+   "Celtics at Mavericks under 214.5 (FanDuel): Dallas home games went over only 2 times in 9 and Boston played Sunday. Only one book confirmed, so it is not on the list.",
+   "Thunder at Nets over 224.5: all of OKC's last 10 games went over that number, but no named book confirmed the line. OKC is missing Chet Holmgren and Jalen Williams.",
+   "Lakers lineup at Houston will not be known until midday; the Lakers are on the second night of a back-to-back"
   ],
-  "note": "These are estimates, not sure things. B means a small edge and C a smaller one, so bet one unit or less."
+  "note": "These are estimates, not sure things. B means a small edge, so bet one unit or less."
  },
  "games": [
   {
-   "key": "NBA:DEN@TOR",
-   "id": "den-tor",
-   "note": "6 PM ET. Toronto without Kawhi Leonard and RJ Barrett; Quickley day-to-day. Denver 6-2 on the road.",
-   "books": [
-    {
-     "book": "Bang The Book listing",
-     "spread": "DEN -3.5",
-     "ml": "DEN -169 / TOR +142",
-     "total": "223.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "DEN -3.5 (VegasOdds)",
-     "ml": "DEN -163 / TOR +143",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:ATL@NY",
-   "id": "atl-ny",
-   "note": "6 PM ET. Knicks without Anunoby, McBride, Clarkson and Drummond; Josh Hart day-to-day. Hawks without McCollum and Landale.",
-   "books": [
-    {
-     "book": "Bang The Book listing",
-     "spread": "NY -7.5",
-     "ml": "NY -246 / ATL +203",
-     "total": "218.5"
-    },
-    {
-     "book": "Sportsmole / VegasOdds",
-     "spread": "",
-     "ml": "",
-     "total": "217.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:BOS@SA",
-   "id": "bos-sa",
-   "note": "4 PM ET. Wembanyama 30.4 a game; Boston has lost 4 of 5. Celtics road games average 208.2 total points.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "SA -5.5",
-     "ml": "SA -200 / BOS +167",
-     "total": "211.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "SA -195 / BOS +170",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:MIA@CLE",
-   "id": "mia-cle",
-   "note": "3:30 PM ET. Cleveland without Evan Mobley. Miami has won 4 of 5.",
-   "books": [
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "CLE -116 / MIA +103",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:LAL@MEM",
-   "id": "lal-mem",
-   "note": "4 PM ET. Memphis without Jerami Grant, Cameron Boozer and Scotty Pippen Jr.; Zach Edey doubtful. Luka Doncic averaging 36.3.",
-   "books": [
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "LAL -169 / MEM +148",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:PHX@UTAH",
-   "id": "phx-utah",
-   "note": "5 PM ET. Utah is 1-10 at home and without Lauri Markkanen and Jaren Jackson Jr.",
-   "books": [
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "PHX -202 / UTAH +175",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:ORL@DET",
-   "id": "orl-det",
-   "note": "6 PM ET. Detroit without Cade Cunningham and Jalen Duren; Orlando without Paolo Banchero and on a back-to-back.",
-   "books": [
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "DET -191 / ORL +166",
-     "total": ""
-    }
-   ]
-  },
-  {
-   "key": "NBA:LAC@GS",
-   "id": "lac-gs",
-   "note": "8:30 PM ET. Stephen Curry out. Clippers are 0-9 on the road; Warriors 8-1 at home.",
-   "books": []
-  },
-  {
-   "key": "NBA:NO@POR",
-   "id": "no-por",
-   "note": "9 PM ET (approx.). Portland without Damian Lillard; Ja Morant questionable.",
-   "books": []
-  },
-  {
-   "key": "NBA:MIN@SAC",
-   "id": "min-sac",
-   "note": "9 PM ET. Minnesota without Anthony Edwards and LaMelo Ball; Gobert questionable. Sacramento is 2-16.",
-   "books": []
-  },
-  {
-   "key": "NFL:SEA@SF",
-   "id": "sea-sf",
-   "note": "4:25 PM ET. Brock Purdy out (ankle), Mac Jones starts. Line flipped from 49ers -1.5 to Seahawks -1.5; total 46.5 to 41.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "SEA -1.5",
-     "ml": "SEA -119 / SF +101",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:NE@LAC",
-   "id": "ne-lac",
-   "note": "4:05 PM ET. Both starting QBs out: Drake Maye (Tommy DeVito expected) and Justin Herbert (DJ Uiagalelei, first start). Total crashed from 45.5 to 35.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "NE -3",
-     "ml": "NE -173 / LAC +146",
-     "total": "35.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "LAC -1.5",
-     "ml": "",
-     "total": "35"
-    }
-   ]
-  },
-  {
-   "key": "NFL:WSH@ARI",
-   "id": "wsh-ari",
-   "note": "4:25 PM ET. Cardinals QB Carson Beck out (back); Josh Johnson starts.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "WSH -6.5",
-     "ml": "WSH -344 / ARI +277",
-     "total": "41.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "WSH -7.5",
-     "ml": "WSH -375 / ARI +304",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:ATL@MIN",
-   "id": "atl-min",
-   "note": "1 PM ET. Falcons without WRs Zachariah Branch and Jahan Dotson; Vikings without Jordan Addison and LT Christian Darrisaw.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "MIN -6.5",
-     "ml": "MIN -300 / ATL +245",
-     "total": "41.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "MIN -6.5",
-     "ml": "MIN -316 / ATL +263",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:BAL@HOU",
-   "id": "bal-hou",
-   "note": "1 PM ET. Line moved from Texans -1.5 to -6.5. Ravens without DT Nnamdi Madubuike; Texans without DE Danielle Hunter.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "HOU -6.5",
-     "ml": "HOU -330 / BAL +265",
-     "total": "47.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "HOU -6.5",
-     "ml": "HOU -302 / BAL +253",
-     "total": "46.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:NO@CIN",
-   "id": "no-cin",
-   "note": "1 PM ET. Tee Higgins questionable (hamstring). Bengals moved from -6.5 to -9.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "CIN -9.5",
-     "ml": "CIN -546 / NO +415",
-     "total": "48.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "CIN -9.5",
-     "ml": "CIN -549 / NO +421",
-     "total": "50.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:NYG@IND",
-   "id": "nyg-ind",
-   "note": "1 PM ET. Line flipped from Colts -2.5 to Giants -5.5 or -6.5; total fell 47.5 to 41.5. Colts without CB Charvarius Ward.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "NYG -5.5",
-     "ml": "NYG -252 / IND +210",
-     "total": "41.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "NYG -6.5",
-     "ml": "NYG -300 / IND +251",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:NYJ@MIA",
-   "id": "nyj-mia",
-   "note": "1 PM ET. Line flipped from Dolphins -1.5 to Jets -3.5 or -5.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "NYJ -5.5",
-     "ml": "NYJ -254 / MIA +209",
-     "total": "39.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "NYJ -3.5",
-     "ml": "NYJ -197 / MIA +171",
-     "total": "41"
-    }
-   ]
-  },
-  {
-   "key": "NFL:TEN@JAX",
-   "id": "ten-jax",
-   "note": "1 PM ET. Jaguars without WR Parker Washington and RB Bhayshul Tuten. Spread jumped from 5.5 to 14.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "JAX -14",
-     "ml": "JAX -910 / TEN +610",
-     "total": "48.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "JAX -14.5",
-     "ml": "JAX -1099 / TEN +727",
-     "total": "47.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:LV@CLE",
-   "id": "lv-cle",
-   "note": "8:20 PM ET. Brock Bowers questionable (ankle).",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "CLE -6",
-     "ml": "CLE -286 / LV +234",
-     "total": "38.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "CLE -4.5",
-     "ml": "CLE -230 / LV +198",
-     "total": "40.5"
-    }
-   ]
-  },
-  {
    "key": "NFL:CAR@TB",
    "id": "car-tb",
-   "note": "Monday 8:15 PM ET. Bryce Young and Baker Mayfield both practiced fully Friday.",
+   "note": "8:15 PM ET, ESPN. Panthers 5-5, Bucs 3-7. Bucs beat Carolina 43-13 in October. About 67°F with a chance of showers.",
    "books": [
-    {
-     "book": "DraftKings",
-     "spread": "TB -3",
-     "ml": "TB -166 / CAR +140",
-     "total": "43.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "TB -2.5",
-     "ml": "TB -148 / CAR +131",
-     "total": "43.5"
-    }
+    { "book": "FanDuel (via SBR)", "spread": "", "ml": "", "total": "43.5 (Under -105)" },
+    { "book": "bet365 (via SBR)", "spread": "TB -2.5 (-124)", "ml": "", "total": "" },
+    { "book": "Circa (via VSiN)", "spread": "TB -3 (-118)", "ml": "TB -170 / CAR +150", "total": "43.5" },
+    { "book": "WagerTalk consensus", "spread": "TB -3.5 (-105)", "ml": "", "total": "43.5" }
    ]
   },
   {
-   "key": "NHL:MIN@CHI",
-   "id": "min-chi",
-   "note": "2 PM ET. Wild 18-4; Blackhawks 10-14 and without Patrick Kane (IR).",
+   "key": "NBA:BOS@DAL",
+   "id": "bos-dal",
+   "note": "8 PM ET. Boston lost 126-105 at San Antonio on Sunday. Dallas has won 5 straight at home; its home games went over 2 times in 9.",
    "books": [
-    {
-     "book": "DraftKings",
-     "spread": "MIN -1.5 (-108)",
-     "ml": "MIN -250 / CHI +205",
-     "total": "5.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "MIN -240 / CHI +211",
-     "total": ""
-    }
+    { "book": "FanDuel", "spread": "BOS -3.5", "ml": "BOS -148 / DAL +126", "total": "214.5" }
    ]
   },
   {
-   "key": "NHL:VAN@BOS",
-   "id": "van-bos",
-   "note": "5 PM ET. Canucks 6-21 and 2-10 on the road.",
+   "key": "NBA:SA@MIL",
+   "id": "sa-mil",
+   "note": "8 PM ET. Spurs 17-4, Bucks 3-18. Wembanyama averaging 30.9 points.",
    "books": [
-    {
-     "book": "DraftKings",
-     "spread": "BOS -1.5 (-110)",
-     "ml": "BOS -285 / VAN +230",
-     "total": "6.5"
-    },
-    {
-     "book": "Covers listing",
-     "spread": "",
-     "ml": "BOS -285 / VAN +248",
-     "total": ""
-    }
+    { "book": "FanDuel", "spread": "SA -13.5", "ml": "SA -719 / MIL +520", "total": "223.5" }
+   ]
+  },
+  {
+   "key": "NBA:LAL@HOU",
+   "id": "lal-hou",
+   "note": "7:30 PM ET. Lakers 16-4 on a back-to-back; Rockets 15-5 and 10-1 at home. Steven Adams out for Houston. Line: Rockets -7.5, total 222.5 (most books, per Predictem).",
+   "books": []
+  },
+  {
+   "key": "NBA:OKC@BKN",
+   "id": "okc-bkn",
+   "note": "7:30 PM ET. Thunder 10-10, lost 4 straight, without Holmgren, Jalen Williams and Cason Wallace. Nets 5-14, 1-6 at home. Line: OKC -8.5, total 224.5 (most books, per Predictem).",
+   "books": []
+  },
+  { "key": "NBA:WSH@CHA", "id": "wsh-cha", "note": "7 PM ET.", "books": [] },
+  { "key": "NBA:DEN@DET", "id": "den-det", "note": "7 PM ET. Denver 11-7 lost at Toronto Sunday; Detroit 12-7 leads the Central.", "books": [] },
+  { "key": "NBA:NO@SAC", "id": "no-sac", "note": "10 PM ET. Pelicans 6-15, Kings 2-17. Both played Sunday.", "books": [] },
+  {
+   "key": "NHL:OTT@NSH",
+   "id": "ott-nsh",
+   "note": "Ottawa without Foegele and Eklund. Nashville power play 23.1%, Ottawa 11.9%.",
+   "books": [
+    { "book": "Bang The Book listing", "spread": "OTT -1.5 (+190)", "ml": "OTT -135 / NSH +114", "total": "6.5" }
+   ]
+  },
+  {
+   "key": "NHL:MTL@UTAH",
+   "id": "mtl-utah",
+   "note": "9:30 PM ET. Montreal has lost 4 straight; Utah lost 7-4 at Dallas Saturday.",
+   "books": [
+    { "book": "DraftKings", "spread": "", "ml": "MTL -110 / UTAH -110", "total": "" }
    ]
   }
  ],
  "picks": [
-  {
-   "game": "NBA:DEN@TOR",
-   "pick": "Nuggets -3.5",
-   "est": 55,
-   "odds": -110,
-   "book": "Bang The Book listing",
-   "why": "Toronto is without Kawhi Leonard and RJ Barrett and is 3-7 at home. Denver is 6-2 on the road."
-  },
-  {
-   "game": "NBA:ATL@NY",
-   "pick": "Under 218.5",
-   "est": 54,
-   "odds": -110,
-   "book": "Bang The Book listing",
-   "why": "Knicks games are 12 of 18 to the under, both defenses rank top 6, and New York is short four rotation players."
-  },
-  {
-   "game": "NBA:BOS@SA",
-   "pick": "Under 211.5",
-   "est": 52.5,
-   "odds": -110,
-   "book": "DraftKings",
-   "why": "Celtics road games average 208.2 points and Boston plays slow, but the line already dropped from 214.5, so this is a lean, not a bet."
-  }
+  { "game": "NFL:CAR@TB", "pick": "Under 43.5", "est": 54, "odds": -105, "book": "FanDuel", "why": "Carolina's road games have gone under in 10 of the last 11, and Tampa Bay runs the ball and keeps the clock moving with a top-3 defense over the last six weeks." }
  ],
  "props": [],
  "news": [
-  {
-   "league": "NFL",
-   "head": "Brock Purdy ruled out vs. Seahawks; Mac Jones to start",
-   "body": "The 49ers ruled out Purdy with an ankle sprain. He does not need surgery. Mac Jones starts at 4:25 PM ET, and the line flipped to Seattle.",
-   "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start",
-   "src": "NFL.com",
-   "img": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/ighlbjgahppbwlzzayzq"
-  },
-  {
-   "league": "NFL",
-   "head": "Herbert out; DJ Uiagalelei makes first start vs. Patriots",
-   "body": "Justin Herbert is still in concussion protocol. Uiagalelei makes his first career start, and the Patriots are also without Drake Maye.",
-   "url": "https://www.nfl.com/news/chargers-justin-herbert-concussion-out-dj-uiagalelei-first-career-start-patriots",
-   "src": "NFL.com",
-   "img": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/famnc8jpydulvjhq23g5"
-  },
-  {
-   "league": "NFL",
-   "head": "Week 12 injury report: Purdy, Herbert, Higgins, Bowers",
-   "body": "Tee Higgins (hamstring) and Brock Bowers (ankle) are questionable. Cardinals QB Carson Beck is out, so Josh Johnson starts.",
-   "url": "https://www.sportsbettingdime.com/news/nfl/week-12-nfl-injury-report-latest-brock-purdy-justin-herbert-tee-higgins-brock-bowers-more/",
-   "src": "SportsBettingDime",
-   "img": "https://www.sportsbettingdime.com/app/uploads/2026/11/2026-11-08T210349Z_1551279217_MT1USATODAY30316115_RTRMADP_3_NFL-HOUSTON-TEXANS-AT-LOS-ANGELES-CHARGERS-scaled.jpg"
-  },
-  {
-   "league": "NFL",
-   "head": "Jaguars' Parker Washington out; Bears' Loveland week to week",
-   "body": "Jacksonville will be without Washington (shoulder) against Tennessee. Chicago tight end Colston Loveland has a knee injury.",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-27",
-   "src": "NFL.com",
-   "img": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/blv2c04rcgk5k4gfejyy"
-  },
-  {
-   "league": "NBA",
-   "head": "Wizards fire Brian Keefe after blowout loss",
-   "body": "Washington fired Keefe after a 116-91 loss to Orlando in which it trailed by 30 at halftime. Adam Caporn is the interim coach.",
-   "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
-   "src": "ESPN",
-   "img": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752813_1024x576_16%2D9.jpg"
-  },
-  {
-   "league": "NBA",
-   "head": "Thunder lose fourth straight, fall to Bucks",
-   "body": "Milwaukee beat short-handed Oklahoma City 119-111. Shai Gilgeous-Alexander scored 34.",
-   "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
-   "src": "ESPN",
-   "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752839_1024x576_16%2D9.jpg"
-  },
-  {
-   "league": "NHL",
-   "head": "Blackhawks put Patrick Kane on injured reserve",
-   "body": "Kane has a lower-body injury and will miss at least seven days, including today's game against Minnesota.",
-   "url": "https://www.espn.com/nhl/story/_/id/50615550/chicago-blackhawks-place-patrick-kane-injured-reserve",
-   "src": "ESPN",
-   "img": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752239_1296x729_16%2D9.jpg"
-  },
-  {
-   "league": "NHL",
-   "head": "Flyers sit Matvei Michkov for 'internal team matter'",
-   "body": "Philadelphia scratched its leading goal scorer Friday against Vancouver. Coach Rick Tocchet would not say more.",
-   "url": "https://www.espn.com/nhl/story/_/id/50613799/flyers-sit-matvei-michkov-due-internal-team-matter",
-   "src": "ESPN",
-   "img": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1230%2Fr1433376_1296x729_16%2D9.jpg"
-  }
+  { "league": "NFL", "head": "Panthers at Buccaneers: MNF preview and picks", "body": "Tampa Bay leans on Bucky Irving and the league's heaviest run game against a Carolina defense that gave up 258 rushing yards in October's meeting.", "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026", "src": "Covers", "img": "https://img.covers.com/cms/covers/fa0b546e-3607-4117-a952-4abfa77e09eb.webp" },
+  { "league": "NFL", "head": "Why the under is SBR's best bet on Monday night", "body": "Carolina's road games keep going under, and Tampa has the third-highest time of possession in the league.", "url": "https://www.sportsbookreview.com/picks/nfl/panthers-vs-buccaneers-prediction-odds-picks-week-12-2026/", "src": "Sportsbook Review", "img": "https://img.sportsbookreview.com/uploads/f88fcc18-2dcb-4973-898c-f6c424e33386.JPG?auto=format&auto=compress&h=675&w=1200&fit=crop" },
+  { "league": "NBA", "head": "Rockets vs. Lakers injury report", "body": "Steven Adams is out for Houston. The Lakers play the second night of a back-to-back after winning in Memphis.", "url": "https://sports.yahoo.com/nba/articles/november-30th-injury-report-houston-000031416.html", "src": "Yahoo Sports", "img": "https://s.yimg.com/lo/mysterio/api/f53aa03c05391e97830e7c145cf88d5f95300fb29c64727d7701e4d78db2f60a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_houston_astros_articles_451%2F471c70409fe669b0a3fd3f0aa07d505e.jpg" },
+  { "league": "NBA", "head": "Lakers at Rockets: odds and pick", "body": "Houston is 10-1 at home, but Luka Doncic leads the league at 36.3 points and the Lakers rarely lose by 8 or more.", "url": "https://www.predictem.com/nba/lakers-at-rockets-betting-odds-nba-expert-pick-for-november-30/", "src": "Predictem", "img": "https://media.predictem.com/wp-content/uploads/2026/11/los-angeles-lakers-at-houston-rockets-nba-2026-11-30-v2.jpg" },
+  { "league": "NBA", "head": "Short-handed Thunder visit Brooklyn", "body": "OKC has lost four straight and is missing Chet Holmgren, Jalen Williams and Cason Wallace.", "url": "https://www.predictem.com/nba/thunder-at-nets-nba-preview-monday-odds-trends-and-expert-pick/", "src": "Predictem", "img": "https://media.predictem.com/wp-content/uploads/2026/11/oklahoma-city-thunder-at-brooklyn-nets-nba-2026-11-30-v2.jpg" },
+  { "league": "NBA", "head": "Celtics at Mavericks: odds and trends", "body": "Boston is a 3.5-point favorite in Dallas a night after losing by 21 in San Antonio. Dallas has won five straight at home.", "url": "https://www.fanduel.com/research/mavericks-vs-celtics-prediction-nba-odds-spread-best-bets-for-11-30-2026", "src": "FanDuel Research", "img": "https://cdn.sanity.io/images/pbwem9y5/ch_production/59637fa7952fd0fc6536dd8963881f43b0e7f6e6-3936x2632.jpg?rect=0,342,3936,1948&w=964&h=477" },
+  { "league": "NBA", "head": "Wembanyama's 40 keeps Spurs on top", "body": "Sunday recap: San Antonio beat Boston 126-105 and Luka Doncic held off Memphis.", "url": "https://cbnc.com/monday-morning-nba-recap-november-30-2026/", "src": "CBNC", "img": "https://cbnc.com/wp-content/uploads/2026/11/25.09.16-NBA-Morning-Update-Rick-Ostentoski-Getty-Images-28.png" },
+  { "league": "NHL", "head": "Canadiens at Mammoth preview with line combinations", "body": "Montreal has lost four straight and Utah is coming off a 7-4 loss in Dallas. The moneyline is a pick'em.", "url": "https://insidetherink.com/nhl-game-preview-montreal-canadiens-at-utah-mammoth-with-line-combinations-11-30-2026/", "src": "Inside The Rink", "img": "" }
  ],
  "players": {
-  "Mac Jones": {
-   "why": "Starts for the 49ers in place of Brock Purdy (ankle)."
-  },
-  "DJ Uiagalelei": {
-   "why": "First career start for the Chargers with Justin Herbert in concussion protocol."
-  },
-  "Josh Johnson": {
-   "why": "Starts for Arizona with Carson Beck out (back)."
-  },
-  "Jamal Murray": {
-   "why": "Averaging 26.4 points for Denver."
-  },
-  "Scottie Barnes": {
-   "why": "Averaging 25.5 points for Toronto, carrying more with Kawhi Leonard out."
-  },
-  "Jalen Brunson": {
-   "why": "Averaging 26.2 points and 6.0 assists; the Knicks are thin around him tonight."
-  },
-  "Victor Wembanyama": {
-   "why": "Averaging 30.4 points for the 16-4 Spurs."
-  },
-  "Luka Doncic": {
-   "why": "Averaging 36.3 points; the Lakers are 7-2 on the road."
-  },
-  "Tee Higgins": {
-   "why": "Questionable with a hamstring injury; check before 1 PM."
-  },
-  "Brock Bowers": {
-   "why": "Questionable with an ankle injury for Sunday night in Cleveland."
-  }
+  "Bucky Irving": { "why": "893 rushing yards, 95+ in four of his last six games; he got 75% of Tampa's carries last week." },
+  "Bryce Young": { "why": "5 interceptions in his last 5 games and sacked 3+ times in each; benched in the October loss to Tampa." },
+  "Chuba Hubbard": { "why": "831 rushing yards and 9 touchdowns; gets almost all of Carolina's red-zone carries." },
+  "Luka Doncic": { "why": "Leads the NBA at 36.3 points; played 36 minutes Sunday, so watch fatigue on the back-to-back." },
+  "Shai Gilgeous-Alexander": { "why": "32.0 points a game and carrying more with Holmgren and Jalen Williams out." },
+  "Victor Wembanyama": { "why": "30.9 points and 12.6 rebounds a game; scored 40 against Boston on Sunday." },
+  "Cooper Flagg": { "why": "24.8 points, 6.8 assists a game for a Dallas team that has won five straight at home." }
  }
 }
