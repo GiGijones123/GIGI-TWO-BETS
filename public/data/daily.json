@@ -1,324 +1,315 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T13:10:00Z",
-  "label": "Wednesday, Dec 2",
+  "date": "2026-12-03",
+  "updated": "2026-12-03T13:15:00Z",
+  "label": "Thursday, Dec 3",
   "report": {
-    "headline": "One small edge: Bucks +8.5 vs Knicks",
-    "summary": "A busy Wednesday with 11 NBA games and 3 NHL games, but no NFL or college football. Only Knicks at Bucks had prices we could confirm at named books, and the Bucks getting 8.5 points is a thin C edge, so bet small or skip it.",
+    "headline": "TNF lean: Chiefs-Rams Under 42.5",
+    "summary": "A light Thursday: Chiefs at Rams on Thursday Night Football, 3 NBA games and 12 NHL games. The one bet we like is the Under in Chiefs-Rams, a B edge built on two top defenses and a banged-up Rams receiver room; nothing in the NBA or NHL had confirmed prices worth betting.",
     "slate": [
-      "11 NBA games",
-      "3 NHL games",
-      "No NFL or college football today"
+      "1 NFL game (Thursday Night Football)",
+      "3 NBA games",
+      "12 NHL games",
+      "No college football today"
     ],
     "picks": [
       {
-        "game": "NBA:NY@MIL",
-        "label": "NBA · Knicks at Bucks",
-        "kind": "spread",
-        "pick": "Bucks +8.5",
+        "game": "NFL:KC@LAR",
+        "label": "NFL · Chiefs at Rams",
+        "kind": "total",
+        "pick": "Under 42.5",
         "est": 54,
-        "odds": -110,
+        "odds": -102,
         "book": "DraftKings",
         "up": [
-          "The Knicks played last night in Chicago and lost 123-117 as 8.5-point favorites, so tonight is the second game in two nights, on the road",
-          "New York has a long questionable list: OG Anunoby (calf), Josh Hart (calf), Jordan Clarkson (foot) and Miles McBride (adductor), and Andre Drummond is out",
-          "Milwaukee is 11-11 against the spread despite a 4-18 record, so the points have often been enough",
-          "Same number at DraftKings, BetMGM, Caesars and Fanatics (+8.5 at -110), so there is no better price to wait for"
+          "Two strong defenses: Kansas City allows 16.0 points a game and the fewest touchdowns in the NFL (15); the Rams have held four straight opponents to 13 points or fewer",
+          "The Rams are without their top two receivers, Puka Nacua and Davante Adams (both on IR), plus starting center Coleman Shelton",
+          "Kansas City is missing two starting offensive linemen, Trey Smith and Jaylon Moore",
+          "Only one of the Rams' five home games has gone over the total",
+          "The total opened at 43.5 and has dropped to 42.5 at DraftKings and FanDuel, so bettors are leaning the same way"
         ],
         "down": [
-          "The Bucks are 4-18 and only 3-9 at home, and Myles Turner (knee) is out",
-          "The Knicks won the first meeting 117-85 in New York",
-          "Milwaukee gives up 119.5 points a game, so a Knicks blowout is very possible if their starters play"
+          "The game is indoors with no weather to slow it down, and Patrick Mahomes is 13-0 in domes",
+          "Kenneth Walker is back for Kansas City and the Rams run for 142.8 yards a game, so long drives and a late field goal or two can push it over",
+          "The drop already ate some of the value; at 41.5 or lower, skip it"
         ]
       }
     ],
     "avoid": [
-      "Knicks moneyline at about -325. You risk a lot to win a little on a tired team.",
-      "Thunder -11.5 vs Nets. Oklahoma City is 1-9 against the spread in its last 10 and is missing Jalen Williams, Chet Holmgren and Cason Wallace, but the price comes from a page with no book named.",
-      "Big 11-game NBA parlays. Every leg must hit and the book keeps extra on each one."
+      "Heat moneyline (about -490) and Blazers moneyline (about -400). You risk a lot to win a little.",
+      "Chiefs -2.5. The Rams have won five straight and covered five of their last six, and the price moved a full point toward Kansas City already.",
+      "Parlays stacking TNF with NBA favorites. Every leg must hit and the book keeps extra on each one."
     ],
     "watch": [
-      "Knicks injury report before 8 PM ET. If Anunoby and Hart both play, the Bucks pick gets weaker; if both sit, it gets a little stronger.",
-      "Timberwolves at Clippers (10:30 PM ET): Minnesota is 16-6 and has covered about 3 of every 4 games, but Anthony Edwards, LaMelo Ball and Donte DiVincenzo are all out. Lines seen were -4.5 and -5.5 with no book named.",
-      "Kings at Suns: Phoenix -10.5, but the Suns are 0-4 straight up and against the spread in their last four. Zach LaVine (knee) is questionable for Sacramento.",
-      "Pacers at Hawks: one preview says Tyrese Haliburton will sit the second night of back-to-backs. Atlanta was listed at -6.5 with no book named.",
-      "NHL: Montreal's starting goalie is not confirmed (Jakub Dobes or Jacob Fowler). Wait for the starter before betting Lightning at Canadiens."
+      "Cavaliers at Bulls (8 PM ET): James Harden is day to day with an illness. If he sits, Chicago (won four straight) at +130 to +140 gets interesting; if he plays, pass.",
+      "Chiefs at Rams final injury report: Joshua Ezeudu and Peter Woods are questionable for Kansas City. Check that the total is still 42.5 before betting the Under.",
+      "Trail Blazers -10.5 vs Jazz: both teams are missing stars (Lillard and Sharpe for Portland, Markkanen and Jackson Jr. for Utah). Lines seen had no book named.",
+      "NHL: no confirmed odds yet. Wild at Kings may get Quinn Hughes back for Minnesota; the Kings have won six of seven."
     ],
-    "note": "Yesterday's Bulls +8.5 won: Chicago beat the Knicks 123-117. These are estimates, not sure things. C means a thin edge, so bet half a unit or less."
+    "note": "Yesterday's Bucks +8.5 won: Milwaukee beat the Knicks 114-103. These are estimates, not sure things. A B grade is a real but small edge, so stick to one unit or less."
   },
   "games": [
     {
-      "key": "NBA:NY@MIL",
-      "id": "ny-mil",
-      "note": "8 PM ET. Knicks (12-9) on the second night of a back-to-back after losing in Chicago; Bucks (4-18) without Myles Turner.",
+      "key": "NFL:KC@LAR",
+      "id": "kc-lar",
+      "note": "8:15 PM ET, Prime Video, SoFi Stadium (indoors). Chiefs 8-3, Rams 7-4 on a five-game win streak. Rams without Puka Nacua and Davante Adams (both on IR).",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "NY -8.5",
-          "ml": "NY -324 / MIL +261",
-          "total": "221.5"
-        },
-        {
-          "book": "BetMGM",
-          "spread": "NY -8.5",
-          "ml": "NY -325 / MIL +260",
-          "total": "220.5"
-        },
-        {
-          "book": "Caesars",
-          "spread": "NY -8.5",
-          "ml": "NY -335 / MIL +260",
-          "total": "220.5"
+          "spread": "KC -2.5 (-106)",
+          "ml": "KC -130 / LAR +110",
+          "total": "42.5 (o -118 / u -102)"
         },
         {
           "book": "FanDuel",
-          "spread": "NY -8.5",
-          "ml": "NY -320 / MIL +260",
-          "total": "219.5"
+          "spread": "KC -1.5 (-110)",
+          "ml": "KC -124 / LAR +106",
+          "total": "42.5 (o -115 / u -105)"
+        },
+        {
+          "book": "Bovada",
+          "spread": "KC -2.5 (-112)",
+          "ml": "KC -137 / LAR +117",
+          "total": "43 (o -108 / u -112)"
         }
       ]
     },
     {
-      "key": "NBA:MIN@LAC",
-      "id": "min-lac",
-      "note": "10:30 PM ET. Wolves 16-6 but without Edwards, LaMelo Ball and DiVincenzo; Clippers 5-15, no Bradley Beal.",
+      "key": "NBA:WSH@MIA",
+      "id": "wsh-mia",
+      "note": "7:30 PM ET. Heat 13-7, Wizards 7-14. Washington's Tristan Vukcevic is ruled out.",
       "books": [
         {
-          "book": "Pick Dawgz (no book named)",
-          "spread": "MIN -4.5",
-          "ml": "MIN -200 / LAC +167",
-          "total": "216.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:BKN@OKC",
-      "id": "bkn-okc",
-      "note": "8 PM ET. Thunder 11-10 and 1-9 ATS in last 10, missing Jalen Williams, Holmgren and Wallace.",
-      "books": [
+          "book": "FanDuel",
+          "spread": "MIA -10.5",
+          "ml": "MIA -490 / WSH +380",
+          "total": "231.5"
+        },
         {
-          "book": "Pick Dawgz (no book named)",
-          "spread": "OKC -11.5",
-          "ml": "OKC -650 / BKN +470",
-          "total": "221.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:SAC@PHX",
-      "id": "sac-phx",
-      "note": "9 PM ET. Kings 2-18; Suns 9-11 and lost four straight. Zach LaVine questionable.",
-      "books": [
-        {
-          "book": "Pick Dawgz (no book named)",
-          "spread": "PHX -10.5",
-          "ml": "PHX -400 / SAC +315",
-          "total": "224.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:IND@ATL",
-      "id": "ind-atl",
-      "note": "8 PM ET. Hawks 5-1 ATS in last 6; Haliburton may sit the back-to-back.",
-      "books": [
-        {
-          "book": "VegasOdds (no book named)",
-          "spread": "ATL -6.5",
-          "ml": "",
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "MIA -478 / WSH +368",
           "total": ""
         }
       ]
     },
     {
-      "key": "NBA:LAL@NO",
-      "id": "lal-no",
-      "note": "8 PM ET. Pelicans allow 120.4 points a game. Total seen at 229.5.",
+      "key": "NBA:CLE@CHI",
+      "id": "cle-chi",
+      "note": "8 PM ET. Cavaliers 9-12, lost four straight, 2-7 on the road, Evan Mobley out, James Harden day to day (illness). Bulls 8-12, won four straight, Norman Powell out.",
       "books": [
         {
-          "book": "VegasOdds (no book named)",
+          "book": "FanDuel",
           "spread": "",
-          "ml": "",
-          "total": "229.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:MEM@DET",
-      "id": "mem-det",
-      "note": "7 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NBA:DEN@PHI",
-      "id": "den-phi",
-      "note": "7 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NBA:CHA@BOS",
-      "id": "cha-bos",
-      "note": "7:30 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NBA:TOR@SA",
-      "id": "tor-sa",
-      "note": "8 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NBA:ORL@DAL",
-      "id": "orl-dal",
-      "note": "8 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NHL:TB@MTL",
-      "id": "tb-mtl",
-      "note": "7:30 PM ET. Lightning 16-8-2 with Vasilevskiy; Canadiens 14-9-5, starter not confirmed.",
-      "books": [
-        {
-          "book": "Doc's Sports (no book named)",
-          "spread": "",
-          "ml": "MTL -125 / TB +112",
-          "total": "6.5"
+          "ml": "CLE -162 / CHI +136",
+          "total": ""
         },
         {
-          "book": "Picks and Parlays (no book named)",
+          "book": "DraftKings",
           "spread": "",
-          "ml": "MTL -130 / TB +110",
-          "total": "5.5"
+          "ml": "CLE -155 / CHI +130",
+          "total": ""
+        },
+        {
+          "book": "Consensus (no book named)",
+          "spread": "CLE -3.5 (opened -4.5)",
+          "ml": "",
+          "total": "237 (opened 239.5)"
         }
       ]
     },
     {
-      "key": "NHL:PIT@STL",
-      "id": "pit-stl",
-      "note": "8 PM ET. Blues 14-10-3 (Joel Hofer); Penguins 9-16-2 (Arturs Silovs).",
+      "key": "NBA:UTAH@POR",
+      "id": "utah-por",
+      "note": "10 PM ET. Blazers 14-7, Jazz 5-17. Utah without Lauri Markkanen and Jaren Jackson Jr.; Portland without Damian Lillard and Shaedon Sharpe.",
       "books": [
         {
-          "book": "Doc's Sports (no book named)",
+          "book": "FanDuel",
           "spread": "",
-          "ml": "STL -135 / PIT +126",
-          "total": "6.5"
+          "ml": "POR -375 / UTAH +300",
+          "total": ""
+        },
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "POR -406 / UTAH +319",
+          "total": ""
+        },
+        {
+          "book": "Consensus (no book named)",
+          "spread": "POR -10.5",
+          "ml": "",
+          "total": "224.5"
         }
       ]
     },
     {
-      "key": "NHL:WPG@UTAH",
-      "id": "wpg-utah",
-      "note": "9:30 PM ET. Mammoth 15-11-3 (Karel Vejmelka); Jets 14-11-4 (Stuart Skinner).",
-      "books": [
-        {
-          "book": "Doc's Sports (no book named)",
-          "spread": "",
-          "ml": "UTAH -130 / WPG +117",
-          "total": "6.5"
-        }
-      ]
+      "key": "NHL:FLA@TOR",
+      "id": "fla-tor",
+      "note": "7 PM ET. NHL.com says Sergei Bobrovsky starts against Florida (3-9-3, .879 this season).",
+      "books": []
+    },
+    {
+      "key": "NHL:NJ@OTT",
+      "id": "nj-ott",
+      "note": "7 PM ET. Devils (20-8-0) have won five straight; Ottawa (18-8-3) leads the Atlantic.",
+      "books": []
+    },
+    {
+      "key": "NHL:COL@DET",
+      "id": "col-det",
+      "note": "7 PM ET. Colorado is 17-7-3, fifth in NHL.com's Super 16.",
+      "books": []
+    },
+    {
+      "key": "NHL:SJ@NYR",
+      "id": "sj-nyr",
+      "note": "7 PM ET. Sharks (12-16-2) lost two straight; Rangers (14-12-1) lost 5-0 to Carolina last time.",
+      "books": []
+    },
+    {
+      "key": "NHL:CBJ@CAR",
+      "id": "cbj-car",
+      "note": "7 PM ET. Carolina (21-3-3) has won five in a row and has points in 10 straight.",
+      "books": []
+    },
+    {
+      "key": "NHL:NYI@PHI",
+      "id": "nyi-phi",
+      "note": "7:30 PM ET. Islanders are 13-9-5.",
+      "books": []
+    },
+    {
+      "key": "NHL:CHI@NSH",
+      "id": "chi-nsh",
+      "note": "8 PM ET. Nashville is 14-7-6.",
+      "books": []
+    },
+    {
+      "key": "NHL:BUF@CGY",
+      "id": "buf-cgy",
+      "note": "8 PM ET.",
+      "books": []
+    },
+    {
+      "key": "NHL:WSH@EDM",
+      "id": "wsh-edm",
+      "note": "8 PM ET. Oilers 19-7-4; Capitals 13-12-0; Ovechkin has no goal in 20 straight games.",
+      "books": []
+    },
+    {
+      "key": "NHL:DAL@SEA",
+      "id": "dal-sea",
+      "note": "10 PM ET. Dallas is 17-8-2.",
+      "books": []
+    },
+    {
+      "key": "NHL:UTAH@VGK",
+      "id": "utah-vgk",
+      "note": "10 PM ET. Vegas 16-7-6, Utah 16-11-3.",
+      "books": []
+    },
+    {
+      "key": "NHL:MIN@LA",
+      "id": "min-la",
+      "note": "10 PM ET. Wild (19-5-6) may get Quinn Hughes back; Kings (11-12-2) have won six of seven.",
+      "books": []
     }
   ],
   "picks": [
     {
-      "game": "NBA:NY@MIL",
-      "pick": "Bucks +8.5",
+      "game": "NFL:KC@LAR",
+      "pick": "Under 42.5",
       "est": 54,
-      "odds": -110,
+      "odds": -102,
       "book": "DraftKings",
-      "why": "The Knicks lost in Chicago last night and have four players questionable, while the Bucks are 11-11 against the spread. A thin edge only."
+      "why": "Kansas City allows 16 points a game, the Rams have held four straight teams to 13 or fewer, and the Rams are without Puka Nacua and Davante Adams."
     }
   ],
   "props": [],
   "news": [
     {
+      "league": "NFL",
+      "head": "Chiefs vs. Rams odds: total drops before TNF",
+      "body": "Kansas City moved from 1.5 to 2.5-point road favorites at DraftKings after Kenneth Walker practiced fully, and the total fell from 43.5 to 42.5.",
+      "url": "https://www.si.com/betting/chiefs-vs-rams-odds-total-drops-ahead-of-thursday-night-football-in-nfl-week-13-2026",
+      "src": "SI",
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_280,w_3496,h_1966/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m8vdmt26qwtwt1pzpq.jpg"
+    },
+    {
+      "league": "NFL",
+      "head": "TNF betting primer: Chiefs at Rams",
+      "body": "The Rams have won five straight and covered five of their last six; Kansas City is 2-4 against the spread on the road but 6-2 as a favorite.",
+      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-chiefs-vs-rams/",
+      "src": "BettingPros",
+      "img": "https://www.bettingpros.com/img/kenneth_Walker_chiefs_5-1.jpg/1470x650.webp"
+    },
+    {
       "league": "NBA",
-      "head": "Redick: Luka being reffed by 'football rules'",
-      "body": "Lakers coach JJ Redick plans to contact the league office about how Luka Doncic is officiated after his free throw attempts dropped over seven games.",
-      "url": "https://www.espn.com/nba/story/_/id/50650972/lakers-redick-league-luka-doncic-officiating",
+      "head": "Bucks beat Towns-less Knicks 114-103",
+      "body": "Kyle Kuzma scored 23 and Kel'el Ware had 18 and 13 as Milwaukee won its third straight. Karl-Anthony Towns sat with Achilles soreness and New York has lost four in a row.",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910080",
       "src": "ESPN",
-      "img": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fr1753879_1296x729_16%2D9.jpg"
+      "img": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910080.png?templateId=espn.com.share.1"
     },
     {
       "league": "NBA",
-      "head": "Luka urged NBA not to ban Spurs fan for shove",
-      "body": "Sources say Doncic contacted the fan who shoved him in San Antonio and asked the league not to discipline him. No further discipline is planned.",
-      "url": "https://www.espn.com/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove",
+      "head": "Short-handed 76ers top Jokic, Nuggets",
+      "body": "Tyrese Maxey and VJ Edgecombe each scored 26 as Philadelphia won 119-103 without LeBron James, Joel Embiid and Jaylen Brown. Denver has lost four of five.",
+      "url": "https://www.espn.com/nba/recap?gameId=401910077",
       "src": "ESPN",
-      "img": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fr1753833_1024x576_16%2D9.jpg"
+      "img": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910077.png?templateId=espn.com.share.1"
     },
     {
-      "league": "NFL",
-      "head": "Saints QB Tyler Shough out indefinitely",
-      "body": "Shough separated his shoulder in Sunday's loss to the Bengals and doctors see it as about a six-week injury. Spencer Rattler takes over.",
-      "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+      "league": "NBA",
+      "head": "NBA Power Rankings: every team's big weakness",
+      "body": "ESPN's new 1-30 list has San Antonio, Houston, the Lakers and Philadelphia at the top, with Sacramento (2-18) last.",
+      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
       "src": "ESPN",
-      "img": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1753167_1296x729_16%2D9.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "Cowboys waive pass rusher Von Miller",
-      "body": "Dallas released the 37-year-old, the active leader with 139.5 career sacks. He had one sack in 12 games this season.",
-      "url": "https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader",
-      "src": "ESPN",
-      "img": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fr1754194_1296x729_16%2D9.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "Seahawks put QB Drew Lock on IR",
-      "body": "Seattle placed Lock on injured reserve with a lingering elbow injury, a day after keeping Sam Darnold as the starter.",
-      "url": "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
-      "src": "ESPN",
-      "img": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0915%2Fr1717192_1296x729_16%2D9.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "Ex-Ravens DT Haloti Ngata dies at 42",
-      "body": "Police said deputies found a medical emergency at his Utah home on Monday. Nothing suspicious was found; the medical examiner will rule on the cause.",
-      "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-      "src": "ESPN",
-      "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2014%2F0823%2Fnfl_a_ngata_mb_1296x729.jpg"
+      "img": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fnba_power_rankings_26_12_02_16x9.jpg"
     },
     {
       "league": "NHL",
-      "head": "Bruins retire Patrice Bergeron's No. 37",
-      "body": "Bergeron's number went to the TD Garden rafters before Tuesday's game against Colorado, with Bobby Orr and Ray Bourque there.",
-      "url": "https://www.espn.com/nhl/story/_/id/50659864/patrice-bergeron-no-37-lifted-rafters-bruins-greats-join-pregame-tribute",
-      "src": "ESPN",
-      "img": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1202%2Fr1754339_1296x729_16%2D9.jpg"
+      "head": "Devils, Hurricanes each after sixth straight win",
+      "body": "NHL.com's preview of Thursday's 12 games, led by first-place Ottawa hosting New Jersey and Carolina hosting Columbus.",
+      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-3-2026",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796264574/prd/kx53o2yeuw7uagz8bqwb.png"
     },
     {
       "league": "NHL",
-      "head": "Bruins' Elias Lindholm has wrist surgery",
-      "body": "Lindholm will be checked again in four months before a return date is set. He was hurt Nov. 29 against Vancouver.",
-      "url": "https://www.espn.com/nhl/story/_/id/50656535/bruins-elias-lindholm-wrist-surgery-reevaluated-4-months",
-      "src": "ESPN",
-      "img": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0225%2Fr1456343_1296x729_16%2D9.jpg"
+      "head": "Hedman on IR; Kucherov, Hagel likely out",
+      "body": "NHL.com's league-wide injury report, with Tampa Bay hit hardest and updates on Quinn Hughes, David Pastrnak and others.",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796227318/prd/d7g1vcb5k72kjpghj6se.jpg"
     },
     {
       "league": "NHL",
-      "head": "Kraken offer sheet to Red Wings' Simon Edvinsson",
-      "body": "Seattle signed the restricted free agent defenseman to a two-year, $19 million offer sheet. Detroit has seven days to match.",
-      "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
-      "src": "ESPN",
-      "img": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fr1754082_1296x729_16%2D9.jpg"
+      "head": "Super 16: Carolina stays No. 1",
+      "body": "Carolina (21-3-3) tops NHL.com's power rankings, ahead of Minnesota, New Jersey and Edmonton.",
+      "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-3-2026",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796243789/prd/spzmopgi7itlks1uuyez.jpg"
     }
   ],
   "players": {
-    "Jalen Brunson": {
-      "why": "Averaging 25.9 points; second night of a back-to-back tonight."
+    "Patrick Mahomes": {
+      "why": "2,883 yards, 22 TD, 4 INT; 13-0 in domes in his career. Two starting linemen are out tonight."
     },
-    "Tyler Herro": {
-      "why": "Leads Milwaukee at 22.2 points a game with Myles Turner out."
+    "Matthew Stafford": {
+      "why": "2,763 yards, 19 TD, 11 INT; playing without Puka Nacua and Davante Adams."
     },
-    "Shai Gilgeous-Alexander": {
-      "why": "Averaging 32 points with Jalen Williams and Chet Holmgren out."
+    "Kenneth Walker III": {
+      "why": "872 rushing yards and 11 total TD; back after missing three games with a groin injury."
     },
-    "Devin Booker": {
-      "why": "Averaging 24.8 points; Phoenix has lost four straight."
+    "Kyren Williams": {
+      "why": "Rams lead back; the Rams run for 142.8 yards a game."
     },
-    "Darius Garland": {
-      "why": "Clippers' top scorer at 20.1 points with Bradley Beal out."
+    "James Harden": {
+      "why": "Day to day with an illness; Cleveland has lost four straight."
+    },
+    "Anthony Davis": {
+      "why": "Averaging 25.3 points and 10.1 rebounds for Washington."
     }
   }
 }
