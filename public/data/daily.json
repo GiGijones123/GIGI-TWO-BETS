@@ -1,315 +1,340 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T13:15:00Z",
-  "label": "Thursday, Dec 3",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T12:50:00Z",
+  "label": "Friday, Dec 4",
   "report": {
-    "headline": "TNF lean: Chiefs-Rams Under 42.5",
-    "summary": "A light Thursday: Chiefs at Rams on Thursday Night Football, 3 NBA games and 12 NHL games. The one bet we like is the Under in Chiefs-Rams, a B edge built on two top defenses and a banged-up Rams receiver room; nothing in the NBA or NHL had confirmed prices worth betting.",
+    "headline": "Title Friday lean: NDSU-New Mexico Under",
+    "summary": "Five college football title games, two NBA Cup quarterfinals and four NHL games. Our one bet is the Under 39.5 in the Mountain West title game, a small C edge built on two of the best defenses in the country; most other lines look fair, so it is a light day on purpose.",
     "slate": [
-      "1 NFL game (Thursday Night Football)",
-      "3 NBA games",
-      "12 NHL games",
-      "No college football today"
+      "5 college football conference title games",
+      "2 NBA Cup quarterfinals",
+      "4 NHL games",
+      "No NFL today"
     ],
     "picks": [
       {
-        "game": "NFL:KC@LAR",
-        "label": "NFL · Chiefs at Rams",
+        "game": "COLLEGE:NDSU@UNM",
+        "label": "College · North Dakota State at New Mexico (Mountain West title)",
         "kind": "total",
-        "pick": "Under 42.5",
+        "pick": "Under 39.5",
         "est": 54,
-        "odds": -102,
+        "odds": -110,
         "book": "DraftKings",
         "up": [
-          "Two strong defenses: Kansas City allows 16.0 points a game and the fewest touchdowns in the NFL (15); the Rams have held four straight opponents to 13 points or fewer",
-          "The Rams are without their top two receivers, Puka Nacua and Davante Adams (both on IR), plus starting center Coleman Shelton",
-          "Kansas City is missing two starting offensive linemen, Trey Smith and Jaylon Moore",
-          "Only one of the Rams' five home games has gone over the total",
-          "The total opened at 43.5 and has dropped to 42.5 at DraftKings and FanDuel, so bettors are leaning the same way"
+          "These teams already met on Oct. 24: New Mexico won 21-16, just 37 points, and the two offenses went a combined 8 for 28 on third down",
+          "New Mexico allows the fewest yards per game in the country and ranks 7th in yards per play allowed; North Dakota State ranks 10th",
+          "New Mexico gave up only nine red zone touchdowns all season, tied for second best nationally",
+          "Both teams' recent losses were low scoring: New Mexico lost 21-17 to UNLV and North Dakota State lost 13-7 at UNLV",
+          "The total opened at 41.5 and has dropped to 39.5 at DraftKings, FanDuel, BetMGM and Caesars, so the market agrees"
         ],
         "down": [
-          "The game is indoors with no weather to slow it down, and Patrick Mahomes is 13-0 in domes",
-          "Kenneth Walker is back for Kansas City and the Rams run for 142.8 yards a game, so long drives and a late field goal or two can push it over",
-          "The drop already ate some of the value; at 41.5 or lower, skip it"
+          "The drop already used up some of the value; at 38.5 or lower, skip it",
+          "New Mexico's new starting QB Luke Moga has topped 200 passing yards in both of his starts (4 TDs, 1 INT), so the Lobos offense may be better than in October",
+          "One defensive or special teams touchdown can flip a low total; the first meeting included a pick-six"
         ]
       }
     ],
     "avoid": [
-      "Heat moneyline (about -490) and Blazers moneyline (about -400). You risk a lot to win a little.",
-      "Chiefs -2.5. The Rams have won five straight and covered five of their last six, and the price moved a full point toward Kansas City already.",
-      "Parlays stacking TNF with NBA favorites. Every leg must hit and the book keeps extra on each one."
+      "Boise State -17 vs San Diego State. San Diego State won the first meeting 22-20 two weeks ago and Boise State is 1-4 against the spread in its last five. Too many points.",
+      "Big moneyline favorites: Liberty about -550, Spurs about -350, Blues about -250. You risk a lot to win a little.",
+      "Parlays stacking all five title games. Every leg must hit and the book keeps extra on each one."
     ],
     "watch": [
-      "Cavaliers at Bulls (8 PM ET): James Harden is day to day with an illness. If he sits, Chicago (won four straight) at +130 to +140 gets interesting; if he plays, pass.",
-      "Chiefs at Rams final injury report: Joshua Ezeudu and Peter Woods are questionable for Kansas City. Check that the total is still 42.5 before betting the Under.",
-      "Trail Blazers -10.5 vs Jazz: both teams are missing stars (Lillard and Sharpe for Portland, Markkanen and Jackson Jr. for Utah). Lines seen had no book named.",
-      "NHL: no confirmed odds yet. Wild at Kings may get Quinn Hughes back for Minnesota; the Kings have won six of seven."
+      "Texas Tech +2.5 vs Utah (8 PM ET, indoors): Covers likes Texas Tech, but Utah has covered 9 of 12. Fair line, no bet unless it reaches +3.5.",
+      "Jacksonville State at Liberty (6 PM ET): rain is possible and Liberty allows only 15.7 points a game, but books show totals from 50.5 to 52.5. Pass until the number is clear.",
+      "Georgia Southern -3 vs Louisiana Tech (7 PM ET): Georgia Southern won 41-3 last week, and Tech is just 8 of 17 on field goals. One writer called it a trap line, so we pass.",
+      "Spurs at Mavericks (9:30 PM ET): Stephon Castle is day to day with a hip issue. If he sits, Dallas +8.5 gets more interesting.",
+      "76ers at Hawks (7 PM ET): Philadelphia is without Jaylen Brown and Atlanta without CJ McCollum. Line is near a pick'em; no edge."
     ],
-    "note": "Yesterday's Bucks +8.5 won: Milwaukee beat the Knicks 114-103. These are estimates, not sure things. A B grade is a real but small edge, so stick to one unit or less."
+    "note": "Yesterday's Chiefs-Rams Under 42.5 won: Kansas City won 17-10. These are estimates, not sure things. A C grade is a small edge, so half a unit is plenty."
   },
   "games": [
     {
-      "key": "NFL:KC@LAR",
-      "id": "kc-lar",
-      "note": "8:15 PM ET, Prime Video, SoFi Stadium (indoors). Chiefs 8-3, Rams 7-4 on a five-game win streak. Rams without Puka Nacua and Davante Adams (both on IR).",
+      "key": "COLLEGE:NDSU@UNM",
+      "id": "ndsu-unm",
+      "note": "9 PM ET, FOX, Albuquerque. Mountain West title. Both 10-2. New Mexico won the first meeting 21-16 on Oct. 24.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "KC -2.5 (-106)",
-          "ml": "KC -130 / LAR +110",
-          "total": "42.5 (o -118 / u -102)"
+          "spread": "UNM -7 (-122)",
+          "ml": "UNM -285 / NDSU +230",
+          "total": "39.5 (o -110 / u -110)"
         },
         {
           "book": "FanDuel",
-          "spread": "KC -1.5 (-110)",
-          "ml": "KC -124 / LAR +106",
-          "total": "42.5 (o -115 / u -105)"
+          "spread": "UNM -7.5 (-105)",
+          "ml": "UNM -300 / NDSU +240",
+          "total": "39.5 (o -105 / u -115)"
         },
         {
-          "book": "Bovada",
-          "spread": "KC -2.5 (-112)",
-          "ml": "KC -137 / LAR +117",
-          "total": "43 (o -108 / u -112)"
+          "book": "BetMGM",
+          "spread": "UNM -7.5 (-108)",
+          "ml": "UNM -295 / NDSU +240",
+          "total": "39.5 (o -110 / u -110)"
         }
       ]
     },
     {
-      "key": "NBA:WSH@MIA",
-      "id": "wsh-mia",
-      "note": "7:30 PM ET. Heat 13-7, Wizards 7-14. Washington's Tristan Vukcevic is ruled out.",
+      "key": "COLLEGE:TTU@UTAH",
+      "id": "ttu-utah",
+      "note": "8 PM ET, ABC, AT&T Stadium (indoors). Big 12 title. No. 2 Utah vs No. 9 Texas Tech, both score about 38 to 39 points a game.",
       "books": [
         {
           "book": "FanDuel",
-          "spread": "MIA -10.5",
-          "ml": "MIA -490 / WSH +380",
-          "total": "231.5"
+          "spread": "UTAH -2.5 (-115)",
+          "ml": "UTAH -137 / TTU +114",
+          "total": "61.5 (o -110 / u -110)"
         },
         {
-          "book": "DraftKings",
-          "spread": "",
-          "ml": "MIA -478 / WSH +368",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NBA:CLE@CHI",
-      "id": "cle-chi",
-      "note": "8 PM ET. Cavaliers 9-12, lost four straight, 2-7 on the road, Evan Mobley out, James Harden day to day (illness). Bulls 8-12, won four straight, Norman Powell out.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "CLE -162 / CHI +136",
-          "total": ""
-        },
-        {
-          "book": "DraftKings",
-          "spread": "",
-          "ml": "CLE -155 / CHI +130",
-          "total": ""
-        },
-        {
-          "book": "Consensus (no book named)",
-          "spread": "CLE -3.5 (opened -4.5)",
+          "book": "Covers consensus",
+          "spread": "UTAH -2.5",
           "ml": "",
-          "total": "237 (opened 239.5)"
+          "total": "60.5"
         }
       ]
     },
     {
-      "key": "NBA:UTAH@POR",
-      "id": "utah-por",
-      "note": "10 PM ET. Blazers 14-7, Jazz 5-17. Utah without Lauri Markkanen and Jaren Jackson Jr.; Portland without Damian Lillard and Shaedon Sharpe.",
+      "key": "COLLEGE:SDSU@BSU",
+      "id": "sdsu-bsu",
+      "note": "8 PM ET, CBS, Albertsons Stadium. Pac-12 title rematch; San Diego State won 22-20 on Nov. 21.",
+      "books": [
+        {
+          "book": "BetMGM",
+          "spread": "BSU -17 (-108)",
+          "ml": "BSU -750 / SDSU +575",
+          "total": "57.5 (o -115 / u -105)"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "BSU -16.5",
+          "ml": "",
+          "total": "57.5"
+        }
+      ]
+    },
+    {
+      "key": "COLLEGE:LT@GASO",
+      "id": "lt-gaso",
+      "note": "7 PM ET, ESPN, Statesboro. Sun Belt title. Georgia Southern beat Louisiana Tech 41-3 last week.",
+      "books": [
+        {
+          "book": "BetMGM",
+          "spread": "GASO -3",
+          "ml": "GASO -160 / LT +135",
+          "total": "51.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "GASO -2.5",
+          "ml": "",
+          "total": "52.5"
+        }
+      ]
+    },
+    {
+      "key": "COLLEGE:JVST@LIB",
+      "id": "jvst-lib",
+      "note": "6 PM ET, CBSSN, Lynchburg. CUSA title. Liberty 11-1 and has won 11 straight; rain possible.",
       "books": [
         {
           "book": "FanDuel",
-          "spread": "",
-          "ml": "POR -375 / UTAH +300",
-          "total": ""
-        },
-        {
-          "book": "DraftKings",
-          "spread": "",
-          "ml": "POR -406 / UTAH +319",
-          "total": ""
-        },
-        {
-          "book": "Consensus (no book named)",
-          "spread": "POR -10.5",
+          "spread": "LIB -13.5",
           "ml": "",
+          "total": "50.5"
+        },
+        {
+          "book": "DraftKings (opening)",
+          "spread": "LIB -12.5",
+          "ml": "LIB -485 / JVST +370",
+          "total": "52.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:PHI@ATL",
+      "id": "phi-atl",
+      "note": "7 PM ET, NBA Cup quarterfinal. 76ers 18-5 (no Jaylen Brown), Hawks 13-8 (no CJ McCollum).",
+      "books": [
+        {
+          "book": "FanDuel",
+          "spread": "PHI -1.5",
+          "ml": "PHI -116 / ATL -102",
+          "total": "227.5"
+        },
+        {
+          "book": "BangTheBook board",
+          "spread": "PHI -1.5 (-114)",
+          "ml": "PHI -117 / ATL -101",
+          "total": "227.5 (o -110 / u -110)"
+        }
+      ]
+    },
+    {
+      "key": "NBA:SA@DAL",
+      "id": "sa-dal",
+      "note": "9:30 PM ET, NBA Cup quarterfinal. Spurs 18-5 (Castle day to day), Mavericks 12-9 (no Dereck Lively II).",
+      "books": [
+        {
+          "book": "FanDuel",
+          "spread": "SA -8.5",
+          "ml": "SA -355 / DAL +285",
           "total": "224.5"
+        },
+        {
+          "book": "BangTheBook board",
+          "spread": "SA -8.5 (-110)",
+          "ml": "SA -345 / DAL +276",
+          "total": "222.5 (o -112 / u -108)"
         }
       ]
     },
     {
-      "key": "NHL:FLA@TOR",
-      "id": "fla-tor",
-      "note": "7 PM ET. NHL.com says Sergei Bobrovsky starts against Florida (3-9-3, .879 this season).",
-      "books": []
+      "key": "NHL:SJ@NYI",
+      "id": "sj-nyi",
+      "note": "7 PM ET, UBS Arena. Sharks 12-16-2, Islanders 13-9-5. No named book prices found.",
+      "books": [
+        {
+          "book": "DocSports board",
+          "spread": "",
+          "ml": "NYI -175 / SJ +160",
+          "total": "6.5"
+        }
+      ]
     },
     {
-      "key": "NHL:NJ@OTT",
-      "id": "nj-ott",
-      "note": "7 PM ET. Devils (20-8-0) have won five straight; Ottawa (18-8-3) leads the Atlantic.",
-      "books": []
+      "key": "NHL:CHI@STL",
+      "id": "chi-stl",
+      "note": "8 PM ET, Enterprise Center. Blackhawks 12-14-2, Blues 14-11-3. No named book prices found.",
+      "books": [
+        {
+          "book": "DocSports board",
+          "spread": "",
+          "ml": "STL -250 / CHI +218",
+          "total": "6.5"
+        }
+      ]
     },
     {
-      "key": "NHL:COL@DET",
-      "id": "col-det",
-      "note": "7 PM ET. Colorado is 17-7-3, fifth in NHL.com's Super 16.",
-      "books": []
+      "key": "NHL:BUF@VAN",
+      "id": "buf-van",
+      "note": "9 PM ET, Rogers Arena. Canucks are 6-22-2 and missing Pettersson, Chytil and Demko.",
+      "books": [
+        {
+          "book": "DocSports board",
+          "spread": "",
+          "ml": "BUF -200 / VAN +171",
+          "total": "6.5"
+        },
+        {
+          "book": "Last Word on Sports board",
+          "spread": "",
+          "ml": "BUF -205 / VAN +170",
+          "total": "6.5"
+        }
+      ]
     },
     {
-      "key": "NHL:SJ@NYR",
-      "id": "sj-nyr",
-      "note": "7 PM ET. Sharks (12-16-2) lost two straight; Rangers (14-12-1) lost 5-0 to Carolina last time.",
-      "books": []
-    },
-    {
-      "key": "NHL:CBJ@CAR",
-      "id": "cbj-car",
-      "note": "7 PM ET. Carolina (21-3-3) has won five in a row and has points in 10 straight.",
-      "books": []
-    },
-    {
-      "key": "NHL:NYI@PHI",
-      "id": "nyi-phi",
-      "note": "7:30 PM ET. Islanders are 13-9-5.",
-      "books": []
-    },
-    {
-      "key": "NHL:CHI@NSH",
-      "id": "chi-nsh",
-      "note": "8 PM ET. Nashville is 14-7-6.",
-      "books": []
-    },
-    {
-      "key": "NHL:BUF@CGY",
-      "id": "buf-cgy",
-      "note": "8 PM ET.",
-      "books": []
-    },
-    {
-      "key": "NHL:WSH@EDM",
-      "id": "wsh-edm",
-      "note": "8 PM ET. Oilers 19-7-4; Capitals 13-12-0; Ovechkin has no goal in 20 straight games.",
-      "books": []
-    },
-    {
-      "key": "NHL:DAL@SEA",
-      "id": "dal-sea",
-      "note": "10 PM ET. Dallas is 17-8-2.",
-      "books": []
-    },
-    {
-      "key": "NHL:UTAH@VGK",
-      "id": "utah-vgk",
-      "note": "10 PM ET. Vegas 16-7-6, Utah 16-11-3.",
-      "books": []
-    },
-    {
-      "key": "NHL:MIN@LA",
-      "id": "min-la",
-      "note": "10 PM ET. Wild (19-5-6) may get Quinn Hughes back; Kings (11-12-2) have won six of seven.",
+      "key": "NHL:SEA@ANA",
+      "id": "sea-ana",
+      "note": "10 PM ET, Honda Center. Pacific Division game; no confirmed lines found.",
       "books": []
     }
   ],
   "picks": [
     {
-      "game": "NFL:KC@LAR",
-      "pick": "Under 42.5",
+      "game": "COLLEGE:NDSU@UNM",
+      "pick": "Under 39.5",
       "est": 54,
-      "odds": -102,
+      "odds": -110,
       "book": "DraftKings",
-      "why": "Kansas City allows 16 points a game, the Rams have held four straight teams to 13 or fewer, and the Rams are without Puka Nacua and Davante Adams."
+      "why": "Two top-10 defenses that combined for 37 points in October; the total has already dropped from 41.5, so do not take it below 39.5."
     }
   ],
   "props": [],
   "news": [
     {
-      "league": "NFL",
-      "head": "Chiefs vs. Rams odds: total drops before TNF",
-      "body": "Kansas City moved from 1.5 to 2.5-point road favorites at DraftKings after Kenneth Walker practiced fully, and the total fell from 43.5 to 42.5.",
-      "url": "https://www.si.com/betting/chiefs-vs-rams-odds-total-drops-ahead-of-thursday-night-football-in-nfl-week-13-2026",
+      "league": "COLLEGE",
+      "head": "Report: TCU targeting New Mexico's Jason Eck",
+      "body": "TCU is pursuing New Mexico coach Jason Eck to replace Sonny Dykes. Eck says nothing is agreed and his focus is Friday's title game against North Dakota State.",
+      "url": "https://www.abqjournal.com/sports/report-tcu-targeting-new-mexicos-jason-eck-as-next-football-coach/3171748",
+      "src": "Albuquerque Journal",
+      "img": "https://image.abqjournal.com/3171855.jpg?imageId=3171855&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Utah vs. Texas Tech: Big 12 title and CFP spots on the line",
+      "body": "Undefeated No. 2 Utah meets No. 9 Texas Tech at AT&T Stadium on Friday night. Utah is a 2.5-point favorite.",
+      "url": "https://www.cbssports.com/college-football/news/utah-texas-tech-prediction-pick-odds-spread-where-to-watch-live-big-12-championship-game-2026/",
+      "src": "CBS Sports",
+      "img": "https://sportshub.cbsistatic.com/i/r/2026/12/01/ae8eb108-7d51-416c-bca4-50ff05dcba0f/thumbnail/1200x675/a9dc002109b08daa3150b110157fdabe/texas-tech-utah.jpg"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Texas Tech's win sets up title game vs. Utah",
+      "body": "Texas Tech beat TCU 48-27 on Thanksgiving night to clinch its spot. Utah would be the Big 12's seventh different champion in seven seasons.",
+      "url": "https://www.foxsports.com/articles/cfb/no-9-texas-techs-win-sets-up-big-12-title-game-matchup-vs-no-2-utah",
+      "src": "FOX Sports",
+      "img": "https://a57.foxsports.com/statics.foxsports.com/static/orion/images/defaults/1294/728/story-card.jpg?ve=1&tl=1"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Boise State gets its rematch with San Diego State",
+      "body": "The Aztecs handed Boise State its only Pac-12 loss, 22-20 on a last-second field goal. The two meet again Friday in Boise for the title.",
+      "url": "https://idahonews.com/sports/boise-state/boise-state-prepares-for-championship-rematch-with-san-diego-state-after-late-22-20-loss",
+      "src": "Idaho News",
+      "img": "https://idahonews.com/resources/media2/16x9/4840/1320/343x484/90/83fc5b25-eda1-48ed-b806-27512bd8190d-IMG_2932.jpeg"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Pac-12 title: Boise State a big favorite again",
+      "body": "BetMGM has Boise State -17. QB Maddux Madsen has thrown only four interceptions, but two came in the loss to San Diego State.",
+      "url": "https://www.si.com/betting/san-diego-state-vs-boise-state-prediction-odds-and-key-players-for-college-football-pac-12-championship-game-2026",
       "src": "SI",
-      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_280,w_3496,h_1966/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m8vdmt26qwtwt1pzpq.jpg"
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_106,w_3004,h_1689/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m8s3q0vwp2pecebwb6.jpg"
     },
     {
-      "league": "NFL",
-      "head": "TNF betting primer: Chiefs at Rams",
-      "body": "The Rams have won five straight and covered five of their last six; Kansas City is 2-4 against the spread on the road but 6-2 as a favorite.",
-      "url": "https://www.bettingpros.com/articles/nfl-thursday-night-football-betting-primer-chiefs-vs-rams/",
-      "src": "BettingPros",
-      "img": "https://www.bettingpros.com/img/kenneth_Walker_chiefs_5-1.jpg/1470x650.webp"
-    },
-    {
-      "league": "NBA",
-      "head": "Bucks beat Towns-less Knicks 114-103",
-      "body": "Kyle Kuzma scored 23 and Kel'el Ware had 18 and 13 as Milwaukee won its third straight. Karl-Anthony Towns sat with Achilles soreness and New York has lost four in a row.",
-      "url": "https://www.espn.com/nba/recap/_/gameId/401910080",
-      "src": "ESPN",
-      "img": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910080.png?templateId=espn.com.share.1"
+      "league": "COLLEGE",
+      "head": "Sun Belt title: Louisiana Tech vs. Georgia Southern",
+      "body": "Georgia Southern hosts after a 41-3 win over the same team last week. Louisiana Tech leans on a +13 turnover margin.",
+      "url": "https://vsin.com/college-football/louisiana-tech-vs-georgia-southern-sun-belt-championship-game-prediction-and-preview/",
+      "src": "VSiN",
+      "img": ""
     },
     {
       "league": "NBA",
-      "head": "Short-handed 76ers top Jokic, Nuggets",
-      "body": "Tyrese Maxey and VJ Edgecombe each scored 26 as Philadelphia won 119-103 without LeBron James, Joel Embiid and Jaylen Brown. Denver has lost four of five.",
-      "url": "https://www.espn.com/nba/recap?gameId=401910077",
-      "src": "ESPN",
-      "img": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910077.png?templateId=espn.com.share.1"
-    },
-    {
-      "league": "NBA",
-      "head": "NBA Power Rankings: every team's big weakness",
-      "body": "ESPN's new 1-30 list has San Antonio, Houston, the Lakers and Philadelphia at the top, with Sacramento (2-18) last.",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-      "src": "ESPN",
-      "img": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1201%2Fnba_power_rankings_26_12_02_16x9.jpg"
+      "head": "NBA Cup quarterfinals set: 76ers-Hawks, Spurs-Mavs Friday",
+      "body": "Philadelphia visits Atlanta and San Antonio visits Dallas on Friday. Celtics-Pistons and Grizzlies-Blazers follow Saturday.",
+      "url": "https://www.thescore.com/nba/news/3667966",
+      "src": "theScore",
+      "img": "https://assets-cms.thescore.com/uploads/image/file/860149/w1280xh720_GettyImages-2306673002.jpg?ts=1795844488"
     },
     {
       "league": "NHL",
-      "head": "Devils, Hurricanes each after sixth straight win",
-      "body": "NHL.com's preview of Thursday's 12 games, led by first-place Ottawa hosting New Jersey and Carolina hosting Columbus.",
-      "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-3-2026",
-      "src": "NHL.com",
-      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796264574/prd/kx53o2yeuw7uagz8bqwb.png"
-    },
-    {
-      "league": "NHL",
-      "head": "Hedman on IR; Kucherov, Hagel likely out",
-      "body": "NHL.com's league-wide injury report, with Tampa Bay hit hardest and updates on Quinn Hughes, David Pastrnak and others.",
-      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026",
-      "src": "NHL.com",
-      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796227318/prd/d7g1vcb5k72kjpghj6se.jpg"
-    },
-    {
-      "league": "NHL",
-      "head": "Super 16: Carolina stays No. 1",
-      "body": "Carolina (21-3-3) tops NHL.com's power rankings, ahead of Minnesota, New Jersey and Edmonton.",
-      "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-3-2026",
-      "src": "NHL.com",
-      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796243789/prd/spzmopgi7itlks1uuyez.jpg"
+      "head": "Sabres visit a short-handed Canucks team",
+      "body": "Vancouver is 6-22-2 and without Elias Pettersson, Filip Chytil and Thatcher Demko. Buffalo is about -200 on the moneyline.",
+      "url": "https://lastwordonsports.com/hockey/2026/12/04/nhl-predictions-buf-van/",
+      "src": "Last Word on Sports",
+      "img": "https://lastwordonsports.com/hockey/wp-content/uploads/sites/11/2026/12/2026-01-07T025011Z_1729827334_MT1USATODAY27946329_RTRMADP_3_NHL-VANCOUVER-CANUCKS-AT-BUFFALO-SABRES-1200x800.webp"
     }
   ],
   "players": {
-    "Patrick Mahomes": {
-      "why": "2,883 yards, 22 TD, 4 INT; 13-0 in domes in his career. Two starting linemen are out tonight."
+    "Luke Moga": {
+      "why": "New Mexico's new starting QB: 41 of 66 for 482 yards, 4 TDs and 1 INT in two starts."
     },
-    "Matthew Stafford": {
-      "why": "2,763 yards, 19 TD, 11 INT; playing without Puka Nacua and Davante Adams."
+    "Maddux Madsen": {
+      "why": "Boise State QB with 2,664 yards, 21 TDs and 4 INTs; over 300 passing yards in each of his last three games."
     },
-    "Kenneth Walker III": {
-      "why": "872 rushing yards and 11 total TD; back after missing three games with a groin injury."
+    "Caden Creel": {
+      "why": "Jacksonville State QB with 2,660 passing yards and 951 rushing yards; led a 22-point fourth-quarter comeback to clinch a spot in this game."
     },
-    "Kyren Williams": {
-      "why": "Rams lead back; the Rams run for 142.8 yards a game."
+    "Victor Wembanyama": {
+      "why": "Averaging 31.0 points and 12.5 rebounds this season, and 35.8 points over the Spurs' last five games."
     },
-    "James Harden": {
-      "why": "Day to day with an illness; Cleveland has lost four straight."
+    "Cooper Flagg": {
+      "why": "Averaging 24.6 points and 6.8 assists for Dallas, which has lost its last two at home."
     },
-    "Anthony Davis": {
-      "why": "Averaging 25.3 points and 10.1 rebounds for Washington."
+    "Tyrese Maxey": {
+      "why": "Leads Philadelphia at 25.1 points a game, with Jaylen Brown out tonight."
     }
   }
 }
