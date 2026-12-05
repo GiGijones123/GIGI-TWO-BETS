@@ -1,340 +1,276 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T12:50:00Z",
-  "label": "Friday, Dec 4",
+  "date": "2026-12-05",
+  "updated": "2026-12-05T12:52:18Z",
+  "label": "Saturday, Dec 5",
   "report": {
-    "headline": "Title Friday lean: NDSU-New Mexico Under",
-    "summary": "Five college football title games, two NBA Cup quarterfinals and four NHL games. Our one bet is the Under 39.5 in the Mountain West title game, a small C edge built on two of the best defenses in the country; most other lines look fair, so it is a light day on purpose.",
+    "headline": "Title Saturday lean: SEC game Under",
+    "summary": "Four big conference title games, two NBA Cup quarterfinals and a full NHL Saturday. Most lines look fair, so our only bet is a small C on the Under 44.5 in Texas vs Georgia, and only at 44.5; if your book shows 43.5, pass.",
     "slate": [
-      "5 college football conference title games",
+      "5 college football title games",
       "2 NBA Cup quarterfinals",
-      "4 NHL games",
-      "No NFL today"
+      "9+ NHL games"
     ],
     "picks": [
       {
-        "game": "COLLEGE:NDSU@UNM",
-        "label": "College · North Dakota State at New Mexico (Mountain West title)",
+        "game": "COLLEGE:TEX@UGA",
+        "label": "College · Texas vs Georgia (SEC title, Atlanta)",
         "kind": "total",
-        "pick": "Under 39.5",
+        "pick": "Under 44.5",
         "est": 54,
         "odds": -110,
-        "book": "DraftKings",
+        "book": "BetMGM",
         "up": [
-          "These teams already met on Oct. 24: New Mexico won 21-16, just 37 points, and the two offenses went a combined 8 for 28 on third down",
-          "New Mexico allows the fewest yards per game in the country and ranks 7th in yards per play allowed; North Dakota State ranks 10th",
-          "New Mexico gave up only nine red zone touchdowns all season, tied for second best nationally",
-          "Both teams' recent losses were low scoring: New Mexico lost 21-17 to UNLV and North Dakota State lost 13-7 at UNLV",
-          "The total opened at 41.5 and has dropped to 39.5 at DraftKings, FanDuel, BetMGM and Caesars, so the market agrees"
+          "Two of the best defenses in the country: Georgia allows 12.8 points a game (2nd) and Texas allows 15.6 (10th)",
+          "Texas has not scored 20 points against Georgia in any of their three meetings since joining the SEC",
+          "Texas can't run the ball: 125 rushing yards a game (109th), and starting RB Hollywood Smothers and OT Trevor Goosby are out",
+          "Arch Manning has been sacked 33 times, and Georgia sacked Texas 19 times in the last three meetings, which kills drives",
+          "Texas's defense has not allowed more than 21 points in five straight games, and the game is in a dome so no weather either way"
         ],
         "down": [
-          "The drop already used up some of the value; at 38.5 or lower, skip it",
-          "New Mexico's new starting QB Luke Moga has topped 200 passing yards in both of his starts (4 TDs, 1 INT), so the Lobos offense may be better than in October",
-          "One defensive or special teams touchdown can flip a low total; the first meeting included a pick-six"
+          "Georgia's offense scores 42.9 a game and 8 of Georgia's 12 games went over the total; a 35-10 Georgia win alone would go over",
+          "Georgia is missing defenders Amaris Williams (OLB) and Kyron Jones (S)",
+          "The total has already dipped to 43.5 at FanDuel and DraftKings, so the value is thin; skip it at 43.5 or lower",
+          "Manning has 11 interceptions, and turnovers give short fields and quick points"
         ]
       }
     ],
     "avoid": [
-      "Boise State -17 vs San Diego State. San Diego State won the first meeting 22-20 two weeks ago and Boise State is 1-4 against the spread in its last five. Too many points.",
-      "Big moneyline favorites: Liberty about -550, Spurs about -350, Blues about -250. You risk a lot to win a little.",
-      "Parlays stacking all five title games. Every leg must hit and the book keeps extra on each one."
+      "Georgia -7.5 to -9.5. The spread moved two points toward Georgia after it opened at -7 and 94% of money is already on Georgia, so the price is no bargain.",
+      "Indiana -13.5 and the moneyline around -650. UCLA's QB Ty Dieffenbach is banged up, but UCLA's defense leads the country with 32 takeaways; too many points to lay and too much risk on the moneyline.",
+      "Big parlays built on all four title games. Every leg must hit and the book keeps extra on each one."
     ],
     "watch": [
-      "Texas Tech +2.5 vs Utah (8 PM ET, indoors): Covers likes Texas Tech, but Utah has covered 9 of 12. Fair line, no bet unless it reaches +3.5.",
-      "Jacksonville State at Liberty (6 PM ET): rain is possible and Liberty allows only 15.7 points a game, but books show totals from 50.5 to 52.5. Pass until the number is clear.",
-      "Georgia Southern -3 vs Louisiana Tech (7 PM ET): Georgia Southern won 41-3 last week, and Tech is just 8 of 17 on field goals. One writer called it a trap line, so we pass.",
-      "Spurs at Mavericks (9:30 PM ET): Stephon Castle is day to day with a hip issue. If he sits, Dallas +8.5 gets more interesting.",
-      "76ers at Hawks (7 PM ET): Philadelphia is without Jaylen Brown and Atlanta without CJ McCollum. Line is near a pick'em; no edge."
+      "Texas edge Colin Simmons (high ankle sprain, 10.5 sacks) is questionable; if he sits, the Under gets a little weaker.",
+      "Miami says WR Malachi Toney (1,027 yards, 13 TDs in eight games) is a go after ankle surgery; Miami vs Wake total ranges from 56.5 to 58.5 across books, so shop if you bet it.",
+      "Portland: Jrue Holiday (shoulder) and Robert Williams III (illness) are questionable; Damian Lillard is out.",
+      "UCLA QB Ty Dieffenbach's health before the 8 PM Big Ten title game."
     ],
-    "note": "Yesterday's Chiefs-Rams Under 42.5 won: Kansas City won 17-10. These are estimates, not sure things. A C grade is a small edge, so half a unit is plenty."
+    "note": "Yesterday's NDSU-New Mexico Under 39.5 lost: New Mexico won 30-27 after a late 56-yard TD run tied it. These are estimates, not sure things. A C grade is a small edge, so half a unit is plenty."
   },
   "games": [
     {
-      "key": "COLLEGE:NDSU@UNM",
-      "id": "ndsu-unm",
-      "note": "9 PM ET, FOX, Albuquerque. Mountain West title. Both 10-2. New Mexico won the first meeting 21-16 on Oct. 24.",
+      "key": "COLLEGE:WAKE@MIA",
+      "id": "wake-mia",
+      "note": "Noon ET, ABC, Charlotte. ACC title rematch; Miami won 33-20 in September. Both offenses rank top 3 in EPA per play.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "UNM -7 (-122)",
-          "ml": "UNM -285 / NDSU +230",
-          "total": "39.5 (o -110 / u -110)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "UNM -7.5 (-105)",
-          "ml": "UNM -300 / NDSU +240",
-          "total": "39.5 (o -105 / u -115)"
+          "spread": "MIA -3.5",
+          "ml": "MIA -159 / WAKE +134",
+          "total": "57.5"
         },
         {
           "book": "BetMGM",
-          "spread": "UNM -7.5 (-108)",
-          "ml": "UNM -295 / NDSU +240",
-          "total": "39.5 (o -110 / u -110)"
+          "spread": "MIA -3.5 (-105)",
+          "ml": "MIA -165 / WAKE +138",
+          "total": "58.5"
         }
       ]
     },
     {
-      "key": "COLLEGE:TTU@UTAH",
-      "id": "ttu-utah",
-      "note": "8 PM ET, ABC, AT&T Stadium (indoors). Big 12 title. No. 2 Utah vs No. 9 Texas Tech, both score about 38 to 39 points a game.",
+      "key": "COLLEGE:TOL@BUFF",
+      "id": "tol-buff",
+      "note": "Noon ET. MAC title.",
       "books": [
         {
-          "book": "FanDuel",
-          "spread": "UTAH -2.5 (-115)",
-          "ml": "UTAH -137 / TTU +114",
-          "total": "61.5 (o -110 / u -110)"
-        },
-        {
-          "book": "Covers consensus",
-          "spread": "UTAH -2.5",
-          "ml": "",
-          "total": "60.5"
+          "book": "DraftKings",
+          "spread": "TOL -7.5",
+          "ml": "TOL -290 / BUFF +235",
+          "total": "49.5"
         }
       ]
     },
     {
-      "key": "COLLEGE:SDSU@BSU",
-      "id": "sdsu-bsu",
-      "note": "8 PM ET, CBS, Albertsons Stadium. Pac-12 title rematch; San Diego State won 22-20 on Nov. 21.",
+      "key": "COLLEGE:TEX@UGA",
+      "id": "tex-uga",
+      "note": "4 PM ET, ABC, Mercedes-Benz Stadium (dome). SEC title. No. 1 Georgia 11-1, No. 3 Texas 10-2. Opened Georgia -7.",
       "books": [
         {
           "book": "BetMGM",
-          "spread": "BSU -17 (-108)",
-          "ml": "BSU -750 / SDSU +575",
-          "total": "57.5 (o -115 / u -105)"
+          "spread": "UGA -9.5 (-112)",
+          "ml": "UGA -350 / TEX +290",
+          "total": "44.5 (o -108 / u -110)"
         },
         {
           "book": "FanDuel",
-          "spread": "BSU -16.5",
-          "ml": "",
+          "spread": "UGA -8.5 (-106)",
+          "ml": "UGA -360 / TEX +280",
+          "total": "43.5 (o -115 / u -105)"
+        },
+        {
+          "book": "DraftKings",
+          "spread": "UGA -7.5",
+          "ml": "UGA -350 / TEX +275",
+          "total": "43.5"
+        }
+      ]
+    },
+    {
+      "key": "COLLEGE:UCLA@IU",
+      "id": "ucla-iu",
+      "note": "8 PM ET, FOX, Lucas Oil Stadium. Big Ten title. Both 10-2; Indiana won the last two meetings 98-19 combined.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "IU -13.5",
+          "ml": "IU -650 / UCLA +475",
+          "total": "38.5"
+        },
+        {
+          "book": "bet365",
+          "spread": "IU -13.5 (-116)",
+          "ml": "IU -650 / UCLA +475",
+          "total": "38.5 (o -107 / u -113)"
+        }
+      ]
+    },
+    {
+      "key": "COLLEGE:UNT@UTSA",
+      "id": "unt-utsa",
+      "note": "8 PM ET, San Antonio. American title.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "UTSA -4.5",
+          "ml": "UTSA -210 / UNT +175",
           "total": "57.5"
         }
       ]
     },
     {
-      "key": "COLLEGE:LT@GASO",
-      "id": "lt-gaso",
-      "note": "7 PM ET, ESPN, Statesboro. Sun Belt title. Georgia Southern beat Louisiana Tech 41-3 last week.",
+      "key": "NBA:BOS@DET",
+      "id": "bos-det",
+      "note": "7:30 PM ET, Prime, NBA Cup quarterfinal. Celtics 14-8, Pistons 14-7 but without Cade Cunningham, Jalen Duren and Taurean Prince.",
       "books": [
         {
-          "book": "BetMGM",
-          "spread": "GASO -3",
-          "ml": "GASO -160 / LT +135",
-          "total": "51.5"
+          "book": "CBS Sports line",
+          "spread": "BOS -5.5",
+          "ml": "BOS -197 / DET +171",
+          "total": "207.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "GASO -2.5",
+          "book": "Pick Dawgz board",
+          "spread": "BOS -4.5 (-112)",
+          "ml": "BOS -185 / DET +155",
+          "total": "206.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:MEM@POR",
+      "id": "mem-por",
+      "note": "10 PM ET, Prime, NBA Cup quarterfinal. Grizzlies 15-8 (no Cameron Boozer, Jerami Grant), Blazers 15-7 (no Damian Lillard).",
+      "books": [
+        {
+          "book": "CBS Sports line",
+          "spread": "POR -3.5",
+          "ml": "POR -172 / MEM +146",
+          "total": "223.5"
+        },
+        {
+          "book": "Polymarket (via Dimers)",
+          "spread": "MEM +3.5 (+104)",
           "ml": "",
-          "total": "52.5"
+          "total": ""
         }
       ]
-    },
-    {
-      "key": "COLLEGE:JVST@LIB",
-      "id": "jvst-lib",
-      "note": "6 PM ET, CBSSN, Lynchburg. CUSA title. Liberty 11-1 and has won 11 straight; rain possible.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "LIB -13.5",
-          "ml": "",
-          "total": "50.5"
-        },
-        {
-          "book": "DraftKings (opening)",
-          "spread": "LIB -12.5",
-          "ml": "LIB -485 / JVST +370",
-          "total": "52.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:PHI@ATL",
-      "id": "phi-atl",
-      "note": "7 PM ET, NBA Cup quarterfinal. 76ers 18-5 (no Jaylen Brown), Hawks 13-8 (no CJ McCollum).",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "PHI -1.5",
-          "ml": "PHI -116 / ATL -102",
-          "total": "227.5"
-        },
-        {
-          "book": "BangTheBook board",
-          "spread": "PHI -1.5 (-114)",
-          "ml": "PHI -117 / ATL -101",
-          "total": "227.5 (o -110 / u -110)"
-        }
-      ]
-    },
-    {
-      "key": "NBA:SA@DAL",
-      "id": "sa-dal",
-      "note": "9:30 PM ET, NBA Cup quarterfinal. Spurs 18-5 (Castle day to day), Mavericks 12-9 (no Dereck Lively II).",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "SA -8.5",
-          "ml": "SA -355 / DAL +285",
-          "total": "224.5"
-        },
-        {
-          "book": "BangTheBook board",
-          "spread": "SA -8.5 (-110)",
-          "ml": "SA -345 / DAL +276",
-          "total": "222.5 (o -112 / u -108)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:SJ@NYI",
-      "id": "sj-nyi",
-      "note": "7 PM ET, UBS Arena. Sharks 12-16-2, Islanders 13-9-5. No named book prices found.",
-      "books": [
-        {
-          "book": "DocSports board",
-          "spread": "",
-          "ml": "NYI -175 / SJ +160",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:CHI@STL",
-      "id": "chi-stl",
-      "note": "8 PM ET, Enterprise Center. Blackhawks 12-14-2, Blues 14-11-3. No named book prices found.",
-      "books": [
-        {
-          "book": "DocSports board",
-          "spread": "",
-          "ml": "STL -250 / CHI +218",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:BUF@VAN",
-      "id": "buf-van",
-      "note": "9 PM ET, Rogers Arena. Canucks are 6-22-2 and missing Pettersson, Chytil and Demko.",
-      "books": [
-        {
-          "book": "DocSports board",
-          "spread": "",
-          "ml": "BUF -200 / VAN +171",
-          "total": "6.5"
-        },
-        {
-          "book": "Last Word on Sports board",
-          "spread": "",
-          "ml": "BUF -205 / VAN +170",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:SEA@ANA",
-      "id": "sea-ana",
-      "note": "10 PM ET, Honda Center. Pacific Division game; no confirmed lines found.",
-      "books": []
     }
   ],
   "picks": [
     {
-      "game": "COLLEGE:NDSU@UNM",
-      "pick": "Under 39.5",
+      "game": "COLLEGE:TEX@UGA",
+      "pick": "Under 44.5",
       "est": 54,
       "odds": -110,
-      "book": "DraftKings",
-      "why": "Two top-10 defenses that combined for 37 points in October; the total has already dropped from 41.5, so do not take it below 39.5."
+      "book": "BetMGM",
+      "why": "Two top-10 scoring defenses and a Texas offense that can't run; Texas has never reached 20 against Georgia in the SEC. Pass at 43.5."
     }
   ],
   "props": [],
   "news": [
     {
       "league": "COLLEGE",
-      "head": "Report: TCU targeting New Mexico's Jason Eck",
-      "body": "TCU is pursuing New Mexico coach Jason Eck to replace Sonny Dykes. Eck says nothing is agreed and his focus is Friday's title game against North Dakota State.",
-      "url": "https://www.abqjournal.com/sports/report-tcu-targeting-new-mexicos-jason-eck-as-next-football-coach/3171748",
-      "src": "Albuquerque Journal",
-      "img": "https://image.abqjournal.com/3171855.jpg?imageId=3171855&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      "head": "Utah rallies from 19 down to win the Big 12",
+      "body": "Utah beat Texas Tech 34-33 with a touchdown in the final seconds. Devon Dampier threw for 401 yards and four touchdowns.",
+      "url": "https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",
+      "src": "Salt Lake Tribune",
+      "img": "https://www.sltrib.com/resizer/v2/YRFVTUXWPNGSHKAOVKTR3WX2MU.jpg?auth=78b18239130e522bd233a929f1a6080ef00af9db6d10a54ae613cf9821323cb2&width=1200&height=630&quality=88&smart=true"
     },
     {
       "league": "COLLEGE",
-      "head": "Utah vs. Texas Tech: Big 12 title and CFP spots on the line",
-      "body": "Undefeated No. 2 Utah meets No. 9 Texas Tech at AT&T Stadium on Friday night. Utah is a 2.5-point favorite.",
-      "url": "https://www.cbssports.com/college-football/news/utah-texas-tech-prediction-pick-odds-spread-where-to-watch-live-big-12-championship-game-2026/",
+      "head": "New Mexico wins first Mountain West title",
+      "body": "New Mexico beat North Dakota State 30-27 on a late field goal after NDSU missed a 48-yarder at the end.",
+      "url": "https://sports.yahoo.com/college-football/articles/mexico-wins-mountain-west-conference-064313353.html",
+      "src": "Yahoo Sports / AP",
+      "img": ""
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Texas star edge Colin Simmons trending toward playing",
+      "body": "Simmons has a high ankle sprain but is improving and wants to play against Georgia. He has 10.5 sacks this season.",
+      "url": "https://sports.yahoo.com/college-football/articles/texas-gets-colin-simmons-injury-181232910.html",
+      "src": "Yahoo Sports",
+      "img": "https://s.yimg.com/lo/mysterio/api/ad7ccabb63f625558070a1853f88d95ceeb4a415e913183a628e97e14bd095bf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fc06a389643cf267f0a8d35e88c0ece47.jpg"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Georgia vs Texas: full injury report and keys",
+      "body": "Texas is without RB Hollywood Smothers and OT Trevor Goosby; Georgia is without OLB Amaris Williams and S Kyron Jones.",
+      "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-texas-sec-championship-090140471.html",
+      "src": "Athens Banner-Herald",
+      "img": ""
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Miami's Malachi Toney is a go for the ACC title",
+      "body": "Mario Cristobal says the star receiver will play after ankle surgery. He had 1,027 yards and 13 touchdowns in eight games.",
+      "url": "https://www.cbssports.com/college-football/news/miami-wake-forest-prediction-pick-odds-spread-where-to-watch-live-acc-championship-game-2026/",
       "src": "CBS Sports",
-      "img": "https://sportshub.cbsistatic.com/i/r/2026/12/01/ae8eb108-7d51-416c-bca4-50ff05dcba0f/thumbnail/1200x675/a9dc002109b08daa3150b110157fdabe/texas-tech-utah.jpg"
+      "img": ""
     },
     {
       "league": "COLLEGE",
-      "head": "Texas Tech's win sets up title game vs. Utah",
-      "body": "Texas Tech beat TCU 48-27 on Thanksgiving night to clinch its spot. Utah would be the Big 12's seventh different champion in seven seasons.",
-      "url": "https://www.foxsports.com/articles/cfb/no-9-texas-techs-win-sets-up-big-12-title-game-matchup-vs-no-2-utah",
-      "src": "FOX Sports",
-      "img": "https://a57.foxsports.com/statics.foxsports.com/static/orion/images/defaults/1294/728/story-card.jpg?ve=1&tl=1"
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Boise State gets its rematch with San Diego State",
-      "body": "The Aztecs handed Boise State its only Pac-12 loss, 22-20 on a last-second field goal. The two meet again Friday in Boise for the title.",
-      "url": "https://idahonews.com/sports/boise-state/boise-state-prepares-for-championship-rematch-with-san-diego-state-after-late-22-20-loss",
-      "src": "Idaho News",
-      "img": "https://idahonews.com/resources/media2/16x9/4840/1320/343x484/90/83fc5b25-eda1-48ed-b806-27512bd8190d-IMG_2932.jpeg"
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Pac-12 title: Boise State a big favorite again",
-      "body": "BetMGM has Boise State -17. QB Maddux Madsen has thrown only four interceptions, but two came in the loss to San Diego State.",
-      "url": "https://www.si.com/betting/san-diego-state-vs-boise-state-prediction-odds-and-key-players-for-college-football-pac-12-championship-game-2026",
-      "src": "SI",
-      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_106,w_3004,h_1689/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m8s3q0vwp2pecebwb6.jpg"
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Sun Belt title: Louisiana Tech vs. Georgia Southern",
-      "body": "Georgia Southern hosts after a 41-3 win over the same team last week. Louisiana Tech leans on a +13 turnover margin.",
-      "url": "https://vsin.com/college-football/louisiana-tech-vs-georgia-southern-sun-belt-championship-game-prediction-and-preview/",
-      "src": "VSiN",
+      "head": "UCLA QB question hangs over Big Ten title game",
+      "body": "Ty Dieffenbach is playing through a lower-body injury, and UCLA lost Nico Iamaleava for the season in October.",
+      "url": "https://winnersandwhiners.com/free-picks/college-football/big-ten-championship-indiana-vs-ucla-picks-prediction-odds-and-line-movement-for-saturday-december-5-2026",
+      "src": "Winners and Whiners",
       "img": ""
     },
     {
       "league": "NBA",
-      "head": "NBA Cup quarterfinals set: 76ers-Hawks, Spurs-Mavs Friday",
-      "body": "Philadelphia visits Atlanta and San Antonio visits Dallas on Friday. Celtics-Pistons and Grizzlies-Blazers follow Saturday.",
-      "url": "https://www.thescore.com/nba/news/3667966",
-      "src": "theScore",
-      "img": "https://assets-cms.thescore.com/uploads/image/file/860149/w1280xh720_GettyImages-2306673002.jpg?ts=1795844488"
+      "head": "Pistons host Celtics without Cunningham and Duren",
+      "body": "Detroit is a home underdog in the NBA Cup quarterfinal with Cade Cunningham (knee) and Jalen Duren (hamstring, ankle) out.",
+      "url": "https://www.cbssports.com/betting/news/celtics-pistons-prediction-odds-time-2026-nba-cup-quarterfinal-picks-saturday-december-5/",
+      "src": "CBS Sports",
+      "img": ""
     },
     {
-      "league": "NHL",
-      "head": "Sabres visit a short-handed Canucks team",
-      "body": "Vancouver is 6-22-2 and without Elias Pettersson, Filip Chytil and Thatcher Demko. Buffalo is about -200 on the moneyline.",
-      "url": "https://lastwordonsports.com/hockey/2026/12/04/nhl-predictions-buf-van/",
-      "src": "Last Word on Sports",
-      "img": "https://lastwordonsports.com/hockey/wp-content/uploads/sites/11/2026/12/2026-01-07T025011Z_1729827334_MT1USATODAY27946329_RTRMADP_3_NHL-VANCOUVER-CANUCKS-AT-BUFFALO-SABRES-1200x800.webp"
+      "league": "NBA",
+      "head": "Lillard out as Blazers host Grizzlies in the Cup",
+      "body": "Portland is also watching Jrue Holiday and Robert Williams III; Memphis is without Cameron Boozer and Jerami Grant.",
+      "url": "https://cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-2026-nba-cup-quarterfinal-picks-friday-december-5",
+      "src": "CBS Sports",
+      "img": ""
     }
   ],
   "players": {
-    "Luke Moga": {
-      "why": "New Mexico's new starting QB: 41 of 66 for 482 yards, 4 TDs and 1 INT in two starts."
+    "Arch Manning": {
+      "why": "Texas QB: 219 passing yards a game, 22 TDs, 11 INTs, and 33 sacks taken."
     },
-    "Maddux Madsen": {
-      "why": "Boise State QB with 2,664 yards, 21 TDs and 4 INTs; over 300 passing yards in each of his last three games."
+    "Gunner Stockton": {
+      "why": "Georgia QB: 26 TDs and 4 INTs; no interceptions and 10 TDs over his last five games."
     },
-    "Caden Creel": {
-      "why": "Jacksonville State QB with 2,660 passing yards and 951 rushing yards; led a 22-point fourth-quarter comeback to clinch a spot in this game."
+    "Colin Simmons": {
+      "why": "Texas edge rusher with 10.5 sacks, all in the first six games; questionable with a high ankle sprain."
     },
-    "Victor Wembanyama": {
-      "why": "Averaging 31.0 points and 12.5 rebounds this season, and 35.8 points over the Spurs' last five games."
+    "Malachi Toney": {
+      "why": "Miami WR with 1,027 yards and 13 TDs in eight games; back from ankle surgery."
     },
-    "Cooper Flagg": {
-      "why": "Averaging 24.6 points and 6.8 assists for Dallas, which has lost its last two at home."
+    "Darian Mensah": {
+      "why": "Miami QB: 75.1% completions and 34 TD passes, tied for most in FBS."
     },
-    "Tyrese Maxey": {
-      "why": "Leads Philadelphia at 25.1 points a game, with Jaylen Brown out tonight."
+    "Devon Dampier": {
+      "why": "Utah QB threw for 401 yards and 4 TDs in the Big 12 title comeback."
     }
   }
 }
