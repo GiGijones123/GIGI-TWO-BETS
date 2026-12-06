@@ -1,276 +1,456 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T12:52:18Z",
-  "label": "Saturday, Dec 5",
-  "report": {
-    "headline": "Title Saturday lean: SEC game Under",
-    "summary": "Four big conference title games, two NBA Cup quarterfinals and a full NHL Saturday. Most lines look fair, so our only bet is a small C on the Under 44.5 in Texas vs Georgia, and only at 44.5; if your book shows 43.5, pass.",
-    "slate": [
-      "5 college football title games",
-      "2 NBA Cup quarterfinals",
-      "9+ NHL games"
-    ],
-    "picks": [
-      {
-        "game": "COLLEGE:TEX@UGA",
-        "label": "College · Texas vs Georgia (SEC title, Atlanta)",
-        "kind": "total",
-        "pick": "Under 44.5",
-        "est": 54,
-        "odds": -110,
-        "book": "BetMGM",
-        "up": [
-          "Two of the best defenses in the country: Georgia allows 12.8 points a game (2nd) and Texas allows 15.6 (10th)",
-          "Texas has not scored 20 points against Georgia in any of their three meetings since joining the SEC",
-          "Texas can't run the ball: 125 rushing yards a game (109th), and starting RB Hollywood Smothers and OT Trevor Goosby are out",
-          "Arch Manning has been sacked 33 times, and Georgia sacked Texas 19 times in the last three meetings, which kills drives",
-          "Texas's defense has not allowed more than 21 points in five straight games, and the game is in a dome so no weather either way"
-        ],
-        "down": [
-          "Georgia's offense scores 42.9 a game and 8 of Georgia's 12 games went over the total; a 35-10 Georgia win alone would go over",
-          "Georgia is missing defenders Amaris Williams (OLB) and Kyron Jones (S)",
-          "The total has already dipped to 43.5 at FanDuel and DraftKings, so the value is thin; skip it at 43.5 or lower",
-          "Manning has 11 interceptions, and turnovers give short fields and quick points"
-        ]
-      }
-    ],
-    "avoid": [
-      "Georgia -7.5 to -9.5. The spread moved two points toward Georgia after it opened at -7 and 94% of money is already on Georgia, so the price is no bargain.",
-      "Indiana -13.5 and the moneyline around -650. UCLA's QB Ty Dieffenbach is banged up, but UCLA's defense leads the country with 32 takeaways; too many points to lay and too much risk on the moneyline.",
-      "Big parlays built on all four title games. Every leg must hit and the book keeps extra on each one."
-    ],
-    "watch": [
-      "Texas edge Colin Simmons (high ankle sprain, 10.5 sacks) is questionable; if he sits, the Under gets a little weaker.",
-      "Miami says WR Malachi Toney (1,027 yards, 13 TDs in eight games) is a go after ankle surgery; Miami vs Wake total ranges from 56.5 to 58.5 across books, so shop if you bet it.",
-      "Portland: Jrue Holiday (shoulder) and Robert Williams III (illness) are questionable; Damian Lillard is out.",
-      "UCLA QB Ty Dieffenbach's health before the 8 PM Big Ten title game."
-    ],
-    "note": "Yesterday's NDSU-New Mexico Under 39.5 lost: New Mexico won 30-27 after a late 56-yard TD run tied it. These are estimates, not sure things. A C grade is a small edge, so half a unit is plenty."
-  },
-  "games": [
-    {
-      "key": "COLLEGE:WAKE@MIA",
-      "id": "wake-mia",
-      "note": "Noon ET, ABC, Charlotte. ACC title rematch; Miami won 33-20 in September. Both offenses rank top 3 in EPA per play.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "MIA -3.5",
-          "ml": "MIA -159 / WAKE +134",
-          "total": "57.5"
-        },
-        {
-          "book": "BetMGM",
-          "spread": "MIA -3.5 (-105)",
-          "ml": "MIA -165 / WAKE +138",
-          "total": "58.5"
-        }
-      ]
-    },
-    {
-      "key": "COLLEGE:TOL@BUFF",
-      "id": "tol-buff",
-      "note": "Noon ET. MAC title.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "TOL -7.5",
-          "ml": "TOL -290 / BUFF +235",
-          "total": "49.5"
-        }
-      ]
-    },
-    {
-      "key": "COLLEGE:TEX@UGA",
-      "id": "tex-uga",
-      "note": "4 PM ET, ABC, Mercedes-Benz Stadium (dome). SEC title. No. 1 Georgia 11-1, No. 3 Texas 10-2. Opened Georgia -7.",
-      "books": [
-        {
-          "book": "BetMGM",
-          "spread": "UGA -9.5 (-112)",
-          "ml": "UGA -350 / TEX +290",
-          "total": "44.5 (o -108 / u -110)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "UGA -8.5 (-106)",
-          "ml": "UGA -360 / TEX +280",
-          "total": "43.5 (o -115 / u -105)"
-        },
-        {
-          "book": "DraftKings",
-          "spread": "UGA -7.5",
-          "ml": "UGA -350 / TEX +275",
-          "total": "43.5"
-        }
-      ]
-    },
-    {
-      "key": "COLLEGE:UCLA@IU",
-      "id": "ucla-iu",
-      "note": "8 PM ET, FOX, Lucas Oil Stadium. Big Ten title. Both 10-2; Indiana won the last two meetings 98-19 combined.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "IU -13.5",
-          "ml": "IU -650 / UCLA +475",
-          "total": "38.5"
-        },
-        {
-          "book": "bet365",
-          "spread": "IU -13.5 (-116)",
-          "ml": "IU -650 / UCLA +475",
-          "total": "38.5 (o -107 / u -113)"
-        }
-      ]
-    },
-    {
-      "key": "COLLEGE:UNT@UTSA",
-      "id": "unt-utsa",
-      "note": "8 PM ET, San Antonio. American title.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "UTSA -4.5",
-          "ml": "UTSA -210 / UNT +175",
-          "total": "57.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:BOS@DET",
-      "id": "bos-det",
-      "note": "7:30 PM ET, Prime, NBA Cup quarterfinal. Celtics 14-8, Pistons 14-7 but without Cade Cunningham, Jalen Duren and Taurean Prince.",
-      "books": [
-        {
-          "book": "CBS Sports line",
-          "spread": "BOS -5.5",
-          "ml": "BOS -197 / DET +171",
-          "total": "207.5"
-        },
-        {
-          "book": "Pick Dawgz board",
-          "spread": "BOS -4.5 (-112)",
-          "ml": "BOS -185 / DET +155",
-          "total": "206.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:MEM@POR",
-      "id": "mem-por",
-      "note": "10 PM ET, Prime, NBA Cup quarterfinal. Grizzlies 15-8 (no Cameron Boozer, Jerami Grant), Blazers 15-7 (no Damian Lillard).",
-      "books": [
-        {
-          "book": "CBS Sports line",
-          "spread": "POR -3.5",
-          "ml": "POR -172 / MEM +146",
-          "total": "223.5"
-        },
-        {
-          "book": "Polymarket (via Dimers)",
-          "spread": "MEM +3.5 (+104)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    }
+ "date": "2026-12-06",
+ "updated": "2026-12-06T12:53:12Z",
+ "label": "Sunday, Dec 6",
+ "report": {
+  "headline": "Sunday: two small dog bets at +7",
+  "summary": "A 12-game NFL Sunday with rain and wind in Chicago and Nashville, seven NBA games and a light NHL day. Most lines look fair, so we only like two small C-grade underdogs at a full touchdown: Browns +7 and Panthers +7; skip both if your book only offers +6.5 or +5.5.",
+  "slate": [
+   "12 NFL games",
+   "7 NBA games",
+   "About 6 NHL games"
   ],
   "picks": [
-    {
-      "game": "COLLEGE:TEX@UGA",
-      "pick": "Under 44.5",
-      "est": 54,
-      "odds": -110,
-      "book": "BetMGM",
-      "why": "Two top-10 scoring defenses and a Texas offense that can't run; Texas has never reached 20 against Georgia in the SEC. Pass at 43.5."
-    }
+   {
+    "game": "NFL:CIN@CLE",
+    "label": "NFL · Bengals at Browns",
+    "kind": "spread",
+    "pick": "Browns +7",
+    "est": 54,
+    "odds": -110,
+    "book": "FanDuel",
+    "up": [
+     "Cleveland is 4-0 against the spread as a home underdog this year and has covered seven straight home games against AFC North teams",
+     "The Browns' home defense is stingy: 293.8 yards allowed a game (7th fewest) and 4.7 yards per play (4th fewest)",
+     "Cincinnati is 1-3 against the spread as a road favorite and gives up more yards on the road (236 passing, 134 rushing a game)",
+     "Three of Cleveland's four losses since Week 1 were by five points or less, and +7 is a full touchdown",
+     "Bettors putting in big money backed Cleveland early: 25% of bets but 49% of the money was on the Browns"
+    ],
+    "down": [
+     "Shedeur Sanders is starting after Deshaun Watson's season-ending knee injury, and Cleveland was held to 13 points or fewer in four of its last seven games",
+     "The line already moved from Cincinnati -4.5 to -7, so some of the value is gone; take +7, not +6.5",
+     "Tee Higgins (hamstring) practiced fully Friday and may play, which helps the Bengals offense"
+    ]
+   },
+   {
+    "game": "NFL:CAR@MIN",
+    "label": "NFL · Panthers at Vikings",
+    "kind": "spread",
+    "pick": "Panthers +7",
+    "est": 54,
+    "odds": -110,
+    "book": "DraftKings",
+    "up": [
+     "Kirk Cousins is 2-11 against the spread as a home favorite of 4 or more points since 2020",
+     "Carolina has won three straight and scored 31 points a game in that run, with 33 plays of 25+ yards (tied for most in the NFL)",
+     "Minnesota scores a touchdown on only half of its red-zone trips (tied 24th), so field goals keep games close",
+     "+7 at DraftKings is a better number than BetMGM's +5.5, and the game is in a dome so weather is not a factor"
+    ],
+    "down": [
+     "The Vikings allow the fewest points in the NFL (under 16 a game), lead the league with 41 sacks and have only allowed 27 fourth-quarter points all year",
+     "Carolina is 1-5 when Bryce Young throws an interception, and Minnesota has 13 picks (3rd most)",
+     "The line moved from Minnesota -3.5 to -7, which means the market has backed the Vikings; WR Xavier Legette is on IR"
+    ]
+   }
   ],
-  "props": [],
-  "news": [
-    {
-      "league": "COLLEGE",
-      "head": "Utah rallies from 19 down to win the Big 12",
-      "body": "Utah beat Texas Tech 34-33 with a touchdown in the final seconds. Devon Dampier threw for 401 yards and four touchdowns.",
-      "url": "https://www.sltrib.com/sports/utah-utes/2026/12/04/utah-rallies-past-texas-tech-win/",
-      "src": "Salt Lake Tribune",
-      "img": "https://www.sltrib.com/resizer/v2/YRFVTUXWPNGSHKAOVKTR3WX2MU.jpg?auth=78b18239130e522bd233a929f1a6080ef00af9db6d10a54ae613cf9821323cb2&width=1200&height=630&quality=88&smart=true"
-    },
-    {
-      "league": "COLLEGE",
-      "head": "New Mexico wins first Mountain West title",
-      "body": "New Mexico beat North Dakota State 30-27 on a late field goal after NDSU missed a 48-yarder at the end.",
-      "url": "https://sports.yahoo.com/college-football/articles/mexico-wins-mountain-west-conference-064313353.html",
-      "src": "Yahoo Sports / AP",
-      "img": ""
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Texas star edge Colin Simmons trending toward playing",
-      "body": "Simmons has a high ankle sprain but is improving and wants to play against Georgia. He has 10.5 sacks this season.",
-      "url": "https://sports.yahoo.com/college-football/articles/texas-gets-colin-simmons-injury-181232910.html",
-      "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/ad7ccabb63f625558070a1853f88d95ceeb4a415e913183a628e97e14bd095bf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fc06a389643cf267f0a8d35e88c0ece47.jpg"
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Georgia vs Texas: full injury report and keys",
-      "body": "Texas is without RB Hollywood Smothers and OT Trevor Goosby; Georgia is without OLB Amaris Williams and S Kyron Jones.",
-      "url": "https://sports.yahoo.com/college-football/articles/georgia-vs-texas-sec-championship-090140471.html",
-      "src": "Athens Banner-Herald",
-      "img": ""
-    },
-    {
-      "league": "COLLEGE",
-      "head": "Miami's Malachi Toney is a go for the ACC title",
-      "body": "Mario Cristobal says the star receiver will play after ankle surgery. He had 1,027 yards and 13 touchdowns in eight games.",
-      "url": "https://www.cbssports.com/college-football/news/miami-wake-forest-prediction-pick-odds-spread-where-to-watch-live-acc-championship-game-2026/",
-      "src": "CBS Sports",
-      "img": ""
-    },
-    {
-      "league": "COLLEGE",
-      "head": "UCLA QB question hangs over Big Ten title game",
-      "body": "Ty Dieffenbach is playing through a lower-body injury, and UCLA lost Nico Iamaleava for the season in October.",
-      "url": "https://winnersandwhiners.com/free-picks/college-football/big-ten-championship-indiana-vs-ucla-picks-prediction-odds-and-line-movement-for-saturday-december-5-2026",
-      "src": "Winners and Whiners",
-      "img": ""
-    },
-    {
-      "league": "NBA",
-      "head": "Pistons host Celtics without Cunningham and Duren",
-      "body": "Detroit is a home underdog in the NBA Cup quarterfinal with Cade Cunningham (knee) and Jalen Duren (hamstring, ankle) out.",
-      "url": "https://www.cbssports.com/betting/news/celtics-pistons-prediction-odds-time-2026-nba-cup-quarterfinal-picks-saturday-december-5/",
-      "src": "CBS Sports",
-      "img": ""
-    },
-    {
-      "league": "NBA",
-      "head": "Lillard out as Blazers host Grizzlies in the Cup",
-      "body": "Portland is also watching Jrue Holiday and Robert Williams III; Memphis is without Cameron Boozer and Jerami Grant.",
-      "url": "https://cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-2026-nba-cup-quarterfinal-picks-friday-december-5",
-      "src": "CBS Sports",
-      "img": ""
-    }
+  "avoid": [
+   "Chasing the weather Unders in Jaguars at Bears (now 43.5) and Commanders at Titans (now 42.5). Both totals already fell 3 to 4 points on the rain and wind forecasts, so the value is mostly gone.",
+   "Broncos -16.5 and the Broncos moneyline around -1500. Laying 16.5 points with a 36.5 total is a lot, and the moneyline risks $15 to win $1.",
+   "Lakers at Thunder. Oklahoma City is missing five players including Holmgren and Jalen Williams, the market made the Lakers road favorites, and the models disagree, so there is no clear edge.",
+   "Big NFL Sunday parlays. Every leg must hit and the book keeps extra on each one."
   ],
-  "players": {
-    "Arch Manning": {
-      "why": "Texas QB: 219 passing yards a game, 22 TDs, 11 INTs, and 33 sacks taken."
-    },
-    "Gunner Stockton": {
-      "why": "Georgia QB: 26 TDs and 4 INTs; no interceptions and 10 TDs over his last five games."
-    },
-    "Colin Simmons": {
-      "why": "Texas edge rusher with 10.5 sacks, all in the first six games; questionable with a high ankle sprain."
-    },
-    "Malachi Toney": {
-      "why": "Miami WR with 1,027 yards and 13 TDs in eight games; back from ankle surgery."
-    },
-    "Darian Mensah": {
-      "why": "Miami QB: 75.1% completions and 34 TD passes, tied for most in FBS."
-    },
-    "Devon Dampier": {
-      "why": "Utah QB threw for 401 yards and 4 TDs in the Big 12 title comeback."
+  "watch": [
+   "Joe Burrow (ankle) is listed probable and Tee Higgins (hamstring) questionable for Cincinnati; check 90 minutes before the 1 PM kickoff.",
+   "Justin Herbert (concussion) status for the Chargers at Tampa Bay; DJ Uiagalelei starts if he is not cleared.",
+   "Michael Penix (back) is questionable for Atlanta; Andy Dalton would start.",
+   "Jarrett Allen (oblique) is questionable for Cleveland vs Orlando at 6 PM.",
+   "Weather in Chicago and Nashville: heavy rain with gusts up to 30 mph forecast in Nashville."
+  ],
+  "note": "These are estimates, not sure things. A C grade is a small edge, so half a unit each is plenty."
+ },
+ "games": [
+  {
+   "key": "NFL:DET@ATL",
+   "id": "det-atl",
+   "note": "1 PM ET. Lions 8-3, Falcons 3-8. Opened DET -3.5, total 47.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "DET -6.5 (-112)",
+     "ml": "DET -326 / ATL +260",
+     "total": "53.5"
     }
+   ]
+  },
+  {
+   "key": "NFL:JAX@CHI",
+   "id": "jax-chi",
+   "note": "1 PM ET. Jaguars 8-3, Bears 9-2. Heavy rain and wind forecast; total fell from 46.5-47.5 to 43.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "CHI -3 (-113)",
+     "ml": "CHI -167 / JAX +140",
+     "total": "43.5 (o -105 / u -114)"
+    }
+   ]
+  },
+  {
+   "key": "NFL:CIN@CLE",
+   "id": "cin-cle",
+   "note": "1 PM ET. Shedeur Sanders starts for Cleveland (Watson out for the year). Opened CIN -4.5, total 45.5.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "CIN -7 (-110)",
+     "ml": "",
+     "total": "40.5 (o -105)"
+    },
+    {
+     "book": "DraftKings",
+     "spread": "CIN -7 (-116) / CLE +7 (-109)",
+     "ml": "CIN -329 / CLE +266",
+     "total": "39.5-40.5"
+    },
+    {
+     "book": "BetMGM",
+     "spread": "CIN -7 (-112)",
+     "ml": "",
+     "total": "41.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:WSH@TEN",
+   "id": "wsh-ten",
+   "note": "1 PM ET. Rain and gusts up to 30 mph in Nashville. Titans 1-10, 0-5 at home.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "WSH -3.5 (-112)",
+     "ml": "WSH -198 / TEN +166",
+     "total": "42.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:GB@NO",
+   "id": "gb-no",
+   "note": "1 PM ET. Spencer Rattler starts for New Orleans (Shough out).",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "GB -5.5 (-122)",
+     "ml": "GB -274 / NO +225",
+     "total": "43.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:SF@NYG",
+   "id": "sf-nyg",
+   "note": "1 PM ET. 49ers 10-1, Giants 7-3-1. Opened SF -3.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "SF -7.5 (-104)",
+     "ml": "SF -366 / NYG +292",
+     "total": "47.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:LAC@TB",
+   "id": "lac-tb",
+   "note": "1 PM ET. Justin Herbert in concussion protocol; DJ Uiagalelei starts if he is not cleared.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "TB -6 (-107)",
+     "ml": "TB -298 / LAC +243",
+     "total": "41.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:MIA@DEN",
+   "id": "mia-den",
+   "note": "4:05 PM ET. Light snow possible. Opened DEN -9.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "DEN -16.5 (-122)",
+     "ml": "DEN -1520 / MIA +880",
+     "total": "36.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:PHI@ARI",
+   "id": "phi-ari",
+   "note": "4:05 PM ET. Kedon Slovis expected to start for Philadelphia (Beck back injury). Opened PHI -8.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "PHI -3.5 (-116)",
+     "ml": "PHI -188 / ARI +158",
+     "total": "37.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:CAR@MIN",
+   "id": "car-min",
+   "note": "4:25 PM ET, dome. Panthers 6-5 on a 3-game win streak; Vikings 8-3 allow the fewest points in the NFL. Opened MIN -3.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "MIN -7 (-109) / CAR +7 (-110)",
+     "ml": "MIN -329 / CAR +266",
+     "total": "44.5"
+    },
+    {
+     "book": "BetMGM",
+     "spread": "MIN -5.5 (-135) / CAR +5.5 (+100)",
+     "ml": "MIN -285 / CAR +230",
+     "total": "43.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:BUF@NE",
+   "id": "buf-ne",
+   "note": "4:25 PM ET. Bills 10-1 and 8-2-1 against the spread.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "BUF -8.5 (-109)",
+     "ml": "BUF -519 / NE +396",
+     "total": "44.5"
+    }
+   ]
+  },
+  {
+   "key": "NFL:HOU@PIT",
+   "id": "hou-pit",
+   "note": "8:20 PM ET, NBC. Total dropped from 41.5 to 36.5.",
+   "books": [
+    {
+     "book": "DraftKings",
+     "spread": "HOU -1.5 (-114)",
+     "ml": "HOU -130 / PIT +111",
+     "total": "36.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:PHX@HOU",
+   "id": "phx-hou",
+   "note": "3:30 PM ET.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "HOU -9.5",
+     "ml": "HOU -391 / PHX +310",
+     "total": "220.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:MIL@UTAH",
+   "id": "mil-utah",
+   "note": "5 PM ET.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "UTAH -3.5",
+     "ml": "UTAH -158 / MIL +134",
+     "total": "232.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:WSH@NY",
+   "id": "wsh-ny",
+   "note": "6 PM ET.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "NY -11.5",
+     "ml": "NY -521 / WSH +400",
+     "total": "215.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:ORL@CLE",
+   "id": "orl-cle",
+   "note": "6 PM ET. Banchero out for Orlando; Mobley out and Jarrett Allen questionable for Cleveland.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "CLE -2.5",
+     "ml": "CLE -130 / ORL +110",
+     "total": "221.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:LAL@OKC",
+   "id": "lal-okc",
+   "note": "7 PM ET. Thunder 11-11 without Holmgren, Jalen Williams, Wallace, Sorber and Jaylin Williams. Lakers 17-5.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "LAL -2.5",
+     "ml": "LAL -138 / OKC +118",
+     "total": "223.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:LAC@MIN",
+   "id": "lac-min",
+   "note": "7 PM ET.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "MIN -7.5",
+     "ml": "MIN -290 / LAC +235",
+     "total": "221.5"
+    }
+   ]
+  },
+  {
+   "key": "NBA:SAC@DEN",
+   "id": "sac-den",
+   "note": "9 PM ET.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "DEN -14.5",
+     "ml": "DEN -769 / SAC +540",
+     "total": "228.5"
+    }
+   ]
+  },
+  {
+   "key": "NHL:SJ@PIT",
+   "id": "sj-pit",
+   "note": "3 PM ET. Penguins 10-17-2, Sharks 13-17-2.",
+   "books": [
+    {
+     "book": "FanDuel",
+     "spread": "PIT -1.5",
+     "ml": "PIT -142 / SJ +118",
+     "total": "6.5 (o -132 / u +108)"
+    }
+   ]
   }
+ ],
+ "picks": [
+  {
+   "game": "NFL:CIN@CLE",
+   "pick": "Browns +7",
+   "est": 54,
+   "odds": -110,
+   "book": "FanDuel",
+   "why": "Cleveland is 4-0 ATS as a home dog with a top-7 home defense, and the Bengals are 1-3 ATS as road favorites."
+  },
+  {
+   "game": "NFL:CAR@MIN",
+   "pick": "Panthers +7",
+   "est": 54,
+   "odds": -110,
+   "book": "DraftKings",
+   "why": "Cousins is 2-11 ATS as a home favorite of 4+ since 2020, Carolina has won three straight, and +7 beats other books' +5.5."
+  }
+ ],
+ "props": [],
+ "news": [
+  {
+   "league": "NBA",
+   "head": "Thunder rule out five players vs Lakers",
+   "body": "Chet Holmgren, Jalen Williams, Cason Wallace, Thomas Sorber and Jaylin Williams are all out for Sunday's 7 PM game. The Lakers are 17-5; OKC is 11-11.",
+   "url": "https://basketnews.com/news-260785-lakers-vs-thunder-injury-report-five-okc-players-ruled-out.html",
+   "src": "BasketNews",
+   "img": "https://basketnews.com/image-471913-any1200x1200.jpg"
+  },
+  {
+   "league": "NBA",
+   "head": "Magic vs Cavaliers: six players ruled out",
+   "body": "Orlando is without Paolo Banchero; Cleveland is without Evan Mobley and Jarrett Allen is questionable. Orlando has won three straight.",
+   "url": "https://yardbarker.com/nba/articles/magic_vs_cavaliers_injury_report_6_players_ruled_out/s1_17615_44669677",
+   "src": "Yardbarker",
+   "img": ""
+  },
+  {
+   "league": "NFL",
+   "head": "Week 13 preview: picks, odds and key numbers",
+   "body": "ESPN's full Sunday guide, from FPI chances to injuries for every game.",
+   "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
+   "src": "ESPN",
+   "img": ""
+  },
+  {
+   "league": "NFL",
+   "head": "Surging Panthers face their biggest test in Minnesota",
+   "body": "Carolina has won three straight and leads the NFC South by three games; the Vikings allow the fewest points in the league.",
+   "url": "https://abc11.com/post/bryce-young-surging-panthers-face-biggest-challenge-vikings-road/20115160/",
+   "src": "ABC11 / AP",
+   "img": ""
+  },
+  {
+   "league": "NFL",
+   "head": "Heavy rain expected for Jaguars at Bears",
+   "body": "Mid-40s with heavy rain and some wind at Soldier Field; the total fell from about 46.5 to 43.5.",
+   "url": "https://deadspin.com/prediction-markets/trending/nfl/jaguars-vs-bears-predictions-12-6-2026/",
+   "src": "Deadspin",
+   "img": ""
+  },
+  {
+   "league": "NFL",
+   "head": "Commanders at Titans: rain and 30 mph gusts",
+   "body": "Washington is on a three-game win streak and leads the NFL at +12 in turnovers; Tennessee is 0-5 at home.",
+   "url": "https://www.covers.com/nfl/commanders-vs-titans-prediction-picks-dec-6-2026",
+   "src": "Covers",
+   "img": ""
+  },
+  {
+   "league": "NFL",
+   "head": "Bengals vs Browns: the case for Cleveland",
+   "body": "Shedeur Sanders starts after Deshaun Watson's season-ending knee injury; the Browns are 4-0 ATS as home underdogs.",
+   "url": "https://www.thelines.com/nfl/picks/bengals-vs-browns-prediction-odds-props-cleveland-covers-in-division-clash/",
+   "src": "TheLines",
+   "img": ""
+  },
+  {
+   "league": "NHL",
+   "head": "Sharks at Penguins, 3 PM",
+   "body": "Pittsburgh (10-17-2) is a -142 home favorite over San Jose (13-17-2), with the total at 6.5.",
+   "url": "https://www.fanduel.com/research/penguins-vs-sharks-prediction-nhl-odds-12-6-2026",
+   "src": "FanDuel Research",
+   "img": ""
+  }
+ ],
+ "players": {
+  "Shedeur Sanders": {
+   "why": "Starting for Cleveland after Watson's season-ending injury; threw for 297 yards and 2 TDs in a Week 9 overtime loss to New Orleans."
+  },
+  "Bryce Young": {
+   "why": "Three 300-yard, multi-TD games this year, the most for Carolina since Cam Newton in 2018."
+  },
+  "Chuba Hubbard": {
+   "why": "Fourth in the NFL with 1,298 scrimmage yards and 14 total touchdowns."
+  },
+  "C.J. Stroud": {
+   "why": "Multiple TD passes in six straight games, the longest active streak in the NFL."
+  },
+  "Luka Doncic": {
+   "why": "Leads the NBA at 36.3 points a game with 7.9 assists; faces a short-handed Thunder team."
+  },
+  "Shai Gilgeous-Alexander": {
+   "why": "32.0 points a game, carrying OKC with five teammates out."
+  }
+ }
 }
