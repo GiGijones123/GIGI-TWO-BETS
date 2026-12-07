@@ -1,456 +1,307 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-06T12:53:12Z",
- "label": "Sunday, Dec 6",
- "report": {
-  "headline": "Sunday: two small dog bets at +7",
-  "summary": "A 12-game NFL Sunday with rain and wind in Chicago and Nashville, seven NBA games and a light NHL day. Most lines look fair, so we only like two small C-grade underdogs at a full touchdown: Browns +7 and Panthers +7; skip both if your book only offers +6.5 or +5.5.",
-  "slate": [
-   "12 NFL games",
-   "7 NBA games",
-   "About 6 NHL games"
+  "date": "2026-12-07",
+  "updated": "2026-12-07T12:52:40Z",
+  "label": "Monday, Dec 7",
+  "report": {
+    "headline": "Monday: one small Cowboys bet at +7",
+    "summary": "A light Monday: Cowboys at Seahawks on Monday Night Football, four NBA games and four NHL games. The only number we like is Dallas +7 as a small C-grade bet; the NBA and NHL lines look fair or depend on late injury news, so we are passing on them.",
+    "slate": [
+      "1 NFL game (MNF)",
+      "4 NBA games",
+      "4 NHL games",
+      "No college football"
+    ],
+    "picks": [
+      {
+        "game": "NFL:DAL@SEA",
+        "label": "NFL · Cowboys at Seahawks",
+        "kind": "spread",
+        "pick": "Cowboys +7",
+        "est": 54,
+        "odds": -112,
+        "book": "DraftKings",
+        "up": [
+          "Seattle has not scored more than 21 points in six straight games, which makes winning by 8 or more hard",
+          "Dallas leads the NFL at 31.3 points a game and scores a touchdown on 79% of red-zone trips (2nd best)",
+          "Seattle is 1-5-1 against the spread in games Sam Darnold started and finished this year; he has 12 TDs and 11 INTs",
+          "Dallas's last three losses came by a combined 10 points (1 to Philadelphia, 6 to San Francisco, 3 in overtime to Arizona)",
+          "The line opened at 6.5 and is now a full 7, so the Cowboys get the extra half point",
+          "Seattle is missing RT Abraham Lucas, DT Jarran Reed and G Anthony Bradford; WR Cooper Kupp was limited all week with a hip injury"
+        ],
+        "down": [
+          "Dallas's defense is one of the three worst in the league and gives up 144.6 rushing yards a game",
+          "The Cowboys ruled out TE Jake Ferguson, WR Jonathan Mingo, G T.J. Bass, DT L.T. Overton and returner KaVontae Turpin; RG Tyler Booker is questionable",
+          "Seattle is 4-2 at home and has covered the last five meetings with Dallas",
+          "Dallas is 1-4 against the spread in its last five games"
+        ]
+      }
+    ],
+    "avoid": [
+      "Cowboys +6.5 or lower. The half point at 7 is a big part of the value; if your book only has 6.5, pass.",
+      "Capitals moneyline around -285 to -325 at Vancouver. The Canucks are 6-24-2, but you would risk about $3 to win $1 on a goalie (Logan Thompson) with a .886 save percentage.",
+      "Raptors around -225 on the moneyline. Toronto is 4-7 at home and Kawhi Leonard is out, so that price leaves no room.",
+      "Warriors at Pelicans until Stephen Curry's status is final. He is expected back from an oblique tear but will be capped near 30 minutes.",
+      "Same-game parlays on MNF and four-game NBA parlays. Every leg must hit and the book keeps extra on each one."
+    ],
+    "watch": [
+      "Cowboys RG Tyler Booker (ankle) and OLB Malachi Lawrence (ankle) are questionable; inactives come out about 90 minutes before the 8:15 PM kickoff.",
+      "Seahawks WR Cooper Kupp (hip) has no game status but was limited in practice.",
+      "Stephen Curry (oblique) is questionable but expected to play for the first time in nearly a month, with about a 30-minute limit.",
+      "Heat: Giannis Antetokounmpo is questionable with left toe soreness. That could move the Pacers -1.5 line a lot.",
+      "Bulls: Norman Powell (hamstring) is doubtful. Raptors: RJ Barrett (hamstring) is questionable. Hornets: Coby White (back) is questionable."
+    ],
+    "note": "One small bet on a light night is fine. Skipping is a bet too."
+  },
+  "games": [
+    {
+      "key": "NFL:DAL@SEA",
+      "id": "dal-sea",
+      "note": "MNF 8:15 PM ET at Lumen Field, about 48°F. Line moved from SEA -6.5 to -7; 76% of DraftKings moneyline money is on Dallas.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "SEA -7 (DAL +7 -112)",
+          "ml": "SEA -329 / DAL +265",
+          "total": "51.5"
+        },
+        {
+          "book": "BetMGM",
+          "spread": "SEA -6.5 (DAL +6.5 -105)",
+          "ml": "SEA -300 / DAL +250",
+          "total": "52"
+        },
+        {
+          "book": "Consensus (CBS)",
+          "spread": "SEA -7",
+          "ml": "SEA -319 / DAL +265",
+          "total": "51.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:MIA@IND",
+      "id": "mia-ind",
+      "note": "Heat 14-7, Pacers 8-14. Both teams play fast (Miami 1st in pace). Giannis Antetokounmpo questionable (toe).",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "IND -1.5",
+          "ml": "IND -119 / MIA +101",
+          "total": "236.5"
+        },
+        {
+          "book": "FanDuel",
+          "total": "237.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:CHA@TOR",
+      "id": "cha-tor",
+      "note": "Hornets 5-15 and 1-8 on the road. Raptors without Kawhi Leonard and Trayce Jackson-Davis. Total fell from 210.5 to 208.5.",
+      "books": [
+        {
+          "book": "FanDuel",
+          "spread": "TOR -5.5 (-112)"
+        },
+        {
+          "book": "Consensus",
+          "spread": "TOR -6.5",
+          "ml": "TOR about -225",
+          "total": "208.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:BKN@CHI",
+      "id": "bkn-chi",
+      "note": "Bulls won the first meeting 137-107. Chicago's defense allows 121.2 a game (30th). Norman Powell doubtful.",
+      "books": [
+        {
+          "book": "FanDuel",
+          "ml": "CHI -148"
+        },
+        {
+          "book": "Consensus",
+          "spread": "CHI -3.5",
+          "ml": "CHI about -155",
+          "total": "230.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:GS@NO",
+      "id": "gs-no",
+      "note": "Curry expected back from an oblique tear with about a 30-minute cap. Warriors 3-6 without him and have lost 6 straight on the road.",
+      "books": [
+        {
+          "book": "Consensus",
+          "spread": "GS -3.5",
+          "total": "228.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:COL@NYI",
+      "id": "col-nyi",
+      "note": "Afternoon game listed for 1 PM ET; check the start time.",
+      "books": []
+    },
+    {
+      "key": "NHL:NJ@NYR",
+      "id": "nj-nyr",
+      "note": "7 PM ET. Devils are road favorites.",
+      "books": [
+        {
+          "book": "BetMGM",
+          "ml": "NJ -155 / NYR +130",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:CBJ@TB",
+      "id": "cbj-tb",
+      "note": "7 PM ET.",
+      "books": [
+        {
+          "book": "BetMGM",
+          "ml": "TB -155 / CBJ +125",
+          "total": "6"
+        }
+      ]
+    },
+    {
+      "key": "NHL:WSH@VAN",
+      "id": "wsh-van",
+      "note": "9 PM ET. Vancouver 6-24-2 on a seven-game losing streak, without Pettersson, Chytil and Demko.",
+      "books": [
+        {
+          "book": "FanDuel",
+          "ml": "WSH -325 / VAN +200",
+          "total": "6.5"
+        },
+        {
+          "book": "DraftKings",
+          "ml": "WSH about -285"
+        },
+        {
+          "book": "BetMGM",
+          "ml": "VAN +260",
+          "total": "6.5 (over -120)"
+        }
+      ]
+    }
   ],
   "picks": [
-   {
-    "game": "NFL:CIN@CLE",
-    "label": "NFL · Bengals at Browns",
-    "kind": "spread",
-    "pick": "Browns +7",
-    "est": 54,
-    "odds": -110,
-    "book": "FanDuel",
-    "up": [
-     "Cleveland is 4-0 against the spread as a home underdog this year and has covered seven straight home games against AFC North teams",
-     "The Browns' home defense is stingy: 293.8 yards allowed a game (7th fewest) and 4.7 yards per play (4th fewest)",
-     "Cincinnati is 1-3 against the spread as a road favorite and gives up more yards on the road (236 passing, 134 rushing a game)",
-     "Three of Cleveland's four losses since Week 1 were by five points or less, and +7 is a full touchdown",
-     "Bettors putting in big money backed Cleveland early: 25% of bets but 49% of the money was on the Browns"
-    ],
-    "down": [
-     "Shedeur Sanders is starting after Deshaun Watson's season-ending knee injury, and Cleveland was held to 13 points or fewer in four of its last seven games",
-     "The line already moved from Cincinnati -4.5 to -7, so some of the value is gone; take +7, not +6.5",
-     "Tee Higgins (hamstring) practiced fully Friday and may play, which helps the Bengals offense"
-    ]
-   },
-   {
-    "game": "NFL:CAR@MIN",
-    "label": "NFL · Panthers at Vikings",
-    "kind": "spread",
-    "pick": "Panthers +7",
-    "est": 54,
-    "odds": -110,
-    "book": "DraftKings",
-    "up": [
-     "Kirk Cousins is 2-11 against the spread as a home favorite of 4 or more points since 2020",
-     "Carolina has won three straight and scored 31 points a game in that run, with 33 plays of 25+ yards (tied for most in the NFL)",
-     "Minnesota scores a touchdown on only half of its red-zone trips (tied 24th), so field goals keep games close",
-     "+7 at DraftKings is a better number than BetMGM's +5.5, and the game is in a dome so weather is not a factor"
-    ],
-    "down": [
-     "The Vikings allow the fewest points in the NFL (under 16 a game), lead the league with 41 sacks and have only allowed 27 fourth-quarter points all year",
-     "Carolina is 1-5 when Bryce Young throws an interception, and Minnesota has 13 picks (3rd most)",
-     "The line moved from Minnesota -3.5 to -7, which means the market has backed the Vikings; WR Xavier Legette is on IR"
-    ]
-   }
-  ],
-  "avoid": [
-   "Chasing the weather Unders in Jaguars at Bears (now 43.5) and Commanders at Titans (now 42.5). Both totals already fell 3 to 4 points on the rain and wind forecasts, so the value is mostly gone.",
-   "Broncos -16.5 and the Broncos moneyline around -1500. Laying 16.5 points with a 36.5 total is a lot, and the moneyline risks $15 to win $1.",
-   "Lakers at Thunder. Oklahoma City is missing five players including Holmgren and Jalen Williams, the market made the Lakers road favorites, and the models disagree, so there is no clear edge.",
-   "Big NFL Sunday parlays. Every leg must hit and the book keeps extra on each one."
-  ],
-  "watch": [
-   "Joe Burrow (ankle) is listed probable and Tee Higgins (hamstring) questionable for Cincinnati; check 90 minutes before the 1 PM kickoff.",
-   "Justin Herbert (concussion) status for the Chargers at Tampa Bay; DJ Uiagalelei starts if he is not cleared.",
-   "Michael Penix (back) is questionable for Atlanta; Andy Dalton would start.",
-   "Jarrett Allen (oblique) is questionable for Cleveland vs Orlando at 6 PM.",
-   "Weather in Chicago and Nashville: heavy rain with gusts up to 30 mph forecast in Nashville."
-  ],
-  "note": "These are estimates, not sure things. A C grade is a small edge, so half a unit each is plenty."
- },
- "games": [
-  {
-   "key": "NFL:DET@ATL",
-   "id": "det-atl",
-   "note": "1 PM ET. Lions 8-3, Falcons 3-8. Opened DET -3.5, total 47.5.",
-   "books": [
     {
-     "book": "DraftKings",
-     "spread": "DET -6.5 (-112)",
-     "ml": "DET -326 / ATL +260",
-     "total": "53.5"
+      "game": "NFL:DAL@SEA",
+      "pick": "Cowboys +7",
+      "est": 54,
+      "odds": -112,
+      "book": "DraftKings",
+      "why": "Seattle has not scored more than 21 in six straight games and is 1-5-1 against the spread with Darnold, while Dallas scores a league-best 31.3 a game. Small bet only; pass at +6.5."
     }
-   ]
-  },
-  {
-   "key": "NFL:JAX@CHI",
-   "id": "jax-chi",
-   "note": "1 PM ET. Jaguars 8-3, Bears 9-2. Heavy rain and wind forecast; total fell from 46.5-47.5 to 43.5.",
-   "books": [
+  ],
+  "props": [],
+  "news": [
     {
-     "book": "DraftKings",
-     "spread": "CHI -3 (-113)",
-     "ml": "CHI -167 / JAX +140",
-     "total": "43.5 (o -105 / u -114)"
-    }
-   ]
-  },
-  {
-   "key": "NFL:CIN@CLE",
-   "id": "cin-cle",
-   "note": "1 PM ET. Shedeur Sanders starts for Cleveland (Watson out for the year). Opened CIN -4.5, total 45.5.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "CIN -7 (-110)",
-     "ml": "",
-     "total": "40.5 (o -105)"
+      "league": "NFL",
+      "head": "Cowboys rule out five for Monday night",
+      "body": "TE Jake Ferguson, WR Jonathan Mingo, G T.J. Bass, DT L.T. Overton and KaVontae Turpin are out at Seattle. Tyler Booker and Malachi Lawrence are questionable.",
+      "url": "https://sports.yahoo.com/nfl/articles/cowboys-ruled-5-players-monday-143453882.html",
+      "src": "Yahoo Sports",
+      "img": "https://s.yimg.com/lo/mysterio/api/891d2f19c711adcbbfb8baaf8c4b8b0a4db26d4934c4ae6d43f90ee66159cd9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_spun_articles_751%2Fd30a4799e4ed830ed84b1d1274f258f9.jpg"
     },
     {
-     "book": "DraftKings",
-     "spread": "CIN -7 (-116) / CLE +7 (-109)",
-     "ml": "CIN -329 / CLE +266",
-     "total": "39.5-40.5"
+      "league": "NFL",
+      "head": "Seahawks injury report: Kupp good to go",
+      "body": "Cooper Kupp (hip) has no game status. Abraham Lucas, Jarran Reed and Jadarian Price are out, and Anthony Bradford needs season-ending knee surgery.",
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+      "src": "Seahawks.com",
+      "img": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/seahawks/sxtd8zozbienxvxhklwq"
     },
     {
-     "book": "BetMGM",
-     "spread": "CIN -7 (-112)",
-     "ml": "",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:WSH@TEN",
-   "id": "wsh-ten",
-   "note": "1 PM ET. Rain and gusts up to 30 mph in Nashville. Titans 1-10, 0-5 at home.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "WSH -3.5 (-112)",
-     "ml": "WSH -198 / TEN +166",
-     "total": "42.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:GB@NO",
-   "id": "gb-no",
-   "note": "1 PM ET. Spencer Rattler starts for New Orleans (Shough out).",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "GB -5.5 (-122)",
-     "ml": "GB -274 / NO +225",
-     "total": "43.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:SF@NYG",
-   "id": "sf-nyg",
-   "note": "1 PM ET. 49ers 10-1, Giants 7-3-1. Opened SF -3.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "SF -7.5 (-104)",
-     "ml": "SF -366 / NYG +292",
-     "total": "47.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:LAC@TB",
-   "id": "lac-tb",
-   "note": "1 PM ET. Justin Herbert in concussion protocol; DJ Uiagalelei starts if he is not cleared.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "TB -6 (-107)",
-     "ml": "TB -298 / LAC +243",
-     "total": "41.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:MIA@DEN",
-   "id": "mia-den",
-   "note": "4:05 PM ET. Light snow possible. Opened DEN -9.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "DEN -16.5 (-122)",
-     "ml": "DEN -1520 / MIA +880",
-     "total": "36.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:PHI@ARI",
-   "id": "phi-ari",
-   "note": "4:05 PM ET. Kedon Slovis expected to start for Philadelphia (Beck back injury). Opened PHI -8.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "PHI -3.5 (-116)",
-     "ml": "PHI -188 / ARI +158",
-     "total": "37.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:CAR@MIN",
-   "id": "car-min",
-   "note": "4:25 PM ET, dome. Panthers 6-5 on a 3-game win streak; Vikings 8-3 allow the fewest points in the NFL. Opened MIN -3.5.",
-   "books": [
-    {
-     "book": "DraftKings",
-     "spread": "MIN -7 (-109) / CAR +7 (-110)",
-     "ml": "MIN -329 / CAR +266",
-     "total": "44.5"
+      "league": "NFL",
+      "head": "MNF preview: Seahawks favored by 7",
+      "body": "Seattle is a 7-point home favorite with a 51.5 total. The Over has hit in the last three meetings and in seven of Dallas's last 10 games.",
+      "url": "https://www.cbssports.com/betting/news/cowboys-seahawks-prediction-odds-time-2026-nfl-week-13-monday-night-football-picks/",
+      "src": "CBS Sports",
+      "img": "https://sportshub.cbsistatic.com/i/r/2026/11/23/fdd9d522-d001-4819-88f0-3c9ad295f785/thumbnail/1200x675/610388e0a2de734144c49a23fe04a8ce/dak-prescott-dallas-cowboys-imagn-images.jpg"
     },
     {
-     "book": "BetMGM",
-     "spread": "MIN -5.5 (-135) / CAR +5.5 (+100)",
-     "ml": "MIN -285 / CAR +230",
-     "total": "43.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:BUF@NE",
-   "id": "buf-ne",
-   "note": "4:25 PM ET. Bills 10-1 and 8-2-1 against the spread.",
-   "books": [
+      "league": "NFL",
+      "head": "Cowboys get 7 after three close losses",
+      "body": "Dallas lost its last three by a combined 10 points. Big bettors are on the Cowboys: 29% of moneyline tickets but 76% of the money at DraftKings.",
+      "url": "https://dallassportsjournal.com/cowboys-seahawks-monday-night-football-betting-guide/",
+      "src": "Dallas Sports Journal",
+      "img": ""
+    },
     {
-     "book": "DraftKings",
-     "spread": "BUF -8.5 (-109)",
-     "ml": "BUF -519 / NE +396",
-     "total": "44.5"
-    }
-   ]
-  },
-  {
-   "key": "NFL:HOU@PIT",
-   "id": "hou-pit",
-   "note": "8:20 PM ET, NBC. Total dropped from 41.5 to 36.5.",
-   "books": [
+      "league": "NBA",
+      "head": "Curry expected back Monday at New Orleans",
+      "body": "Stephen Curry is set to return from an oblique tear after nearly a month out. Golden State went 3-6 without him.",
+      "url": "https://sports.yahoo.com/nba/articles/report-warriors-steph-curry-oblique-070933456.html",
+      "src": "Yahoo Sports",
+      "img": "https://s.yimg.com/lo/mysterio/api/750add6c95c00a8073195950003396e2f51bd6d693a643fcc684ddf9df02cc0e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarriors_wire_usa_today_sports_articles_759%2F6b2545cd0e284d1d3ccc840e4e014385.jpg"
+    },
     {
-     "book": "DraftKings",
-     "spread": "HOU -1.5 (-114)",
-     "ml": "HOU -130 / PIT +111",
-     "total": "36.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:PHX@HOU",
-   "id": "phx-hou",
-   "note": "3:30 PM ET.",
-   "books": [
+      "league": "NBA",
+      "head": "Kerr plans about 30 minutes for Curry",
+      "body": "Steve Kerr said Curry will likely be capped around 30 minutes if he plays. Jimmy Butler is still out recovering from his ACL tear.",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-restriction-plan-steph-curry-165452585.html",
+      "src": "Yahoo Sports",
+      "img": "https://s.yimg.com/lo/mysterio/api/4bb0db70e404c05b69d9f31d630e54e1216fa6e08a7f34135fea9c248a4f78ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Faff318019f8c518e918baa9cd24bb28f.jpg"
+    },
     {
-     "book": "FanDuel",
-     "spread": "HOU -9.5",
-     "ml": "HOU -391 / PHX +310",
-     "total": "220.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:MIL@UTAH",
-   "id": "mil-utah",
-   "note": "5 PM ET.",
-   "books": [
+      "league": "NBA",
+      "head": "Raptors without Kawhi vs Hornets",
+      "body": "Kawhi Leonard and Trayce Jackson-Davis are out and RJ Barrett is questionable. Charlotte has lost eight straight road games.",
+      "url": "https://www.predictem.com/nba/hornets-vs-raptors-nba-pick-monday-betting-preview-dec-7/",
+      "src": "Predictem",
+      "img": "https://media.predictem.com/wp-content/uploads/2026/12/charlotte-hornets-at-toronto-raptors-nba-2026-12-07-v2.jpg"
+    },
     {
-     "book": "FanDuel",
-     "spread": "UTAH -3.5",
-     "ml": "UTAH -158 / MIL +134",
-     "total": "232.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:WSH@NY",
-   "id": "wsh-ny",
-   "note": "6 PM ET.",
-   "books": [
+      "league": "NBA",
+      "head": "Bulls host Nets with Powell doubtful",
+      "body": "Norman Powell (hamstring) is doubtful and Caleb Wilson (hand) is out for Chicago. Brooklyn is 3-7 in its last 10.",
+      "url": "https://predictem.com/nba/nets-at-bulls-best-bet-nba-monday-night-spread-breakdown",
+      "src": "Predictem",
+      "img": ""
+    },
     {
-     "book": "FanDuel",
-     "spread": "NY -11.5",
-     "ml": "NY -521 / WSH +400",
-     "total": "215.5"
+      "league": "NHL",
+      "head": "Capitals visit struggling Canucks",
+      "body": "Vancouver is 6-24-2 and has lost seven straight, allowing about 4.4 goals a game. Washington is a big favorite.",
+      "url": "https://bettorsinsider.com/nhl/2026/12/07/capitals-vs-canucks-prediction-washington-rolls-in-vancouver/",
+      "src": "Bettors Insider",
+      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/capitals-canucks-prediction-strome.jpg"
     }
-   ]
-  },
-  {
-   "key": "NBA:ORL@CLE",
-   "id": "orl-cle",
-   "note": "6 PM ET. Banchero out for Orlando; Mobley out and Jarrett Allen questionable for Cleveland.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "CLE -2.5",
-     "ml": "CLE -130 / ORL +110",
-     "total": "221.5"
+  ],
+  "players": {
+    "Sam Darnold": {
+      "why": "61.3% completions, 211 yards a game, 12 TDs and 11 INTs; Seattle is 1-5-1 ATS in his full starts."
+    },
+    "Cooper Kupp": {
+      "why": "Limited in practice with a hip injury but has no game status for Monday."
+    },
+    "Jake Ferguson": {
+      "why": "Out Monday (knee/ankle); Dallas loses its top tight end."
+    },
+    "Stephen Curry": {
+      "why": "Expected back from an oblique tear after nearly a month; about a 30-minute limit."
+    },
+    "Pascal Siakam": {
+      "why": "22.7 points a game on 51% shooting; scored 24 and 38 in his last two."
+    },
+    "Giannis Antetokounmpo": {
+      "why": "Questionable for Miami with left toe soreness."
+    },
+    "Norman Powell": {
+      "why": "Doubtful for Chicago with a right hamstring strain."
+    },
+    "Kawhi Leonard": {
+      "why": "Out for Toronto (knee)."
     }
-   ]
-  },
-  {
-   "key": "NBA:LAL@OKC",
-   "id": "lal-okc",
-   "note": "7 PM ET. Thunder 11-11 without Holmgren, Jalen Williams, Wallace, Sorber and Jaylin Williams. Lakers 17-5.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "LAL -2.5",
-     "ml": "LAL -138 / OKC +118",
-     "total": "223.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:LAC@MIN",
-   "id": "lac-min",
-   "note": "7 PM ET.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "MIN -7.5",
-     "ml": "MIN -290 / LAC +235",
-     "total": "221.5"
-    }
-   ]
-  },
-  {
-   "key": "NBA:SAC@DEN",
-   "id": "sac-den",
-   "note": "9 PM ET.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "DEN -14.5",
-     "ml": "DEN -769 / SAC +540",
-     "total": "228.5"
-    }
-   ]
-  },
-  {
-   "key": "NHL:SJ@PIT",
-   "id": "sj-pit",
-   "note": "3 PM ET. Penguins 10-17-2, Sharks 13-17-2.",
-   "books": [
-    {
-     "book": "FanDuel",
-     "spread": "PIT -1.5",
-     "ml": "PIT -142 / SJ +118",
-     "total": "6.5 (o -132 / u +108)"
-    }
-   ]
   }
- ],
- "picks": [
-  {
-   "game": "NFL:CIN@CLE",
-   "pick": "Browns +7",
-   "est": 54,
-   "odds": -110,
-   "book": "FanDuel",
-   "why": "Cleveland is 4-0 ATS as a home dog with a top-7 home defense, and the Bengals are 1-3 ATS as road favorites."
-  },
-  {
-   "game": "NFL:CAR@MIN",
-   "pick": "Panthers +7",
-   "est": 54,
-   "odds": -110,
-   "book": "DraftKings",
-   "why": "Cousins is 2-11 ATS as a home favorite of 4+ since 2020, Carolina has won three straight, and +7 beats other books' +5.5."
-  }
- ],
- "props": [],
- "news": [
-  {
-   "league": "NBA",
-   "head": "Thunder rule out five players vs Lakers",
-   "body": "Chet Holmgren, Jalen Williams, Cason Wallace, Thomas Sorber and Jaylin Williams are all out for Sunday's 7 PM game. The Lakers are 17-5; OKC is 11-11.",
-   "url": "https://basketnews.com/news-260785-lakers-vs-thunder-injury-report-five-okc-players-ruled-out.html",
-   "src": "BasketNews",
-   "img": "https://basketnews.com/image-471913-any1200x1200.jpg"
-  },
-  {
-   "league": "NBA",
-   "head": "Magic vs Cavaliers: six players ruled out",
-   "body": "Orlando is without Paolo Banchero; Cleveland is without Evan Mobley and Jarrett Allen is questionable. Orlando has won three straight.",
-   "url": "https://yardbarker.com/nba/articles/magic_vs_cavaliers_injury_report_6_players_ruled_out/s1_17615_44669677",
-   "src": "Yardbarker",
-   "img": ""
-  },
-  {
-   "league": "NFL",
-   "head": "Week 13 preview: picks, odds and key numbers",
-   "body": "ESPN's full Sunday guide, from FPI chances to injuries for every game.",
-   "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
-   "src": "ESPN",
-   "img": ""
-  },
-  {
-   "league": "NFL",
-   "head": "Surging Panthers face their biggest test in Minnesota",
-   "body": "Carolina has won three straight and leads the NFC South by three games; the Vikings allow the fewest points in the league.",
-   "url": "https://abc11.com/post/bryce-young-surging-panthers-face-biggest-challenge-vikings-road/20115160/",
-   "src": "ABC11 / AP",
-   "img": ""
-  },
-  {
-   "league": "NFL",
-   "head": "Heavy rain expected for Jaguars at Bears",
-   "body": "Mid-40s with heavy rain and some wind at Soldier Field; the total fell from about 46.5 to 43.5.",
-   "url": "https://deadspin.com/prediction-markets/trending/nfl/jaguars-vs-bears-predictions-12-6-2026/",
-   "src": "Deadspin",
-   "img": ""
-  },
-  {
-   "league": "NFL",
-   "head": "Commanders at Titans: rain and 30 mph gusts",
-   "body": "Washington is on a three-game win streak and leads the NFL at +12 in turnovers; Tennessee is 0-5 at home.",
-   "url": "https://www.covers.com/nfl/commanders-vs-titans-prediction-picks-dec-6-2026",
-   "src": "Covers",
-   "img": ""
-  },
-  {
-   "league": "NFL",
-   "head": "Bengals vs Browns: the case for Cleveland",
-   "body": "Shedeur Sanders starts after Deshaun Watson's season-ending knee injury; the Browns are 4-0 ATS as home underdogs.",
-   "url": "https://www.thelines.com/nfl/picks/bengals-vs-browns-prediction-odds-props-cleveland-covers-in-division-clash/",
-   "src": "TheLines",
-   "img": ""
-  },
-  {
-   "league": "NHL",
-   "head": "Sharks at Penguins, 3 PM",
-   "body": "Pittsburgh (10-17-2) is a -142 home favorite over San Jose (13-17-2), with the total at 6.5.",
-   "url": "https://www.fanduel.com/research/penguins-vs-sharks-prediction-nhl-odds-12-6-2026",
-   "src": "FanDuel Research",
-   "img": ""
-  }
- ],
- "players": {
-  "Shedeur Sanders": {
-   "why": "Starting for Cleveland after Watson's season-ending injury; threw for 297 yards and 2 TDs in a Week 9 overtime loss to New Orleans."
-  },
-  "Bryce Young": {
-   "why": "Three 300-yard, multi-TD games this year, the most for Carolina since Cam Newton in 2018."
-  },
-  "Chuba Hubbard": {
-   "why": "Fourth in the NFL with 1,298 scrimmage yards and 14 total touchdowns."
-  },
-  "C.J. Stroud": {
-   "why": "Multiple TD passes in six straight games, the longest active streak in the NFL."
-  },
-  "Luka Doncic": {
-   "why": "Leads the NBA at 36.3 points a game with 7.9 assists; faces a short-handed Thunder team."
-  },
-  "Shai Gilgeous-Alexander": {
-   "why": "32.0 points a game, carrying OKC with five teammates out."
-  }
- }
 }
