@@ -1,307 +1,351 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07T12:52:40Z",
-  "label": "Monday, Dec 7",
+  "date": "2026-12-08",
+  "updated": "2026-12-08T12:51:35+00:00",
+  "label": "Tuesday, Dec 8",
   "report": {
-    "headline": "Monday: one small Cowboys bet at +7",
-    "summary": "A light Monday: Cowboys at Seahawks on Monday Night Football, four NBA games and four NHL games. The only number we like is Dallas +7 as a small C-grade bet; the NBA and NHL lines look fair or depend on late injury news, so we are passing on them.",
+    "headline": "Tuesday: one small Bruins underdog bet",
+    "summary": "Two NBA Cup semifinals and ten NHL games, with no NFL or college football. The only price we like is Boston at +130 in Florida as a small C-grade bet; the NBA lines already moved on the injury news and the rest look fair.",
     "slate": [
-      "1 NFL game (MNF)",
-      "4 NBA games",
-      "4 NHL games",
-      "No college football"
+      "2 NBA games (NBA Cup semifinals)",
+      "10 NHL games",
+      "No NFL or college football"
     ],
     "picks": [
       {
-        "game": "NFL:DAL@SEA",
-        "label": "NFL · Cowboys at Seahawks",
+        "game": "NHL:BOS@FLA",
+        "label": "NHL · Bruins at Panthers",
         "kind": "spread",
-        "pick": "Cowboys +7",
-        "est": 54,
-        "odds": -112,
+        "pick": "Bruins ML",
+        "est": 45,
+        "odds": 130,
         "book": "DraftKings",
         "up": [
-          "Seattle has not scored more than 21 points in six straight games, which makes winning by 8 or more hard",
-          "Dallas leads the NFL at 31.3 points a game and scores a touchdown on 79% of red-zone trips (2nd best)",
-          "Seattle is 1-5-1 against the spread in games Sam Darnold started and finished this year; he has 12 TDs and 11 INTs",
-          "Dallas's last three losses came by a combined 10 points (1 to Philadelphia, 6 to San Francisco, 3 in overtime to Arizona)",
-          "The line opened at 6.5 and is now a full 7, so the Cowboys get the extra half point",
-          "Seattle is missing RT Abraham Lucas, DT Jarran Reed and G Anthony Bradford; WR Cooper Kupp was limited all week with a hip injury"
+          "The two teams are almost even: Boston has a better points percentage (62.5% to 61.7%) and gives up about the same goals a game (2.86 vs 2.87)",
+          "Boston scores more, 3.54 goals a game to Florida's 3.17",
+          "The Bruins already won in Florida this season, 4-1 on Nov 8",
+          "Boston is 6-3-1 on the road, and David Pastrnak is back from injury",
+          "At +130 you only need Boston to win about 43.5% of the time to break even; DraftKings is a little better than Bovada's +127"
         ],
         "down": [
-          "Dallas's defense is one of the three worst in the league and gives up 144.6 rushing yards a game",
-          "The Cowboys ruled out TE Jake Ferguson, WR Jonathan Mingo, G T.J. Bass, DT L.T. Overton and returner KaVontae Turpin; RG Tyler Booker is questionable",
-          "Seattle is 4-2 at home and has covered the last five meetings with Dallas",
-          "Dallas is 1-4 against the spread in its last five games"
+          "Jacob Markstrom has won five straight starts for Florida",
+          "Elias Lindholm is on injured reserve and Boston is 2-3 in its last five, allowing 19 goals",
+          "Starting goalies are not confirmed yet",
+          "Florida kills penalties better (83.6% to 80.4%)"
         ]
       }
     ],
     "avoid": [
-      "Cowboys +6.5 or lower. The half point at 7 is a big part of the value; if your book only has 6.5, pass.",
-      "Capitals moneyline around -285 to -325 at Vancouver. The Canucks are 6-24-2, but you would risk about $3 to win $1 on a goalie (Logan Thompson) with a .886 save percentage.",
-      "Raptors around -225 on the moneyline. Toronto is 4-7 at home and Kawhi Leonard is out, so that price leaves no room.",
-      "Warriors at Pelicans until Stephen Curry's status is final. He is expected back from an oblique tear but will be capped near 30 minutes.",
-      "Same-game parlays on MNF and four-game NBA parlays. Every leg must hit and the book keeps extra on each one."
+      "Celtics -5.5. The line already jumped two points from -3.5 when Lu Dort was ruled out, and Atlanta beat Boston 87-86 two weeks ago. The value left is gone either way.",
+      "Spurs around -300 on the moneyline. You risk $3 to win $1, and the number already moved from -7.5 to -8.5.",
+      "Hurricanes at -325 and Penguins at -218. Heavy favorites like these rarely pay enough for the risk.",
+      "Predators at -142 in Calgary. Calgary is struggling, but the price needs Nashville to win almost 59% of the time, which is more than we can honestly say.",
+      "Parlays built from tonight's big favorites (Spurs, Hurricanes, Senators, Penguins). Every leg must hit and one upset ruins it."
     ],
     "watch": [
-      "Cowboys RG Tyler Booker (ankle) and OLB Malachi Lawrence (ankle) are questionable; inactives come out about 90 minutes before the 8:15 PM kickoff.",
-      "Seahawks WR Cooper Kupp (hip) has no game status but was limited in practice.",
-      "Stephen Curry (oblique) is questionable but expected to play for the first time in nearly a month, with about a 30-minute limit.",
-      "Heat: Giannis Antetokounmpo is questionable with left toe soreness. That could move the Pacers -1.5 line a lot.",
-      "Bulls: Norman Powell (hamstring) is doubtful. Raptors: RJ Barrett (hamstring) is questionable. Hornets: Coby White (back) is questionable."
+      "Bruins and Panthers starting goalies (Swayman or DiPietro, Markstrom or Schmid) are usually confirmed at the morning skate. If Boston starts its backup, pass.",
+      "Grizzlies: Ty Jerome (hamstring), Jerami Grant (calf), Cedric Coward (calf) and Scotty Pippen Jr. (back) are all questionable for the 9:30 PM tip.",
+      "Hawks: CJ McCollum (calf) has missed eight straight and is expected out again; Dort is out.",
+      "Blues: Pavel Buchnevich (upper body) is day-to-day and could return tonight.",
+      "Avalanche goalie: Nabokov is expected to start again with Blackwood out until about Dec 14."
     ],
-    "note": "One small bet on a light night is fine. Skipping is a bet too."
+    "note": "Yesterday's Cowboys +7 lost (Seahawks won 36-10). One loss does not change the plan: small bets, only when the price is right."
   },
   "games": [
     {
-      "key": "NFL:DAL@SEA",
-      "id": "dal-sea",
-      "note": "MNF 8:15 PM ET at Lumen Field, about 48°F. Line moved from SEA -6.5 to -7; 76% of DraftKings moneyline money is on Dallas.",
+      "key": "NBA:BOS@ATL",
+      "id": "bos-atl",
+      "note": "NBA Cup semifinal, 7 PM ET at State Farm Arena (Prime Video). Celtics 15-8, Hawks 14-8. Line moved from BOS -3.5 to -5.5 after Lu Dort was ruled out. Atlanta won the Nov 27 meeting 87-86.",
+      "books": [
+        {
+          "book": "FanDuel",
+          "spread": "BOS -5.5 (-110)",
+          "ml": "BOS -200",
+          "total": "216.5"
+        },
+        {
+          "book": "DraftKings",
+          "spread": "ATL +5.5 (-115)",
+          "ml": "ATL +171",
+          "total": "215.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:SA@MEM",
+      "id": "sa-mem",
+      "note": "NBA Cup semifinal, 9:30 PM ET at FedExForum. Spurs 19-5 (9-2 on the road), Grizzlies 16-8. Memphis has Ty Jerome, Jerami Grant, Cedric Coward and Scotty Pippen Jr. questionable; Spurs without Tobias Harris.",
+      "books": [
+        {
+          "book": "FanDuel",
+          "spread": "SA -7.5 (opener)",
+          "ml": "SA -300 / MEM +245",
+          "total": "219.5"
+        },
+        {
+          "book": "Consensus (Dimers)",
+          "spread": "SA -8.5",
+          "ml": "SA -317 / MEM +300",
+          "total": "219.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:BOS@FLA",
+      "id": "bos-fla",
+      "note": "7 PM ET. Bruins 17-10-1 (6-3-1 away), Panthers 17-10-3 (7-4-0 home). Boston won 4-1 in Florida on Nov 8. Elias Lindholm (hand) is on IR.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "SEA -7 (DAL +7 -112)",
-          "ml": "SEA -329 / DAL +265",
-          "total": "51.5"
+          "ml": "BOS +130 / FLA -155",
+          "spread": "BOS +1.5 (-205)",
+          "total": "5.5 (o -135)"
         },
         {
-          "book": "BetMGM",
-          "spread": "SEA -6.5 (DAL +6.5 -105)",
-          "ml": "SEA -300 / DAL +250",
-          "total": "52"
-        },
-        {
-          "book": "Consensus (CBS)",
-          "spread": "SEA -7",
-          "ml": "SEA -319 / DAL +265",
-          "total": "51.5"
+          "book": "Bovada",
+          "ml": "BOS +127 / FLA -138",
+          "spread": "BOS +1.5 (-217)",
+          "total": "5.5 (o -135)"
         }
       ]
     },
     {
-      "key": "NBA:MIA@IND",
-      "id": "mia-ind",
-      "note": "Heat 14-7, Pacers 8-14. Both teams play fast (Miami 1st in pace). Giannis Antetokounmpo questionable (toe).",
+      "key": "NHL:VGK@MTL",
+      "id": "vgk-mtl",
+      "note": "7 PM ET. Golden Knights 18-7-6, Canadiens 15-11-5. Priced as a coin flip.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "IND -1.5",
-          "ml": "IND -119 / MIA +101",
-          "total": "236.5"
+          "ml": "VGK -112 / MTL -108",
+          "total": "6.5 (u -135)"
         },
         {
           "book": "FanDuel",
-          "total": "237.5"
+          "ml": "VGK -110 / MTL -110",
+          "total": "6.5 (u -140)"
         }
       ]
     },
     {
-      "key": "NBA:CHA@TOR",
-      "id": "cha-tor",
-      "note": "Hornets 5-15 and 1-8 on the road. Raptors without Kawhi Leonard and Trayce Jackson-Davis. Total fell from 210.5 to 208.5.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "TOR -5.5 (-112)"
-        },
-        {
-          "book": "Consensus",
-          "spread": "TOR -6.5",
-          "ml": "TOR about -225",
-          "total": "208.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:BKN@CHI",
-      "id": "bkn-chi",
-      "note": "Bulls won the first meeting 137-107. Chicago's defense allows 121.2 a game (30th). Norman Powell doubtful.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "ml": "CHI -148"
-        },
-        {
-          "book": "Consensus",
-          "spread": "CHI -3.5",
-          "ml": "CHI about -155",
-          "total": "230.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:GS@NO",
-      "id": "gs-no",
-      "note": "Curry expected back from an oblique tear with about a 30-minute cap. Warriors 3-6 without him and have lost 6 straight on the road.",
-      "books": [
-        {
-          "book": "Consensus",
-          "spread": "GS -3.5",
-          "total": "228.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:COL@NYI",
-      "id": "col-nyi",
-      "note": "Afternoon game listed for 1 PM ET; check the start time.",
-      "books": []
-    },
-    {
-      "key": "NHL:NJ@NYR",
-      "id": "nj-nyr",
-      "note": "7 PM ET. Devils are road favorites.",
-      "books": [
-        {
-          "book": "BetMGM",
-          "ml": "NJ -155 / NYR +130",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:CBJ@TB",
-      "id": "cbj-tb",
+      "key": "NHL:ANA@OTT",
+      "id": "ana-ott",
       "note": "7 PM ET.",
       "books": [
         {
-          "book": "BetMGM",
-          "ml": "TB -155 / CBJ +125",
-          "total": "6"
+          "book": "DraftKings",
+          "ml": "ANA +160 / OTT -192",
+          "spread": "OTT -1.5 (+130)",
+          "total": "6.5"
         }
       ]
     },
     {
-      "key": "NHL:WSH@VAN",
-      "id": "wsh-van",
-      "note": "9 PM ET. Vancouver 6-24-2 on a seven-game losing streak, without Pettersson, Chytil and Demko.",
+      "key": "NHL:NYR@CAR",
+      "id": "nyr-car",
+      "note": "7 PM ET. Carolina a heavy home favorite.",
       "books": [
         {
-          "book": "FanDuel",
-          "ml": "WSH -325 / VAN +200",
-          "total": "6.5"
-        },
+          "book": "DraftKings",
+          "ml": "NYR +260 / CAR -325",
+          "spread": "CAR -1.5 (-130)",
+          "total": "6.5 (u -130)"
+        }
+      ]
+    },
+    {
+      "key": "NHL:PHI@WPG",
+      "id": "phi-wpg",
+      "note": "7 PM ET.",
+      "books": [
         {
           "book": "DraftKings",
-          "ml": "WSH about -285"
+          "ml": "PHI +114 / WPG -135",
+          "spread": "WPG -1.5 (+185)",
+          "total": "5.5 (o -130)"
+        }
+      ]
+    },
+    {
+      "key": "NHL:CHI@PIT",
+      "id": "chi-pit",
+      "note": "7:30 PM ET.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "ml": "CHI +180 / PIT -218",
+          "spread": "PIT -1.5 (+120)",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:COL@STL",
+      "id": "col-stl",
+      "note": "8 PM ET. Avalanche 20-7-3 but without Nathan MacKinnon (out about 12 weeks) and goalie Mackenzie Blackwood (ankle). Ilya Nabokov made his NHL debut last game (27 of 28 saves). Blues 16-11-3, two straight wins.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "ml": "COL -115 / STL -105",
+          "spread": "COL -1.5 (+225)",
+          "total": "6.5 (u -120)"
+        }
+      ]
+    },
+    {
+      "key": "NHL:NSH@CGY",
+      "id": "nsh-cgy",
+      "note": "8 PM ET. Predators 15-8-7 (7-3-4 away, NHL-best 90.4% penalty kill). Flames 12-17-2, five straight home losses, lost 10-3 to Washington last time out.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "ml": "NSH -142 / CGY +120",
+          "spread": "NSH -1.5 (+180)",
+          "total": "6.5 (u -135)"
         },
         {
-          "book": "BetMGM",
-          "ml": "VAN +260",
-          "total": "6.5 (over -120)"
+          "book": "Bovada",
+          "ml": "NSH -140 / CGY +120",
+          "spread": "NSH -1.5 (+173)",
+          "total": "6.5 (u +115)"
+        }
+      ]
+    },
+    {
+      "key": "NHL:EDM@MIN",
+      "id": "edm-min",
+      "note": "8 PM ET. Wild 21-5-6, three straight wins. Oilers 21-7-4 on the second night after playing in Chicago Sunday and have allowed 4+ goals in four straight.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "ml": "EDM +136 / MIN -162",
+          "spread": "MIN -1.5 (+160)",
+          "total": "5.5 (o -135)"
+        }
+      ]
+    },
+    {
+      "key": "NHL:SEA@SJ",
+      "id": "sea-sj",
+      "note": "10 PM ET.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "ml": "SEA +114 / SJ -135",
+          "spread": "SJ -1.5 (+180)",
+          "total": "6.5"
         }
       ]
     }
   ],
   "picks": [
     {
-      "game": "NFL:DAL@SEA",
-      "pick": "Cowboys +7",
-      "est": 54,
-      "odds": -112,
+      "game": "NHL:BOS@FLA",
+      "pick": "Bruins ML",
+      "est": 45,
+      "odds": 130,
       "book": "DraftKings",
-      "why": "Seattle has not scored more than 21 in six straight games and is 1-5-1 against the spread with Darnold, while Dallas scores a league-best 31.3 a game. Small bet only; pass at +6.5."
+      "why": "Even teams by record and goals allowed, Boston scores more and already won 4-1 in Florida. Small bet; pass if Boston starts its backup goalie."
     }
   ],
   "props": [],
   "news": [
     {
-      "league": "NFL",
-      "head": "Cowboys rule out five for Monday night",
-      "body": "TE Jake Ferguson, WR Jonathan Mingo, G T.J. Bass, DT L.T. Overton and KaVontae Turpin are out at Seattle. Tyler Booker and Malachi Lawrence are questionable.",
-      "url": "https://sports.yahoo.com/nfl/articles/cowboys-ruled-5-players-monday-143453882.html",
+      "league": "NBA",
+      "head": "Hawks' Lu Dort out for NBA Cup semifinal",
+      "body": "Dort sprained his left shoulder in Friday's quarterfinal win over Philadelphia and will be re-evaluated in 7 to 10 days. The Celtics line moved two points after the news.",
+      "url": "https://www.nba.com/news/hawks-lu-dort-shoulder-injury-out-7-to-10-days",
+      "src": "NBA.com",
+      "img": "https://cdn.nba.com/manage/2026/12/GettyImages-2307449962-1.jpg"
+    },
+    {
+      "league": "NBA",
+      "head": "Celtics at Hawks: NBA Cup semifinal preview",
+      "body": "Boston (15-8) has won three straight; Atlanta (14-8) is likely without CJ McCollum. The game tips at 7 PM ET on Prime Video.",
+      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-atlanta-hawks-stream-151231525.html",
       "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/891d2f19c711adcbbfb8baaf8c4b8b0a4db26d4934c4ae6d43f90ee66159cd9b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_spun_articles_751%2Fd30a4799e4ed830ed84b1d1274f258f9.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "Seahawks injury report: Kupp good to go",
-      "body": "Cooper Kupp (hip) has no game status. Abraham Lucas, Jarran Reed and Jadarian Price are out, and Anthony Bradford needs season-ending knee surgery.",
-      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
-      "src": "Seahawks.com",
-      "img": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/seahawks/sxtd8zozbienxvxhklwq"
-    },
-    {
-      "league": "NFL",
-      "head": "MNF preview: Seahawks favored by 7",
-      "body": "Seattle is a 7-point home favorite with a 51.5 total. The Over has hit in the last three meetings and in seven of Dallas's last 10 games.",
-      "url": "https://www.cbssports.com/betting/news/cowboys-seahawks-prediction-odds-time-2026-nfl-week-13-monday-night-football-picks/",
-      "src": "CBS Sports",
-      "img": "https://sportshub.cbsistatic.com/i/r/2026/11/23/fdd9d522-d001-4819-88f0-3c9ad295f785/thumbnail/1200x675/610388e0a2de734144c49a23fe04a8ce/dak-prescott-dallas-cowboys-imagn-images.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "Cowboys get 7 after three close losses",
-      "body": "Dallas lost its last three by a combined 10 points. Big bettors are on the Cowboys: 29% of moneyline tickets but 76% of the money at DraftKings.",
-      "url": "https://dallassportsjournal.com/cowboys-seahawks-monday-night-football-betting-guide/",
-      "src": "Dallas Sports Journal",
-      "img": ""
+      "img": "https://s.yimg.com/lo/mysterio/api/8da49628c77af8b159db879dabdb8009977a28ae459e92fe35e21450b73f0f62/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fceltics_wire_usa_today_sports_articles_699%2Ff634aa60c207a9bf157375de26d0ab8c.jpg"
     },
     {
       "league": "NBA",
-      "head": "Curry expected back Monday at New Orleans",
-      "body": "Stephen Curry is set to return from an oblique tear after nearly a month out. Golden State went 3-6 without him.",
-      "url": "https://sports.yahoo.com/nba/articles/report-warriors-steph-curry-oblique-070933456.html",
+      "head": "Grizzlies list four questionable vs Spurs",
+      "body": "Ty Jerome, Jerami Grant, Cedric Coward and Scotty Pippen Jr. are questionable for the semifinal. San Antonio is without Tobias Harris.",
+      "url": "https://airalamo.com/spurs-grizzlies-injury-report-ty-jerome-questionable-and-memphis-chasing-last-year-s-spurs-story",
+      "src": "Air Alamo",
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_524,y_77,w_2020,h_1136/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/29/01m99dv94fhh87h9kas5.jpg"
+    },
+    {
+      "league": "NBA",
+      "head": "Grizzlies say Grant and Pippen are close",
+      "body": "Coach Tuomas Iisalo says Jerami Grant (calf) and Scotty Pippen Jr. are trending the right way and should be available soon.",
+      "url": "https://sports.yahoo.com/nba/articles/grizzlies-reveal-nba-injury-report-231927737.html",
       "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/750add6c95c00a8073195950003396e2f51bd6d693a643fcc684ddf9df02cc0e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarriors_wire_usa_today_sports_articles_759%2F6b2545cd0e284d1d3ccc840e4e014385.jpg"
+      "img": "https://s.yimg.com/lo/mysterio/api/97a22045503616f301876bd70646c0b98a6fe9831866b9256682819c7b46483c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-commercial-appeal%2F1f1b07d0bb92ee70d8129553959add05.jpg"
     },
     {
-      "league": "NBA",
-      "head": "Kerr plans about 30 minutes for Curry",
-      "body": "Steve Kerr said Curry will likely be capped around 30 minutes if he plays. Jimmy Butler is still out recovering from his ACL tear.",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-restriction-plan-steph-curry-165452585.html",
-      "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/4bb0db70e404c05b69d9f31d630e54e1216fa6e08a7f34135fea9c248a4f78ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Faff318019f8c518e918baa9cd24bb28f.jpg"
+      "league": "NHL",
+      "head": "MacKinnon expected out about 12 weeks",
+      "body": "Nathan MacKinnon's lower-body injury from Nov 12 is now expected to keep him out about 12 weeks, likely past the Winter Classic.",
+      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-november-21-2026",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/ygq6qlygokaz7twgvrvy.jpg"
     },
     {
-      "league": "NBA",
-      "head": "Raptors without Kawhi vs Hornets",
-      "body": "Kawhi Leonard and Trayce Jackson-Davis are out and RJ Barrett is questionable. Charlotte has lost eight straight road games.",
-      "url": "https://www.predictem.com/nba/hornets-vs-raptors-nba-pick-monday-betting-preview-dec-7/",
-      "src": "Predictem",
-      "img": "https://media.predictem.com/wp-content/uploads/2026/12/charlotte-hornets-at-toronto-raptors-nba-2026-12-07-v2.jpg"
-    },
-    {
-      "league": "NBA",
-      "head": "Bulls host Nets with Powell doubtful",
-      "body": "Norman Powell (hamstring) is doubtful and Caleb Wilson (hand) is out for Chicago. Brooklyn is 3-7 in its last 10.",
-      "url": "https://predictem.com/nba/nets-at-bulls-best-bet-nba-monday-night-spread-breakdown",
-      "src": "Predictem",
+      "league": "NHL",
+      "head": "Avalanche at Blues preview and lines",
+      "body": "Colorado is 20-7-3 but without MacKinnon and goalie Mackenzie Blackwood. St. Louis has won two straight and holds the last West wild-card spot.",
+      "url": "https://insidetherink.com/nhl-game-preview-colorado-avalanche-at-st-louis-blues-with-line-combinations-12-08-2026/",
+      "src": "Inside The Rink",
       "img": ""
     },
     {
       "league": "NHL",
-      "head": "Capitals visit struggling Canucks",
-      "body": "Vancouver is 6-24-2 and has lost seven straight, allowing about 4.4 goals a game. Washington is a big favorite.",
-      "url": "https://bettorsinsider.com/nhl/2026/12/07/capitals-vs-canucks-prediction-washington-rolls-in-vancouver/",
-      "src": "Bettors Insider",
-      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/capitals-canucks-prediction-strome.jpg"
+      "head": "Bruins at Panthers preview",
+      "body": "Two 17-win Atlantic teams meet in Sunrise. Boston won the first meeting 4-1; Markstrom has won five straight starts for Florida.",
+      "url": "https://www.therx.com/nhl/bruins-panthers-prediction-december-8-2026/56881/",
+      "src": "The Rx",
+      "img": ""
+    },
+    {
+      "league": "NFL",
+      "head": "Seahawks rout Cowboys 36-10 on MNF",
+      "body": "Zach Charbonnet ran for 111 yards and two touchdowns and AJ Barner caught two TD passes. CeeDee Lamb had 99 yards and Dallas's only touchdown.",
+      "url": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310",
+      "src": "FOX Sports",
+      "img": ""
     }
   ],
   "players": {
-    "Sam Darnold": {
-      "why": "61.3% completions, 211 yards a game, 12 TDs and 11 INTs; Seattle is 1-5-1 ATS in his full starts."
+    "Lu Dort": {
+      "why": "Out with a left shoulder AC joint sprain; re-evaluated in 7 to 10 days."
     },
-    "Cooper Kupp": {
-      "why": "Limited in practice with a hip injury but has no game status for Monday."
+    "CJ McCollum": {
+      "why": "Left calf strain; has missed eight straight games."
     },
-    "Jake Ferguson": {
-      "why": "Out Monday (knee/ankle); Dallas loses its top tight end."
+    "Jayson Tatum": {
+      "why": "26.0 points, 7.1 rebounds, 6.9 assists a game; 20 on 8-of-22 in the Nov 27 loss at Atlanta."
     },
-    "Stephen Curry": {
-      "why": "Expected back from an oblique tear after nearly a month; about a 30-minute limit."
+    "Jalen Johnson": {
+      "why": "20.8 points, 9.4 rebounds, 6.5 assists a game; had 24 and 12 in the 87-86 win over Boston."
     },
-    "Pascal Siakam": {
-      "why": "22.7 points a game on 51% shooting; scored 24 and 38 in his last two."
+    "Payton Pritchard": {
+      "why": "18.7 points on 62.2% shooting over his last three games."
     },
-    "Giannis Antetokounmpo": {
-      "why": "Questionable for Miami with left toe soreness."
+    "Victor Wembanyama": {
+      "why": "31.4 points a game for the 19-5 Spurs."
     },
-    "Norman Powell": {
-      "why": "Doubtful for Chicago with a right hamstring strain."
+    "Ty Jerome": {
+      "why": "21.9 points a game but questionable with right hamstring soreness."
     },
-    "Kawhi Leonard": {
-      "why": "Out for Toronto (knee)."
+    "Cam Spencer": {
+      "why": "Shooting 49% from three; scored 24 in the quarterfinal win over Portland."
+    },
+    "Jacob Markstrom": {
+      "why": "Has won five straight starts for Florida."
+    },
+    "Nathan MacKinnon": {
+      "why": "Out about 12 weeks with a lower-body injury."
+    },
+    "Ilya Nabokov": {
+      "why": "Stopped 27 of 28 shots in his NHL debut; .919 save percentage in the AHL."
     }
   }
 }
