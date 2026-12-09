@@ -1,351 +1,201 @@
 {
-  "date": "2026-12-08",
-  "updated": "2026-12-08T12:51:35+00:00",
-  "label": "Tuesday, Dec 8",
+  "date": "2026-12-09",
+  "updated": "2026-12-09T12:50:55Z",
+  "label": "Wednesday, Dec 9",
   "report": {
-    "headline": "Tuesday: one small Bruins underdog bet",
-    "summary": "Two NBA Cup semifinals and ten NHL games, with no NFL or college football. The only price we like is Boston at +130 in Florida as a small C-grade bet; the NBA lines already moved on the injury news and the rest look fair.",
+    "headline": "Wednesday: no bets worth making",
+    "summary": "A tiny slate tonight: three NHL games and no NBA, NFL or college football. All three home teams are about -200 favorites and the prices match what the public models say, so we are passing today and saving money for Thursday night and the weekend.",
     "slate": [
-      "2 NBA games (NBA Cup semifinals)",
-      "10 NHL games",
+      "3 NHL games",
+      "No NBA games (day after the NBA Cup semifinals)",
       "No NFL or college football"
     ],
-    "picks": [
-      {
-        "game": "NHL:BOS@FLA",
-        "label": "NHL · Bruins at Panthers",
-        "kind": "spread",
-        "pick": "Bruins ML",
-        "est": 45,
-        "odds": 130,
-        "book": "DraftKings",
-        "up": [
-          "The two teams are almost even: Boston has a better points percentage (62.5% to 61.7%) and gives up about the same goals a game (2.86 vs 2.87)",
-          "Boston scores more, 3.54 goals a game to Florida's 3.17",
-          "The Bruins already won in Florida this season, 4-1 on Nov 8",
-          "Boston is 6-3-1 on the road, and David Pastrnak is back from injury",
-          "At +130 you only need Boston to win about 43.5% of the time to break even; DraftKings is a little better than Bovada's +127"
-        ],
-        "down": [
-          "Jacob Markstrom has won five straight starts for Florida",
-          "Elias Lindholm is on injured reserve and Boston is 2-3 in its last five, allowing 19 goals",
-          "Starting goalies are not confirmed yet",
-          "Florida kills penalties better (83.6% to 80.4%)"
-        ]
-      }
-    ],
+    "picks": [],
     "avoid": [
-      "Celtics -5.5. The line already jumped two points from -3.5 when Lu Dort was ruled out, and Atlanta beat Boston 87-86 two weeks ago. The value left is gone either way.",
-      "Spurs around -300 on the moneyline. You risk $3 to win $1, and the number already moved from -7.5 to -8.5.",
-      "Hurricanes at -325 and Penguins at -218. Heavy favorites like these rarely pay enough for the risk.",
-      "Predators at -142 in Calgary. Calgary is struggling, but the price needs Nashville to win almost 59% of the time, which is more than we can honestly say.",
-      "Parlays built from tonight's big favorites (Spurs, Hurricanes, Senators, Penguins). Every leg must hit and one upset ruins it."
+      "Devils around -218 vs Detroit. New Jersey has won eight straight, but at that price they must win about 69% of the time to break even, and models have them near 65%.",
+      "Stars around -198 vs Toronto. Dallas is the better team, but models give them 61% to 67%, and the price needs about 66%.",
+      "Kings around -210 vs San Jose. The Sharks played last night, which helps LA, but the price already needs LA to win about 68% of the time.",
+      "A parlay of all three favorites. It looks safe, but three legs near 65% each hit together only about 27% of the time.",
+      "Chasing yesterday's loss. On a three-game night with no edge, the best bet is no bet."
     ],
     "watch": [
-      "Bruins and Panthers starting goalies (Swayman or DiPietro, Markstrom or Schmid) are usually confirmed at the morning skate. If Boston starts its backup, pass.",
-      "Grizzlies: Ty Jerome (hamstring), Jerami Grant (calf), Cedric Coward (calf) and Scotty Pippen Jr. (back) are all questionable for the 9:30 PM tip.",
-      "Hawks: CJ McCollum (calf) has missed eight straight and is expected out again; Dort is out.",
-      "Blues: Pavel Buchnevich (upper body) is day-to-day and could return tonight.",
-      "Avalanche goalie: Nabokov is expected to start again with Blackwood out until about Dec 14."
+      "Starting goalies are confirmed at the morning skates. Detroit could start Daniil Tarasov (.921) or John Gibson (.862), which matters a lot for the Devils game.",
+      "Sharks forward Mason Marchment is day-to-day and could be a late scratch; San Jose won in overtime at Seattle on Tuesday.",
+      "Devils winger Evan Rodrigues is day-to-day; Jesper Bratt is still out.",
+      "Toronto defenseman Oliver Ekman-Larsson is day-to-day.",
+      "Thursday: Vikings at Patriots (MIN -4.5 to -5.5, total 39.5). Drake Maye is out, so Tommy DeVito starts for New England. We will look at it in tomorrow's report."
     ],
-    "note": "Yesterday's Cowboys +7 lost (Seahawks won 36-10). One loss does not change the plan: small bets, only when the price is right."
+    "note": "Yesterday's Bruins +130 lost (Panthers won 7-3, Brady Tkachuk hat trick). Small bets only when the price is right; passing is part of the plan."
   },
   "games": [
     {
-      "key": "NBA:BOS@ATL",
-      "id": "bos-atl",
-      "note": "NBA Cup semifinal, 7 PM ET at State Farm Arena (Prime Video). Celtics 15-8, Hawks 14-8. Line moved from BOS -3.5 to -5.5 after Lu Dort was ruled out. Atlanta won the Nov 27 meeting 87-86.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "BOS -5.5 (-110)",
-          "ml": "BOS -200",
-          "total": "216.5"
-        },
-        {
-          "book": "DraftKings",
-          "spread": "ATL +5.5 (-115)",
-          "ml": "ATL +171",
-          "total": "215.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:SA@MEM",
-      "id": "sa-mem",
-      "note": "NBA Cup semifinal, 9:30 PM ET at FedExForum. Spurs 19-5 (9-2 on the road), Grizzlies 16-8. Memphis has Ty Jerome, Jerami Grant, Cedric Coward and Scotty Pippen Jr. questionable; Spurs without Tobias Harris.",
-      "books": [
-        {
-          "book": "FanDuel",
-          "spread": "SA -7.5 (opener)",
-          "ml": "SA -300 / MEM +245",
-          "total": "219.5"
-        },
-        {
-          "book": "Consensus (Dimers)",
-          "spread": "SA -8.5",
-          "ml": "SA -317 / MEM +300",
-          "total": "219.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:BOS@FLA",
-      "id": "bos-fla",
-      "note": "7 PM ET. Bruins 17-10-1 (6-3-1 away), Panthers 17-10-3 (7-4-0 home). Boston won 4-1 in Florida on Nov 8. Elias Lindholm (hand) is on IR.",
+      "key": "NHL:DET@NJ",
+      "id": "det-nj",
+      "note": "7 PM ET at Prudential Center. Devils 23-8-0 on an eight-game win streak and 13-3 at home; Red Wings 10-16-3 have lost four straight. Connor Hellebuyck is 13-1-0 for New Jersey.",
       "books": [
         {
           "book": "DraftKings",
-          "ml": "BOS +130 / FLA -155",
-          "spread": "BOS +1.5 (-205)",
-          "total": "5.5 (o -135)"
+          "spread": "NJ -1.5",
+          "ml": "NJ -218 / DET +180",
+          "total": "5.5"
         },
         {
-          "book": "Bovada",
-          "ml": "BOS +127 / FLA -138",
-          "spread": "BOS +1.5 (-217)",
-          "total": "5.5 (o -135)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:VGK@MTL",
-      "id": "vgk-mtl",
-      "note": "7 PM ET. Golden Knights 18-7-6, Canadiens 15-11-5. Priced as a coin flip.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "VGK -112 / MTL -108",
-          "total": "6.5 (u -135)"
+          "book": "BetMGM",
+          "spread": "NJ -1.5",
+          "ml": "DET +185",
+          "total": "5.5"
         },
         {
           "book": "FanDuel",
-          "ml": "VGK -110 / MTL -110",
-          "total": "6.5 (u -140)"
+          "spread": "DET +1.5 (-144)",
+          "ml": "",
+          "total": "Under 5.5 (-110)"
         }
       ]
     },
     {
-      "key": "NHL:ANA@OTT",
-      "id": "ana-ott",
-      "note": "7 PM ET.",
+      "key": "NHL:TOR@DAL",
+      "id": "tor-dal",
+      "note": "7:30 PM ET in Dallas. Stars 18-9-2 and 7-3-0 in their last 10; Maple Leafs 11-15-5 have lost two straight. Jake Oettinger (2.10 GAA, 5 shutouts) vs Anthony Stolarz. Opened DAL -205.",
       "books": [
         {
           "book": "DraftKings",
-          "ml": "ANA +160 / OTT -192",
-          "spread": "OTT -1.5 (+130)",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:NYR@CAR",
-      "id": "nyr-car",
-      "note": "7 PM ET. Carolina a heavy home favorite.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "NYR +260 / CAR -325",
-          "spread": "CAR -1.5 (-130)",
-          "total": "6.5 (u -130)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:PHI@WPG",
-      "id": "phi-wpg",
-      "note": "7 PM ET.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "PHI +114 / WPG -135",
-          "spread": "WPG -1.5 (+185)",
-          "total": "5.5 (o -130)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:CHI@PIT",
-      "id": "chi-pit",
-      "note": "7:30 PM ET.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "CHI +180 / PIT -218",
-          "spread": "PIT -1.5 (+120)",
-          "total": "6.5"
-        }
-      ]
-    },
-    {
-      "key": "NHL:COL@STL",
-      "id": "col-stl",
-      "note": "8 PM ET. Avalanche 20-7-3 but without Nathan MacKinnon (out about 12 weeks) and goalie Mackenzie Blackwood (ankle). Ilya Nabokov made his NHL debut last game (27 of 28 saves). Blues 16-11-3, two straight wins.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "COL -115 / STL -105",
-          "spread": "COL -1.5 (+225)",
-          "total": "6.5 (u -120)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:NSH@CGY",
-      "id": "nsh-cgy",
-      "note": "8 PM ET. Predators 15-8-7 (7-3-4 away, NHL-best 90.4% penalty kill). Flames 12-17-2, five straight home losses, lost 10-3 to Washington last time out.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "NSH -142 / CGY +120",
-          "spread": "NSH -1.5 (+180)",
-          "total": "6.5 (u -135)"
+          "spread": "DAL -1.5",
+          "ml": "DAL -198 / TOR +164",
+          "total": "5.5"
         },
         {
-          "book": "Bovada",
-          "ml": "NSH -140 / CGY +120",
-          "spread": "NSH -1.5 (+173)",
-          "total": "6.5 (u +115)"
+          "book": "BetMGM",
+          "spread": "DAL -1.5 (+135)",
+          "ml": "TOR +165",
+          "total": "6 (over -100)"
+        },
+        {
+          "book": "BetRivers",
+          "spread": "TOR +1.5 (-175)",
+          "ml": "DAL -186",
+          "total": ""
         }
       ]
     },
     {
-      "key": "NHL:EDM@MIN",
-      "id": "edm-min",
-      "note": "8 PM ET. Wild 21-5-6, three straight wins. Oilers 21-7-4 on the second night after playing in Chicago Sunday and have allowed 4+ goals in four straight.",
+      "key": "NHL:SJ@LA",
+      "id": "sj-la",
+      "note": "9:30 PM ET on TNT. Sharks 14-17-3 are on the second night of a back-to-back after a 5-4 OT win in Seattle; Kings 12-13-2 are 7-3-0 in their last 10. The teams split two meetings this season.",
       "books": [
         {
           "book": "DraftKings",
-          "ml": "EDM +136 / MIN -162",
-          "spread": "MIN -1.5 (+160)",
-          "total": "5.5 (o -135)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:SEA@SJ",
-      "id": "sea-sj",
-      "note": "10 PM ET.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "ml": "SEA +114 / SJ -135",
-          "spread": "SJ -1.5 (+180)",
+          "spread": "LA -1.5",
+          "ml": "LA -218 / SJ +180",
           "total": "6.5"
+        },
+        {
+          "book": "BetMGM",
+          "spread": "SJ +1.5 (-145)",
+          "ml": "LA -210",
+          "total": ""
+        },
+        {
+          "book": "BetRivers",
+          "spread": "LA -1.5 (+112)",
+          "ml": "",
+          "total": ""
         }
       ]
     }
   ],
-  "picks": [
-    {
-      "game": "NHL:BOS@FLA",
-      "pick": "Bruins ML",
-      "est": 45,
-      "odds": 130,
-      "book": "DraftKings",
-      "why": "Even teams by record and goals allowed, Boston scores more and already won 4-1 in Florida. Small bet; pass if Boston starts its backup goalie."
-    }
-  ],
+  "picks": [],
   "props": [],
   "news": [
     {
       "league": "NBA",
-      "head": "Hawks' Lu Dort out for NBA Cup semifinal",
-      "body": "Dort sprained his left shoulder in Friday's quarterfinal win over Philadelphia and will be re-evaluated in 7 to 10 days. The Celtics line moved two points after the news.",
-      "url": "https://www.nba.com/news/hawks-lu-dort-shoulder-injury-out-7-to-10-days",
-      "src": "NBA.com",
-      "img": "https://cdn.nba.com/manage/2026/12/GettyImages-2307449962-1.jpg"
-    },
-    {
-      "league": "NBA",
-      "head": "Celtics at Hawks: NBA Cup semifinal preview",
-      "body": "Boston (15-8) has won three straight; Atlanta (14-8) is likely without CJ McCollum. The game tips at 7 PM ET on Prime Video.",
-      "url": "https://sports.yahoo.com/nba/articles/boston-celtics-atlanta-hawks-stream-151231525.html",
+      "head": "Celtics beat Hawks to reach NBA Cup final",
+      "body": "Jayson Tatum scored 33 with 10 rebounds and Payton Pritchard added 20 in a 111-97 win in Atlanta. Boston plays Friday night in Indianapolis.",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html",
       "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/8da49628c77af8b159db879dabdb8009977a28ae459e92fe35e21450b73f0f62/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fceltics_wire_usa_today_sports_articles_699%2Ff634aa60c207a9bf157375de26d0ab8c.jpg"
+      "img": "https://s.yimg.com/lo/mysterio/api/57a9a25c61f3d9c0d909fa11238fb95085586c29b66a3aed3b31864951c46e7a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa07d6a8f8acb43effba85a28b524cd30.jpg"
     },
     {
       "league": "NBA",
-      "head": "Grizzlies list four questionable vs Spurs",
-      "body": "Ty Jerome, Jerami Grant, Cedric Coward and Scotty Pippen Jr. are questionable for the semifinal. San Antonio is without Tobias Harris.",
-      "url": "https://airalamo.com/spurs-grizzlies-injury-report-ty-jerome-questionable-and-memphis-chasing-last-year-s-spurs-story",
-      "src": "Air Alamo",
-      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_524,y_77,w_2020,h_1136/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/29/01m99dv94fhh87h9kas5.jpg"
-    },
-    {
-      "league": "NBA",
-      "head": "Grizzlies say Grant and Pippen are close",
-      "body": "Coach Tuomas Iisalo says Jerami Grant (calf) and Scotty Pippen Jr. are trending the right way and should be available soon.",
-      "url": "https://sports.yahoo.com/nba/articles/grizzlies-reveal-nba-injury-report-231927737.html",
+      "head": "Wembanyama sends Spurs back to the Cup final",
+      "body": "Victor Wembanyama had 35 points, 14 rebounds and three blocks as San Antonio beat Memphis 109-91. The Spurs face Boston on Friday, Dec. 11, at Hinkle Fieldhouse.",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-spurs-past-063314665.html",
       "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/97a22045503616f301876bd70646c0b98a6fe9831866b9256682819c7b46483c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-commercial-appeal%2F1f1b07d0bb92ee70d8129553959add05.jpg"
+      "img": "https://s.yimg.com/lo/mysterio/api/ae0a2d0b400f5472376169e4dfde2f6c468c7881853e69aca44028e6c7e94199/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F76f7aa012bb8478069e59cd3f3d2ad18.jpg_up.jpg"
     },
     {
       "league": "NHL",
-      "head": "MacKinnon expected out about 12 weeks",
-      "body": "Nathan MacKinnon's lower-body injury from Nov 12 is now expected to keep him out about 12 weeks, likely past the Winter Classic.",
-      "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-november-21-2026",
-      "src": "NHL.com",
-      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/ygq6qlygokaz7twgvrvy.jpg"
-    },
-    {
-      "league": "NHL",
-      "head": "Avalanche at Blues preview and lines",
-      "body": "Colorado is 20-7-3 but without MacKinnon and goalie Mackenzie Blackwood. St. Louis has won two straight and holds the last West wild-card spot.",
-      "url": "https://insidetherink.com/nhl-game-preview-colorado-avalanche-at-st-louis-blues-with-line-combinations-12-08-2026/",
-      "src": "Inside The Rink",
+      "head": "Panthers rout Bruins 7-3",
+      "body": "Brady Tkachuk scored three goals in the second period and Florida pulled away from Boston on Tuesday. Eetu Luostarinen added two.",
+      "url": "https://www.foxsports.com/nhl/boston-bruins-vs-florida-panthers-dec-08-2026-game-boxscore-45043",
+      "src": "FOX Sports",
       "img": ""
     },
     {
       "league": "NHL",
-      "head": "Bruins at Panthers preview",
-      "body": "Two 17-win Atlantic teams meet in Sunrise. Boston won the first meeting 4-1; Markstrom has won five straight starts for Florida.",
-      "url": "https://www.therx.com/nhl/bruins-panthers-prediction-december-8-2026/56881/",
-      "src": "The Rx",
-      "img": ""
+      "head": "Devils rout Rangers 9-2 for eighth straight win",
+      "body": "Nico Hischier had a career-best five points and Connor Hellebuyck made 21 saves on Monday. New Jersey hosts Detroit tonight.",
+      "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800",
+      "src": "AP via ABC News",
+      "img": "https://i.abcnewsfe.com/a/afb3c85d-24bc-475d-825b-08134ca9654a/wirestory_394bc24fc08a0d9e6c7555cd0256edc0_16x9.jpg?w=1600"
+    },
+    {
+      "league": "NHL",
+      "head": "Maple Leafs at Stars preview",
+      "body": "Dallas has the edge in goal and on the penalty kill (87.4%, second in the NHL). Toronto's power play is fourth at 28%.",
+      "url": "https://bettorsinsider.com/nhl/2026/12/09/maple-leafs-vs-stars-prediction-dallas-edge-on-special-teams/",
+      "src": "Bettors Insider",
+      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/easton-cowan-maple-leafs-stars-prediction.jpg"
+    },
+    {
+      "league": "NHL",
+      "head": "Sharks at Kings preview",
+      "body": "San Jose is on a back-to-back and allows 3.82 goals a game, 31st in the league. Macklin Celebrini leads the Sharks with 44 points.",
+      "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/",
+      "src": "Bettors Insider",
+      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/will-smith-san-jose-sharks-kings-prediction.jpg"
     },
     {
       "league": "NFL",
-      "head": "Seahawks rout Cowboys 36-10 on MNF",
-      "body": "Zach Charbonnet ran for 111 yards and two touchdowns and AJ Barner caught two TD passes. CeeDee Lamb had 99 yards and Dallas's only touchdown.",
-      "url": "https://www.foxsports.com/nfl/week-13-dallas-cowboys-vs-seattle-seahawks-dec-07-2026-game-boxscore-11310",
-      "src": "FOX Sports",
-      "img": ""
+      "head": "Maye out, DeVito starts vs Vikings Thursday",
+      "body": "Drake Maye has a fibula injury, so Tommy DeVito starts for New England against Minnesota (9-3). The Vikings are favored by about 5 points with a 39.5 total.",
+      "url": "https://thebostonreport.com/2026/12/08/vikings-patriots-thursday-night-preview-gillette-devito-maye-out",
+      "src": "The Boston Report",
+      "img": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/09/the-boston-report-og-1200x630-1.png"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Heisman finalists named",
+      "body": "Ohio State WR Jeremiah Smith and quarterbacks Darian Mensah (Miami), Devon Dampier (Utah) and Gio Lopez (Wake Forest) are headed to New York for Saturday's ceremony.",
+      "url": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
+      "src": "CBS Sports",
+      "img": "https://sportshub.cbsistatic.com/i/r/2026/12/08/db200cd9-6215-4fab-a584-67e2eb79184f/thumbnail/1200x675/755558b215e9749aca62ac3e26410d68/gettyimages-2306748990-2.jpg"
     }
   ],
   "players": {
-    "Lu Dort": {
-      "why": "Out with a left shoulder AC joint sprain; re-evaluated in 7 to 10 days."
+    "Jack Hughes": {
+      "why": "Leads the Devils with 44 points; New Jersey has scored five or more in four of its last five."
     },
-    "CJ McCollum": {
-      "why": "Left calf strain; has missed eight straight games."
+    "Connor Hellebuyck": {
+      "why": "13-1-0 since joining the Devils from Winnipeg; made 21 saves in Monday's 9-2 win."
     },
-    "Jayson Tatum": {
-      "why": "26.0 points, 7.1 rebounds, 6.9 assists a game; 20 on 8-of-22 in the Nov 27 loss at Atlanta."
+    "Daniil Tarasov": {
+      "why": "Expected Detroit starter: 4-6-2 with a .921 save percentage and 2.07 GAA."
     },
-    "Jalen Johnson": {
-      "why": "20.8 points, 9.4 rebounds, 6.5 assists a game; had 24 and 12 in the 87-86 win over Boston."
+    "Jake Oettinger": {
+      "why": "16-5-1 with a 2.10 GAA and five shutouts for Dallas."
     },
-    "Payton Pritchard": {
-      "why": "18.7 points on 62.2% shooting over his last three games."
+    "Mikko Rantanen": {
+      "why": "Six goals and nine assists in his last 10 games."
     },
-    "Victor Wembanyama": {
-      "why": "31.4 points a game for the 19-5 Spurs."
+    "Macklin Celebrini": {
+      "why": "44 points (15 goals) with 17 on the power play; faces a Kings penalty kill that ranks 28th."
     },
-    "Ty Jerome": {
-      "why": "21.9 points a game but questionable with right hamstring soreness."
+    "Darcy Kuemper": {
+      "why": "Projected LA starter: 3.09 GAA and .889 for the season, but 5-0-0 with a .928 in a recent five-game run."
     },
-    "Cam Spencer": {
-      "why": "Shooting 49% from three; scored 24 in the quarterfinal win over Portland."
-    },
-    "Jacob Markstrom": {
-      "why": "Has won five straight starts for Florida."
-    },
-    "Nathan MacKinnon": {
-      "why": "Out about 12 weeks with a lower-body injury."
-    },
-    "Ilya Nabokov": {
-      "why": "Stopped 27 of 28 shots in his NHL debut; .919 save percentage in the AHL."
+    "Adrian Kempe": {
+      "why": "Five-game point streak; had a hat trick against San Jose on Nov. 4."
     }
   }
 }
