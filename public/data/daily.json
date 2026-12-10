@@ -1,201 +1,523 @@
 {
-  "date": "2026-12-09",
-  "updated": "2026-12-09T12:50:55Z",
-  "label": "Wednesday, Dec 9",
+  "date": "2026-12-10",
+  "updated": "2026-12-10T12:55:08Z",
+  "label": "Thursday, Dec 10",
   "report": {
-    "headline": "Wednesday: no bets worth making",
-    "summary": "A tiny slate tonight: three NHL games and no NBA, NFL or college football. All three home teams are about -200 favorites and the prices match what the public models say, so we are passing today and saving money for Thursday night and the weekend.",
+    "headline": "Thursday: big slate, no bets worth it",
+    "summary": "Vikings at Patriots on Thursday night plus 13 NBA and 11 NHL games. We checked the lines at two or more books and found prices that match the models and the news, so we are passing again and keeping our money for the weekend.",
     "slate": [
-      "3 NHL games",
-      "No NBA games (day after the NBA Cup semifinals)",
-      "No NFL or college football"
+      "1 NFL game (Vikings at Patriots, 8:15 PM ET)",
+      "13 NBA games",
+      "11 NHL games",
+      "No college football"
     ],
     "picks": [],
     "avoid": [
-      "Devils around -218 vs Detroit. New Jersey has won eight straight, but at that price they must win about 69% of the time to break even, and models have them near 65%.",
-      "Stars around -198 vs Toronto. Dallas is the better team, but models give them 61% to 67%, and the price needs about 66%.",
-      "Kings around -210 vs San Jose. The Sharks played last night, which helps LA, but the price already needs LA to win about 68% of the time.",
-      "A parlay of all three favorites. It looks safe, but three legs near 65% each hit together only about 27% of the time.",
-      "Chasing yesterday's loss. On a three-game night with no edge, the best bet is no bet."
+      "Vikings moneyline around -230. Minnesota must win about 70% of the time to break even, and the markets give them about 68%. Their sack leader Andrew Van Ginkel is out for the season.",
+      "Following the crowd on the Under 39.5. About 80% of the money is already on it, so the price has no value left. It is our small lean, not a bet.",
+      "Timberwolves -424, Rockets -405 and Magic -344. Prices this short almost never pay off over time.",
+      "Big parlays of tonight's favorites. A 13-game NBA night tempts people into them; four legs at 70% each hit together only about 24% of the time.",
+      "Thunder -3.5 at Phoenix. OKC is 3-7 in its last 10 and missing three rotation players, and the line has already moved a point toward them."
     ],
     "watch": [
-      "Starting goalies are confirmed at the morning skates. Detroit could start Daniil Tarasov (.921) or John Gibson (.862), which matters a lot for the Devils game.",
-      "Sharks forward Mason Marchment is day-to-day and could be a late scratch; San Jose won in overtime at Seattle on Tuesday.",
-      "Devils winger Evan Rodrigues is day-to-day; Jesper Bratt is still out.",
-      "Toronto defenseman Oliver Ekman-Larsson is day-to-day.",
-      "Thursday: Vikings at Patriots (MIN -4.5 to -5.5, total 39.5). Drake Maye is out, so Tommy DeVito starts for New England. We will look at it in tomorrow's report."
+      "Stephen Curry: Denver at Golden State was his target return game. If he plays, check whether the Warriors line moves before you bet it.",
+      "Tommy DeVito was added to Tuesday's injury report with a chest issue but has no game status. Vikings LB Blake Cashman (back) is questionable.",
+      "Wind at Gillette Stadium: forecasts disagree (light winds to 12-18 mph gusts). Stronger wind would help the Under.",
+      "NHL starting goalies are confirmed at morning skates. Check them before any hockey bet.",
+      "Lightning stars Nikita Kucherov and Brandon Hagel are unlikely to play vs Boston, and David Pastrnak is on injured reserve for the Bruins.",
+      "Ivan Demidov (Montreal) and Nick Schmaltz (Utah) are game-time decisions."
     ],
-    "note": "Yesterday's Bruins +130 lost (Panthers won 7-3, Brady Tkachuk hat trick). Small bets only when the price is right; passing is part of the plan."
+    "note": "Yesterday we passed on all three NHL games. Passing is part of the plan: small bets only when the price is right."
   },
   "games": [
     {
-      "key": "NHL:DET@NJ",
-      "id": "det-nj",
-      "note": "7 PM ET at Prudential Center. Devils 23-8-0 on an eight-game win streak and 13-3 at home; Red Wings 10-16-3 have lost four straight. Connor Hellebuyck is 13-1-0 for New Jersey.",
+      "key": "NFL:MIN@NE",
+      "id": "min-ne",
+      "note": "Thursday Night Football, 8:15 PM ET at Gillette Stadium (Prime Video). Vikings 9-3, Patriots 7-5. Drake Maye is out, so Tommy DeVito (2-0 as a starter) plays QB for New England. Vikings sack leader Andrew Van Ginkel is out for the season. Line opened MIN -6.5 and is now -4.5. Cold, low to mid 30s.",
+      "books": [
+        {
+          "book": "ESPN",
+          "spread": "MIN -4.5",
+          "ml": "MIN -228 / NE +189",
+          "total": ""
+        },
+        {
+          "book": "FOX Sports",
+          "spread": "MIN -4.5",
+          "ml": "MIN -235 / NE +193",
+          "total": "39.5 (O -109 / U -111)"
+        },
+        {
+          "book": "Novig",
+          "spread": "MIN -4.5 (-104)",
+          "ml": "MIN -222 / NE +212",
+          "total": "39.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:CHI@ORL",
+      "id": "chi-orl",
+      "note": "7 PM ET. Orlando has won four straight and is 9-3 in its last 12.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "NJ -1.5",
-          "ml": "NJ -218 / DET +180",
-          "total": "5.5"
-        },
-        {
-          "book": "BetMGM",
-          "spread": "NJ -1.5",
-          "ml": "DET +185",
-          "total": "5.5"
+          "spread": "ORL -8.5 (-103)",
+          "ml": "ORL -344 / CHI +276",
+          "total": "221.5"
         },
         {
           "book": "FanDuel",
-          "spread": "DET +1.5 (-144)",
-          "ml": "",
-          "total": "Under 5.5 (-110)"
+          "spread": "ORL -8.5",
+          "ml": "ORL -330 / CHI +265",
+          "total": "221.5"
         }
       ]
     },
     {
-      "key": "NHL:TOR@DAL",
-      "id": "tor-dal",
-      "note": "7:30 PM ET in Dallas. Stars 18-9-2 and 7-3-0 in their last 10; Maple Leafs 11-15-5 have lost two straight. Jake Oettinger (2.10 GAA, 5 shutouts) vs Anthony Stolarz. Opened DAL -205.",
+      "key": "NBA:NY@CHA",
+      "id": "ny-cha",
+      "note": "7 PM ET. Knicks 12-11, Hornets 5-16. Knicks opened -5.5 and moved to -4.5 at most books. Jordan Clarkson is out for New York; Kon Knueppel is out for Charlotte; OG Anunoby is day-to-day.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "DAL -1.5",
-          "ml": "DAL -198 / TOR +164",
+          "spread": "NY -4.5 (-115)",
+          "ml": "NY -197 / CHA +165",
+          "total": "207.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "NY -5.5",
+          "ml": "NY -215 / CHA +180",
+          "total": "206.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:IND@WSH",
+      "id": "ind-wsh",
+      "note": "7 PM ET. Indiana has won three straight with Tyrese Haliburton back.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "IND -4.5 (-115)",
+          "ml": "IND -197 / WSH +164",
+          "total": "232.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "IND -4.5",
+          "ml": "IND -188 / WSH +158",
+          "total": "232.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:DET@PHI",
+      "id": "det-phi",
+      "note": "7 PM ET. 76ers 18-6 (10-3 at home), Pistons 14-8 (8-3 on the road). Check Detroit's injury report before tip.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "PHI -4.5 (-114)",
+          "ml": "PHI -197 / DET +164",
+          "total": "213.5"
+        },
+        {
+          "book": "BetOnline",
+          "spread": "PHI -5.5 (-110)",
+          "ml": "PHI -185 / DET +155",
+          "total": "214.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:CLE@MIA",
+      "id": "cle-mia",
+      "note": "7:30 PM ET in Miami. Close to a pick'em.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "MIA -1.5 (-113)",
+          "ml": "MIA -125 / CLE +106",
+          "total": "236.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:NO@BKN",
+      "id": "no-bkn",
+      "note": "7:30 PM ET. Two struggling teams: Pelicans 7-17, Nets 7-15 (1-7 at home).",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "BKN -1.5 (-105)",
+          "ml": "BKN -111 / NO -107",
+          "total": "231.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "BKN -1.5",
+          "ml": "BKN -116 / NO -102",
+          "total": "230.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:POR@DAL",
+      "id": "por-dal",
+      "note": "8 PM ET in Dallas. Close to a pick'em.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "DAL -1.5 (-110)",
+          "ml": "DAL -119 / POR +101",
+          "total": "226.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:TOR@MIL",
+      "id": "tor-mil",
+      "note": "8 PM ET. Raptors 9-13, Bucks 5-19 and 30th in defensive rating. Scottie Barnes is averaging 29.1 points.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "TOR -6.5 (-112)",
+          "ml": "TOR -277 / MIL +227",
+          "total": "226.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "TOR -6.5 (-115)",
+          "ml": "TOR -275 / MIL +225",
+          "total": "225.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:OKC@PHX",
+      "id": "okc-phx",
+      "note": "9 PM ET. Thunder 11-12 and 3-7 in their last 10, missing Chet Holmgren, Jalen Williams and Cason Wallace. Line opened near OKC -2.5.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "OKC -3.5 (-108)",
+          "ml": "OKC -161 / PHX +136",
+          "total": "220.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "OKC -2.5",
+          "ml": "OKC -154 / PHX +130",
+          "total": "221.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:DEN@GS",
+      "id": "den-gs",
+      "note": "10 PM ET. Nuggets 12-9, Warriors 12-10 (9-2 at home). Stephen Curry was targeting this game for his return from an oblique injury.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "DEN -1.5 (-106)",
+          "ml": "DEN -115 / GS -103",
+          "total": "231.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:UTAH@LAL",
+      "id": "utah-lal",
+      "note": "10 PM ET. Reports say Luka Doncic will not play for the Lakers.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "LAL -6.5 (-110)",
+          "ml": "LAL -248 / UTAH +205",
+          "total": "222.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:MIN@SAC",
+      "id": "min-sac",
+      "note": "10 PM ET. Kings are 2-20 and have lost six straight.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "MIN -9.5 (-110)",
+          "ml": "MIN -424 / SAC +331",
+          "total": "216.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:HOU@LAC",
+      "id": "hou-lac",
+      "note": "10:30 PM ET. Rockets are big road favorites.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "HOU -8.5 (-115)",
+          "ml": "HOU -405 / LAC +319",
+          "total": "220.5"
+        },
+        {
+          "book": "FanDuel",
+          "spread": "HOU -9.5",
+          "ml": "HOU -391 / LAC +310",
+          "total": "221.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:ANA@MTL",
+      "id": "ana-mtl",
+      "note": "7 PM ET. Ivan Demidov is a game-time decision for Montreal.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "MTL -1.5 (+150)",
+          "ml": "MTL -162 / ANA +136",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:BOS@TB",
+      "id": "bos-tb",
+      "note": "7 PM ET in Tampa. Bruins 17-11-1 (4-7 in last 10) with David Pastrnak on injured reserve. Lightning 17-9-3; Nikita Kucherov and Brandon Hagel returned to practice but are unlikely to play.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "TB -1.5 (+170)",
+          "ml": "TB -155 / BOS +130",
           "total": "5.5"
         },
         {
-          "book": "BetMGM",
-          "spread": "DAL -1.5 (+135)",
-          "ml": "TOR +165",
-          "total": "6 (over -100)"
-        },
-        {
-          "book": "BetRivers",
-          "spread": "TOR +1.5 (-175)",
-          "ml": "DAL -186",
-          "total": ""
+          "book": "Bleacher Nation",
+          "spread": "",
+          "ml": "TB -152 / BOS +126",
+          "total": "5.5"
         }
       ]
     },
     {
-      "key": "NHL:SJ@LA",
-      "id": "sj-la",
-      "note": "9:30 PM ET on TNT. Sharks 14-17-3 are on the second night of a back-to-back after a 5-4 OT win in Seattle; Kings 12-13-2 are 7-3-0 in their last 10. The teams split two meetings this season.",
+      "key": "NHL:CGY@NYI",
+      "id": "cgy-nyi",
+      "note": "7 PM ET at UBS Arena.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "LA -1.5",
-          "ml": "LA -218 / SJ +180",
+          "spread": "NYI -1.5 (+150)",
+          "ml": "NYI -175 / CGY +145",
+          "total": "5.5"
+        },
+        {
+          "book": "Bleacher Nation",
+          "spread": "",
+          "ml": "NYI -172 / CGY +142",
+          "total": "5.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:CHI@WPG",
+      "id": "chi-wpg",
+      "note": "7 PM ET in Winnipeg.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "WPG -1.5 (+114)",
+          "ml": "WPG -230 / CHI +190",
           "total": "6.5"
-        },
+        }
+      ]
+    },
+    {
+      "key": "NHL:EDM@BUF",
+      "id": "edm-buf",
+      "note": "7 PM ET. Close to a pick'em. Josh Norris (illness) is questionable for Buffalo; Rasmus Dahlin is available.",
+      "books": [
         {
-          "book": "BetMGM",
-          "spread": "SJ +1.5 (-145)",
-          "ml": "LA -210",
-          "total": ""
-        },
+          "book": "DraftKings",
+          "spread": "EDM -1.5 (+200)",
+          "ml": "EDM -118 / BUF -102",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:MIN@CBJ",
+      "id": "min-cbj",
+      "note": "7 PM ET. Columbus coach Rick Bowness will miss the game for health reasons.",
+      "books": [
         {
-          "book": "BetRivers",
-          "spread": "LA -1.5 (+112)",
-          "ml": "",
-          "total": ""
+          "book": "DraftKings",
+          "spread": "MIN -1.5 (+170)",
+          "ml": "MIN -148 / CBJ +124",
+          "total": "5.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:PIT@FLA",
+      "id": "pit-fla",
+      "note": "7 PM ET in Sunrise.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "FLA -1.5 (+136)",
+          "ml": "FLA -180 / PIT +150",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:VGK@OTT",
+      "id": "vgk-ott",
+      "note": "7 PM ET in Ottawa.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "OTT -1.5 (+195)",
+          "ml": "OTT -125 / VGK +105",
+          "total": "5.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:NSH@VAN",
+      "id": "nsh-van",
+      "note": "9 PM ET in Vancouver. Canucks are without Zeev Buium and Filip Chytil; Elias Pettersson is not yet cleared.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "NSH -1.5 (+110)",
+          "ml": "NSH -238 / VAN +195",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:STL@UTAH",
+      "id": "stl-utah",
+      "note": "9 PM ET. Nick Schmaltz could return for Utah after missing a month.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "UTAH -1.5 (+185)",
+          "ml": "UTAH -130 / STL +110",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:WSH@SEA",
+      "id": "wsh-sea",
+      "note": "9:30 PM ET in Seattle.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "WSH -1.5 (+130)",
+          "ml": "WSH -180 / SEA +150",
+          "total": "6.5"
         }
       ]
     }
   ],
-  "picks": [],
+  "picks": [
+    {
+      "game": "NFL:MIN@NE",
+      "pick": "Under 39.5",
+      "est": 53,
+      "odds": -110,
+      "book": "DraftKings",
+      "why": "Small lean only. Cold night, a backup QB for New England, and Minnesota's Unders are 9-3. But Van Ginkel is out, most public money is already on the Under, and models are split near 50/50."
+    }
+  ],
   "props": [],
   "news": [
     {
-      "league": "NBA",
-      "head": "Celtics beat Hawks to reach NBA Cup final",
-      "body": "Jayson Tatum scored 33 with 10 rebounds and Payton Pritchard added 20 in a 111-97 win in Atlanta. Boston plays Friday night in Indianapolis.",
-      "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html",
-      "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/57a9a25c61f3d9c0d909fa11238fb95085586c29b66a3aed3b31864951c46e7a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa07d6a8f8acb43effba85a28b524cd30.jpg"
-    },
-    {
-      "league": "NBA",
-      "head": "Wembanyama sends Spurs back to the Cup final",
-      "body": "Victor Wembanyama had 35 points, 14 rebounds and three blocks as San Antonio beat Memphis 109-91. The Spurs face Boston on Friday, Dec. 11, at Hinkle Fieldhouse.",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-leads-spurs-past-063314665.html",
-      "src": "Yahoo Sports",
-      "img": "https://s.yimg.com/lo/mysterio/api/ae0a2d0b400f5472376169e4dfde2f6c468c7881853e69aca44028e6c7e94199/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F76f7aa012bb8478069e59cd3f3d2ad18.jpg_up.jpg"
-    },
-    {
-      "league": "NHL",
-      "head": "Panthers rout Bruins 7-3",
-      "body": "Brady Tkachuk scored three goals in the second period and Florida pulled away from Boston on Tuesday. Eetu Luostarinen added two.",
-      "url": "https://www.foxsports.com/nhl/boston-bruins-vs-florida-panthers-dec-08-2026-game-boxscore-45043",
-      "src": "FOX Sports",
-      "img": ""
-    },
-    {
-      "league": "NHL",
-      "head": "Devils rout Rangers 9-2 for eighth straight win",
-      "body": "Nico Hischier had a career-best five points and Connor Hellebuyck made 21 saves on Monday. New Jersey hosts Detroit tonight.",
-      "url": "https://abcnews.com/Sports/wireStory/nico-hischier-career-best-5-points-devils-rout-138743800",
-      "src": "AP via ABC News",
-      "img": "https://i.abcnewsfe.com/a/afb3c85d-24bc-475d-825b-08134ca9654a/wirestory_394bc24fc08a0d9e6c7555cd0256edc0_16x9.jpg?w=1600"
-    },
-    {
-      "league": "NHL",
-      "head": "Maple Leafs at Stars preview",
-      "body": "Dallas has the edge in goal and on the penalty kill (87.4%, second in the NHL). Toronto's power play is fourth at 28%.",
-      "url": "https://bettorsinsider.com/nhl/2026/12/09/maple-leafs-vs-stars-prediction-dallas-edge-on-special-teams/",
-      "src": "Bettors Insider",
-      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/easton-cowan-maple-leafs-stars-prediction.jpg"
-    },
-    {
-      "league": "NHL",
-      "head": "Sharks at Kings preview",
-      "body": "San Jose is on a back-to-back and allows 3.82 goals a game, 31st in the league. Macklin Celebrini leads the Sharks with 44 points.",
-      "url": "https://bettorsinsider.com/nhl/2026/12/09/sharks-vs-kings-prediction-los-angeles-edge-at-home/",
-      "src": "Bettors Insider",
-      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/will-smith-san-jose-sharks-kings-prediction.jpg"
+      "league": "NFL",
+      "head": "Vikings bring their blitz to Foxborough to face DeVito",
+      "body": "Minnesota blitzes on 70.6% of snaps, the most in the NFL. DeVito is 2-0 as a starter with four touchdowns, and the line has dropped from Vikings -6.5 to -4.5.",
+      "url": "https://easternherald.com/2026/12/10/vikings-patriots-thursday-night-football-devito-jefferson-gillette/",
+      "src": "Eastern Herald",
+      "img": "https://easternherald.com/wp-content/uploads/2026/12/vikings-patriots-week-14-thursday-night-football.jpg"
     },
     {
       "league": "NFL",
-      "head": "Maye out, DeVito starts vs Vikings Thursday",
-      "body": "Drake Maye has a fibula injury, so Tommy DeVito starts for New England against Minnesota (9-3). The Vikings are favored by about 5 points with a 39.5 total.",
-      "url": "https://thebostonreport.com/2026/12/08/vikings-patriots-thursday-night-preview-gillette-devito-maye-out",
-      "src": "The Boston Report",
-      "img": "https://i0.wp.com/thebostonreport.com/wp-content/uploads/2026/09/the-boston-report-og-1200x630-1.png"
+      "head": "Coldest game of the season awaits Vikings and Patriots",
+      "body": "Temperatures will be in the 30s at kickoff in Foxborough, with no rain expected.",
+      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-vikings-weather-forecast-100000632.html",
+      "src": "Yahoo Sports",
+      "img": "https://s.yimg.com/lo/mysterio/api/1c8cbf5f4d4e43e378e54259e153e54aec863028bc6c1868df92b3fd7cede32e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Fa4c6bd20a6903d5404acd64dec7fa9d2.jpg"
     },
     {
-      "league": "COLLEGE",
-      "head": "Heisman finalists named",
-      "body": "Ohio State WR Jeremiah Smith and quarterbacks Darian Mensah (Miami), Devon Dampier (Utah) and Gio Lopez (Wake Forest) are headed to New York for Saturday's ceremony.",
-      "url": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
-      "src": "CBS Sports",
-      "img": "https://sportshub.cbsistatic.com/i/r/2026/12/08/db200cd9-6215-4fab-a584-67e2eb79184f/thumbnail/1200x675/755558b215e9749aca62ac3e26410d68/gettyimages-2306748990-2.jpg"
+      "league": "NFL",
+      "head": "Vikings vs Patriots: odds, injuries and trends",
+      "body": "Minnesota is 4-1 against the spread on the road and the Under has hit in 9 of its 12 games. The Over has hit in 8 of New England's 12.",
+      "url": "https://www.si.com/betting/vikings-vs-patriots-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026",
+      "src": "Sports Illustrated",
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_141,w_3399,h_1911/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m974865f5msmr8yvcg.jpg"
+    },
+    {
+      "league": "NBA",
+      "head": "Curry back at practice as he nears return",
+      "body": "Stephen Curry scrimmaged after missing games with a torn oblique. The Warriors are 7-3 with him and 3-6 without him, and Thursday vs Denver was named as a possible return date.",
+      "url": "https://abc7news.com/post/stephen-curry-back-warriors-practice-he-nears-return/20119241/",
+      "src": "ABC7 News",
+      "img": "https://a.espncdn.com/photo/2026/1204/r1755678_1296x729_16-9.jpg?w=1600"
+    },
+    {
+      "league": "NBA",
+      "head": "Short-handed Thunder visit the Suns",
+      "body": "Oklahoma City is 11-12 and without Chet Holmgren, Jalen Williams and Cason Wallace. Shai Gilgeous-Alexander is averaging 31.6 points.",
+      "url": "https://bettorsinsider.com/nba/2026/12/10/thunder-vs-suns-prediction-sga-leads-short-handed-okc",
+      "src": "Bettors Insider",
+      "img": "https://bettorsinsider.com/wp-content/uploads/2026/12/thunder-suns-prediction-ajay-mitchell.jpg"
+    },
+    {
+      "league": "NHL",
+      "head": "Bruins place Pastrnak on injured reserve",
+      "body": "Boston loses its top scorer. Tampa Bay's Kucherov and Hagel are back at practice but unlikely to play Thursday, and Montreal's Demidov is questionable.",
+      "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-9-2026",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1796831586/prd/vlvkzbymv0bbyczdwdvy.jpg"
+    },
+    {
+      "league": "NHL",
+      "head": "Injury Ward: Schmaltz, Pettersson, Kucherov",
+      "body": "Utah's Nick Schmaltz could return Thursday vs St. Louis after missing a month. Vancouver's Elias Pettersson is progressing but not yet cleared.",
+      "url": "https://dobberhockey.com/2026/12/09/injury-ward-updates-on-schmaltz-mckenna-zibanejad-kucherov-and-more/",
+      "src": "Dobber Hockey",
+      "img": "https://dobberhockey.com/wp-content/uploads/2024/09/USATSI_22943398-scaled.jpg"
     }
   ],
   "players": {
-    "Jack Hughes": {
-      "why": "Leads the Devils with 44 points; New Jersey has scored five or more in four of its last five."
+    "Justin Jefferson": {
+      "why": "13 catches for 219 yards vs Carolina; with Kirk Cousins he averages 9.3 catches and 113 yards a game."
     },
-    "Connor Hellebuyck": {
-      "why": "13-1-0 since joining the Devils from Winnipeg; made 21 saves in Monday's 9-2 win."
+    "Tommy DeVito": {
+      "why": "2-0 as New England's starter: 36 of 47 for 453 yards, four TDs, one interception."
     },
-    "Daniil Tarasov": {
-      "why": "Expected Detroit starter: 4-6-2 with a .921 save percentage and 2.07 GAA."
+    "Rhamondre Stevenson": {
+      "why": "256 yards from scrimmage and four TDs in DeVito's two starts; 201 rushing yards in the last two games."
     },
-    "Jake Oettinger": {
-      "why": "16-5-1 with a 2.10 GAA and five shutouts for Dallas."
+    "Kirk Cousins": {
+      "why": "Vikings are 3-1 with him starting, but only 6 of 15 red-zone trips have ended in touchdowns."
     },
-    "Mikko Rantanen": {
-      "why": "Six goals and nine assists in his last 10 games."
+    "Shai Gilgeous-Alexander": {
+      "why": "Averaging 31.6 points while OKC plays without three injured rotation players."
     },
-    "Macklin Celebrini": {
-      "why": "44 points (15 goals) with 17 on the power play; faces a Kings penalty kill that ranks 28th."
+    "Scottie Barnes": {
+      "why": "Averaging 29.1 points, with 54, 39, 41, 34, 31 and 29 in his last six games."
     },
-    "Darcy Kuemper": {
-      "why": "Projected LA starter: 3.09 GAA and .889 for the season, but 5-0-0 with a .928 in a recent five-game run."
-    },
-    "Adrian Kempe": {
-      "why": "Five-game point streak; had a hat trick against San Jose on Nov. 4."
+    "Stephen Curry": {
+      "why": "Averaging 27.8 points; Golden State is 7-3 when he plays."
     }
   }
 }
