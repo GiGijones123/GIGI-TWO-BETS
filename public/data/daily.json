@@ -1,207 +1,206 @@
 {
-  "date": "2026-12-11",
-  "updated": "2026-12-11T12:53:51Z",
-  "label": "Friday, Dec 11",
+  "date": "2026-12-12",
+  "updated": "2026-12-12T12:54:02Z",
+  "label": "Saturday, Dec 12",
   "report": {
-    "headline": "Friday: NBA Cup final, still no bets",
-    "summary": "Tonight is the NBA Cup final (Spurs vs Celtics) plus 4 NHL games. The Cup final line is splitting between books on Wembanyama's knee, and the hockey lines and goalies are not settled, so we see no price worth betting and are passing again.",
+    "headline": "Army-Navy day: one small lean",
+    "summary": "Saturday has Army vs Navy at 3 PM ET, 8 NBA games and 13 NHL games. Our only bet is a small one on Army +2.5, because the line has swung four points toward Navy while Army's defense has been clearly better; the rest of the board has no price we trust.",
     "slate": [
-      "1 NBA game (NBA Cup final, Spurs vs Celtics, 8 PM ET)",
-      "4 NHL games",
-      "No NFL or college football tonight"
+      "Army vs Navy (3 PM ET, CBS, MetLife Stadium)",
+      "8 NBA games",
+      "13 NHL games",
+      "No NFL today"
     ],
-    "picks": [],
+    "picks": [
+      {
+        "game": "COLLEGE:NAVY@ARMY",
+        "label": "College · Navy vs Army",
+        "kind": "spread",
+        "pick": "Army +2.5",
+        "est": 52,
+        "odds": 100,
+        "book": "FanDuel",
+        "up": [
+          "Army's defense allows 23.2 points a game. Navy's allows 30.4, about a touchdown more.",
+          "Against FBS teams Army has won by 2.0 points a game on average, while Navy has lost by 3.2.",
+          "The line has swung from Army -1.5 to Navy -2.5. One model (ScoresAndStats) still has Army by half a point.",
+          "The total is only 37.5. In a low-scoring game a 2.5-point head start is worth more, and 4 of the last 5 meetings were one-score games.",
+          "Weather is fine: sunny, high near 47, light wind, so no wild bounces either way."
+        ],
+        "down": [
+          "Navy has won three straight since QB Jackson Gutierrez took over. He leads the country with 23 rushing touchdowns.",
+          "Most of the betting money has gone to Navy, and Army is 3-6-1 against the spread in the last 10 meetings.",
+          "This is a small edge (grade C). Bet a small amount or skip it. If you can only find Army +1.5, pass."
+        ]
+      }
+    ],
     "avoid": [
-      "Spurs moneyline before Victor Wembanyama's status is known. He is questionable with a left knee bruise, and the price ranges from -117 to -150 across books. If he sits, the line will move hard.",
-      "Wembanyama points props (around 29.5). He has scored 30+ in four straight games, but a sore knee in a one-off final is a real minutes risk.",
-      "Hurricanes moneyline around -400. Carolina must win about 80% of the time to break even; prices this short almost never pay off over time.",
-      "Red Wings vs Rangers total. Books show 5.5 and 6.5 at the same time, a sign the number is not settled. Detroit has lost five straight.",
-      "Parlays built around the Cup final. One game with a big injury question is the worst base for a parlay."
+      "The Army-Navy total (37.5). The Under is priced about -118 to -120, so it must hit around 54% just to break even. Both teams went over in 8 of 11 games, but these rivalry games usually stay low. It is a coin flip at a bad price.",
+      "Navy moneyline around -135. You would be laying a big price on a team that is 5-6 and only a slight favorite on the spread.",
+      "NHL bets this morning. No starting goalies are confirmed for any of the 13 games, and goalie news moves hockey lines a lot.",
+      "Big Saturday parlays. With 22 games on the board it is tempting to stack legs, but every leg you add cuts your chance of winning and adds the book's fee again."
     ],
     "watch": [
-      "Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) are questionable for San Antonio. Both reportedly want to play. Check the final status about 30 minutes before tip.",
-      "Spurs line: opened -2.5 and some books are down to -1.5. If Wembanyama is ruled in, expect it back to -2.5 or more.",
-      "NHL starting goalies were not confirmed this morning for any of the 4 games. Check before any hockey bet.",
-      "Army vs Navy is Saturday 3 PM ET. The line flipped from Army -1.5 to Navy -1.5 at some books while FanDuel still showed Army -1.5. Shop for the best number if you bet it.",
-      "Weekend NFL: Patriots fell to 7-6 after a 10-9 loss to Minnesota, which shakes up the AFC playoff race."
+      "Army +3: Fanatics showed Navy -3. If you bet Army, +3 is a better number than +2.5. Check the price first.",
+      "Knicks at Heat (8:30 PM): OG Anunoby (hamstring) is questionable and Jordan Clarkson and Miles McBride are out. Miami is -2.5 and has won 5 of 6.",
+      "Warriors at Cavaliers (8 PM): Cleveland is -2.5 but has lost 7 of its last 10 and allows 121 points a game. Jimmy Butler and Moses Moody are out for Golden State.",
+      "Spurs: De'Aaron Fox left the NBA Cup final with a right hamstring injury. Watch his status before betting Spurs games next week.",
+      "Sunday NFL: Joe Burrow and Tee Higgins will play for Cincinnati vs Kansas City. Jahmyr Gibbs (ankle) has a chance to play for Detroit."
     ],
-    "note": "Last night's lean was the Under 39.5 in Vikings at Patriots, and it would have won (10-9 final). We did not bet it because the price had no value left. Passing still protects the bankroll."
+    "note": "Last night we passed on the NBA Cup final. Celtics +2.5 and the Under 213.5 both would have won (94-84), but the Wembanyama injury news made it too risky to bet ahead of time. Passing on unclear spots is still the right habit."
   },
   "games": [
     {
-      "key": "NBA:BOS@SA",
-      "id": "bos-sa",
-      "note": "NBA Cup final, 8 PM ET. Spurs 20-5 (best record, 10-15 against the spread), Celtics 16-8 on a four-game win streak with a clean injury report. Spurs won the Nov 29 meeting 126-105. Wembanyama and Harper questionable.",
+      "key": "COLLEGE:NAVY@ARMY",
+      "id": "navy-army",
+      "note": "127th Army-Navy game, 3 PM ET at MetLife Stadium (neutral). Army 6-5 (Military Bowl vs Virginia Tech next), Navy 5-6 on a three-game win streak and has won the last two meetings. Line flipped from Army -1.5 to Navy -2.5.",
       "books": [
         {
-          "book": "DraftKings",
-          "spread": "SA -2.5 (-105)",
-          "ml": "SA -130",
-          "total": ""
+          "book": "FanDuel",
+          "spread": "NAVY -2.5 (-120) / ARMY +2.5 (+100)",
+          "ml": "NAVY -137 / ARMY +114",
+          "total": "37.5 (O +100 / U -120)"
         },
         {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "BOS +114",
-          "total": "213.5 (O -106 / U -114)"
+          "book": "DraftKings",
+          "spread": "NAVY -2.5 (-115) / ARMY +2.5 (-105)",
+          "ml": "NAVY -135 / ARMY +114",
+          "total": "37.5 (O -102 / U -118)"
         },
         {
           "book": "BetMGM",
-          "spread": "SA -2.5 (-102) / BOS +2.5 (-115)",
+          "spread": "NAVY -2.5 (-105)",
+          "ml": "",
+          "total": ""
+        },
+        {
+          "book": "Fanatics",
+          "spread": "NAVY -3 (-105)",
           "ml": "",
           "total": ""
         }
       ]
     },
     {
-      "key": "NHL:NYI@CAR",
-      "id": "nyi-car",
-      "note": "7 PM ET in Raleigh. Carolina leads the Metropolitan and won 4 of its last 5, including two shutouts of the Rangers. Islanders lost 4 of their last 5, three by one goal.",
+      "key": "NBA:NY@MIA",
+      "id": "ny-mia",
+      "note": "8:30 PM ET. Heat 15-8, won 5 of 6, play the 2nd fastest pace. Knicks 13-11, 1-5 in last six, play the 2nd slowest. Anunoby questionable; Clarkson and McBride out.",
       "books": [
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "CAR -1.5",
-          "ml": "CAR -402 / NYI +321",
-          "total": "6.5"
+          "book": "CBS Sports (consensus)",
+          "spread": "MIA -2.5",
+          "ml": "MIA -136 / NY +116",
+          "total": "224.5"
+        },
+        {
+          "book": "Market median (CraftedNBA)",
+          "spread": "MIA -2.5",
+          "ml": "",
+          "total": "224.5"
         }
       ]
     },
     {
-      "key": "NHL:CGY@PHI",
-      "id": "cgy-phi",
-      "note": "7 PM ET. Flyers have lost five straight and have a -27 goal difference; Calgary has won two in a row. Flyers goalie Dan Vladar is on injured reserve. Line opened PHI -165 and moved to -175 or shorter.",
+      "key": "NBA:GS@CLE",
+      "id": "gs-cle",
+      "note": "8 PM ET. Cavaliers 3-7 in last 10 and allow 121.0 points a game; they have won 5 of the last 6 meetings. Warriors 5-5 in last 10 without Butler (ACL) and Moody.",
       "books": [
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "PHI -1.5",
-          "ml": "PHI -196 / CGY +162",
-          "total": "5.5"
+          "book": "bet365",
+          "spread": "CLE -2.5",
+          "ml": "CLE -143 / GS +121",
+          "total": "233.5"
         },
         {
-          "book": "SportBusy",
-          "spread": "PHI -1.5 (+145)",
-          "ml": "PHI -175 / CGY +175",
-          "total": "6 (O +100 / U +100)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:NYR@DET",
-      "id": "nyr-det",
-      "note": "7 PM ET. Detroit has lost five straight; Rangers have lost three straight and are 4-9-1 on the road. Detroit goalie Sam Montembeault is on injured reserve. Books disagree on the total (5.5 vs 6.5).",
-      "books": [
-        {
-          "book": "Consensus (FantasyData)",
-          "spread": "DET -1.5",
-          "ml": "DET -114 / NYR -103",
-          "total": "5.5"
-        },
-        {
-          "book": "DraftKings / BetMGM (Oddspedia)",
-          "spread": "",
-          "ml": "DET -118 / NYR -102",
-          "total": "6.5 (O +105 / U -125)"
-        },
-        {
-          "book": "SportBusy",
-          "spread": "NYR +1.5 (-228)",
-          "ml": "DET -110 / NYR +110",
-          "total": "6.5 (O +127 / U -127)"
-        }
-      ]
-    },
-    {
-      "key": "NHL:LA@SJ",
-      "id": "la-sj",
-      "note": "10 PM ET. Kings are 8-2 in their last 10 and 7-4-2 on the road; Sharks are 3-6-1 in their last 10 and have allowed 138 goals. Line opened LA -115 and moved to about -127.",
-      "books": [
-        {
-          "book": "Consensus (FantasyData)",
-          "spread": "LA -1.5",
-          "ml": "LA -128 / SJ +113",
-          "total": "6"
-        },
-        {
-          "book": "SportBusy",
-          "spread": "LA -1.5 (+204)",
-          "ml": "LA -126 / SJ +126",
-          "total": "6.5 (O +100 / U +100)"
+          "book": "FanDuel",
+          "spread": "CLE -2.5 (-108) / GS +2.5 (-112)",
+          "ml": "",
+          "total": "233.5"
         }
       ]
     }
   ],
-  "picks": [],
+  "picks": [
+    {
+      "game": "COLLEGE:NAVY@ARMY",
+      "pick": "Army +2.5",
+      "est": 52,
+      "odds": 100,
+      "book": "FanDuel",
+      "why": "Army's defense allows about a touchdown less per game than Navy's, and the line has moved four points toward Navy. Small edge only; Navy is hot with three straight wins."
+    }
+  ],
   "props": [],
   "news": [
     {
       "league": "NBA",
-      "head": "Wembanyama questionable for NBA Cup final",
-      "body": "Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) are questionable for Friday's final. Keldon Johnson, Tobias Harris and Luke Kornet are out.",
-      "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-san-antonio-spurs-vs-boston-celtics-injury-report-reveals-victor-wembanyamas-status-for-nba-cup-final/",
-      "src": "BasketballNews",
-      "img": "https://imgcdn.basketballnews.com/Victor-Wembanyama-12.jpg"
+      "head": "Celtics beat Spurs 94-84 to win NBA Cup",
+      "body": "Boston won its first NBA Cup in Indianapolis. Jayson Tatum was named MVP of the final.",
+      "url": "https://abcnews.com/US/wireStory/boston-celtics-win-nba-cup-beating-san-antonio-138865937",
+      "src": "AP / ABC News",
+      "img": "https://i.abcnewsfe.com/a/ccc0494a-31f2-4198-9810-84e6cd3ae5da/wirestory_9453cb5ef77efdff771e25972ef51c3b_16x9.jpg?w=1600"
     },
     {
       "league": "NBA",
-      "head": "Celtics enter Cup final fully healthy",
-      "body": "Boston has a clean injury report after beating Atlanta 111-97 in the semifinal, where Jayson Tatum scored 33 with seven threes.",
-      "url": "https://heavy.com/sports/nba/boston-celtics/celtics-spurs-wembanyama-nba-cup-final/",
-      "src": "Heavy",
-      "img": "https://heavy.com/wp-content/uploads/2026/12/jayson-tatum-celtics-clean-injury-report.jpg?quality=65&strip=all"
+      "head": "Paul George leads Boston; Fox hurt for Spurs",
+      "body": "George scored 22 (15 after halftime) and Tatum had 14 and 18 rebounds. Wembanyama had 30 and 14, but De'Aaron Fox left in the third quarter with a right hamstring injury.",
+      "url": "https://www.tpr.org/spurs-vs-celtics-nba-cup-final-2026-score-results",
+      "src": "Texas Public Radio",
+      "img": "https://npr.brightspotcdn.com/dims4/default/23efa79/2147483647/strip/true/crop/3690x1937+0+261/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fd7%2F50a91280455faa90e286ffb302a0%2F2026-12-12t011913z-1529081398-mt1usatoday30568353-rtrmadp-3-nba-emirates-cup-san-antonio-spurs-at-boston-celtics.JPG"
     },
     {
-      "league": "NFL",
-      "head": "Vikings edge Patriots 10-9",
-      "body": "Rookie Jacob Thomas picked off Tommy DeVito in the final minute. It was Minnesota's first Thursday night road win since 1978, despite three Kirk Cousins turnovers.",
-      "url": "https://www.thescore.com/nfl/news/3680943/vikings-hang-on-vs-patriots-for-1-st-thursday-night-road-win-since-1978",
-      "src": "theScore",
-      "img": "https://assets-cms.thescore.com/uploads/image/file/862648/w1280xh720_GettyImages-2309296377.jpg?ts=1796962927"
-    },
-    {
-      "league": "NFL",
-      "head": "DeVito's late pick drops Patriots to 7-6",
-      "body": "DeVito went 16 of 33 for 163 yards with two interceptions and was sacked three times, costing New England ground in the AFC playoff race.",
-      "url": "https://nbcboston.com/news/local/patriots-game-score-vikings-nfl-standings/4063041",
-      "src": "NBC Boston",
-      "img": "https://media.nbcboston.com/2026/12/2026-12-11T025636Z_653338526_MT1USATODAY30561692_RTRMADP_3_NFL-MINNESOTA-VIKINGS-AT-NEW-ENGLAND-PATRIOTS.jpg?quality=85&strip=all&resize=1200%2C675"
+      "league": "COLLEGE",
+      "head": "Army-Navy looks evenly matched",
+      "body": "Navy tries for a third straight win in the rivalry. QBs Jackson Gutierrez (23 rushing TDs) and Cale Hellums (20) carry both offenses.",
+      "url": "https://www.yourvalley.net/stories/army-navy-game-looks-evenly-matched-as-midshipmen-try-to-win-third-straight-in-the-rivalry,748473",
+      "src": "AP",
+      "img": "https://mapi.associatedpress.com/v2/items/1cb52f39eee64495b9db1925f023a588.0/preview/preview.jpg?nfe=true&s=512&wm=false&app=MPK&tag=iid~1cb52f39eee64495b9db1925f023a588!rsn~0!cid~f664d1eade2d4fe8999fbe73a9946fca!orgId~46611!qt~2BxiSQWwBleI!orgNm~Daily%20Independent%20News%20-%20Sun%20(API%20Production%20Key)!role~Preview!mt~photo!fmt~JPEG%20Baseline"
     },
     {
       "league": "COLLEGE",
       "head": "Army-Navy line flips to Navy",
-      "body": "Army opened as a 1.5-point favorite for Saturday's game at MetLife Stadium, but the line has moved to Navy -1.5 with a 37.5 total.",
+      "body": "Army opened as a 1.5-point favorite, but Navy is now favored. Army plays the slowest pace in the country, and the last five meetings averaged 34.4 total points.",
       "url": "https://www.covers.com/ncaaf/army-vs-navy-prediction-picks-odds-early-leans-week-15-2026",
       "src": "Covers",
-      "img": "https://img.covers.com/cms/covers/13521ca5-4949-4a06-872a-b856c2c63492.webp"
+      "img": ""
     },
     {
-      "league": "COLLEGE",
-      "head": "Army-Navy priced as a coin flip",
-      "body": "FanDuel had both teams at -110 on the moneyline for the 127th meeting, with the total at 37.5.",
-      "url": "https://www.si.com/betting/navy-vs-army-prediction-odds-and-key-players-for-college-football-week-15-2026",
-      "src": "Sports Illustrated",
-      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_341,w_4368,h_2457/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m98mprt8v415hngmy9.jpg"
+      "league": "NFL",
+      "head": "Burrow and Higgins will play vs Chiefs",
+      "body": "Cincinnati's QB and WR are set for Sunday. Lions RB Jahmyr Gibbs (ankle) returned to practice, and Bills LB Gregory Rousseau is out vs Green Bay.",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11",
+      "src": "NFL.com",
+      "img": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/blv2c04rcgk5k4gfejyy"
     },
     {
       "league": "NBA",
-      "head": "Curry scores 47 in return from oblique injury",
-      "body": "Stephen Curry came back from a nine-game absence with 47 points as Golden State beat New Orleans 120-119 on Monday.",
-      "url": "https://abc7news.com/post/stephen-curry-returns-9-game-absence-nets-47-warriors-outlast-pelicans/20130436/",
-      "src": "ABC7 News",
-      "img": "https://a.espncdn.com/photo/2026/1208/r1757141_1296x729_16-9.jpg?w=1600"
+      "head": "Heat favored over slumping Knicks",
+      "body": "Miami (15-8) has won five of six, while New York is 1-5 in its last six. OG Anunoby is questionable with a hamstring injury.",
+      "url": "https://www.cbssports.com/betting/news/knicks-heat-prediction-odds-time-2026-nba-picks-saturday-december-12/",
+      "src": "CBS Sports",
+      "img": ""
+    },
+    {
+      "league": "NBA",
+      "head": "Cavaliers try to stop a slide vs Warriors",
+      "body": "Cleveland has lost 7 of its last 10 and allows 121 points a game. Golden State is without Jimmy Butler and Moses Moody.",
+      "url": "https://statz.ai/nba/news/golden-state-warriors-vs-cleveland-cavaliers-prediction-picks-odds-december-12-2026",
+      "src": "Statz",
+      "img": ""
     }
   ],
   "players": {
-    "Victor Wembanyama": {
-      "why": "Averaging 31.6 points, 12.3 rebounds and 3.7 blocks with four straight 30-point games, but questionable tonight with a left knee bruise."
+    "Jackson Gutierrez": {
+      "why": "Navy QB leads the FBS with 23 rushing TDs (1,571 rush yards) and has won three straight starts."
     },
-    "Jayson Tatum": {
-      "why": "Averaging 26.3 points, 7.2 rebounds and 6.7 assists; scored 33 with seven threes in the Cup semifinal."
+    "Cale Hellums": {
+      "why": "Army QB with 20 rushing TDs on 225 carries; Army's whole offense runs through him."
     },
-    "Dylan Harper": {
-      "why": "Questionable with a right ankle sprain after leaving the semifinal early."
+    "OG Anunoby": {
+      "why": "Questionable for the Knicks at Miami with a hamstring injury."
     },
-    "Stephen Curry": {
-      "why": "Scored 47 in his return from a torn oblique on Monday."
+    "De'Aaron Fox": {
+      "why": "Left the NBA Cup final with a right hamstring injury; status for next week unknown."
     }
   }
 }
