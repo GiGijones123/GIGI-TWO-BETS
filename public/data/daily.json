@@ -1,557 +1,374 @@
 {
-  "date": "2026-12-13",
-  "updated": "2026-12-13T12:57:00Z",
-  "label": "Sunday, Dec 13",
+  "date": "2026-12-14",
+  "updated": "2026-12-14T12:50:00Z",
+  "label": "Monday, Dec 14",
   "report": {
-    "headline": "Big NFL Sunday, one small NBA lean",
-    "summary": "Sunday has 13 NFL games, 6 NBA games and 4 NHL games. Most NFL lines have already moved hard on injury and weather news, so the value is gone there; our only bet is a small one on the Pistons to win at Indiana.",
+    "headline": "One small MNF bet: Steelers +6.5",
+    "summary": "Monday has Steelers at Jaguars on Monday Night Football, 11 NBA games and 5 NHL games. Our only bet is a small one on Pittsburgh +6.5 in a rainy, low-scoring game; the NBA lines have already moved on today's injury and rest news, so we pass there.",
     "slate": [
-      "13 NFL games (Week 14)",
-      "6 NBA games",
-      "4 NHL games",
+      "1 NFL game (Monday Night Football)",
+      "11 NBA games",
+      "5 NHL games",
       "No college football today"
     ],
     "picks": [
       {
-        "game": "NBA:DET@IND",
-        "label": "NBA · Pistons at Pacers",
+        "game": "NFL:PIT@JAX",
+        "label": "NFL · Steelers at Jaguars",
         "kind": "spread",
-        "pick": "Pistons to win (moneyline)",
-        "est": 51,
-        "odds": 102,
-        "book": "FanDuel",
+        "pick": "Steelers +6.5",
+        "est": 54,
+        "odds": -108,
+        "book": "BetMGM",
         "up": [
-          "Detroit is 15-8 and Indiana is 9-15. The Pistons are also 9-3 on the road.",
-          "Detroit has gone 6-2 in the eight games Cade Cunningham missed, winning those by 7.9 points on average.",
-          "Indiana is only 5-12 without Tyrese Haliburton, and he is day-to-day with a calf problem.",
-          "At +102 you only need Detroit to win about half the time to break even. DraftKings has Detroit at -104, so FanDuel's price is the better one."
+          "The market is moving toward Pittsburgh. Every book reopened Jacksonville at -6.5, and DraftKings, Circa and BookMaker have since dropped to -6.",
+          "Rain is likely (85% chance, gusts up to 23 mph) and the total has fallen from 40.5 to 37.5. In a low-scoring game, getting 6.5 points is a big cushion.",
+          "Pittsburgh's defense allowed just 15 points total over its last two games and ranks 7th in sacks. The Steelers have covered 13 of their last 20 games.",
+          "Jacksonville scored only 9 points last week, with Trevor Lawrence throwing three interceptions. Both starting tackles Anton Harrison and Walker Little are out for the season, and WR Parker Washington is out."
         ],
         "down": [
-          "Detroit is missing a lot: Cunningham (knee), Jalen Duren (ankle), Paul Reed and Javonte Green are all out, so they are thin on rebounds.",
-          "The line flipped from Detroit -1.5 to Indiana -1.5, so the market has moved against this pick.",
-          "If Haliburton plays, Indiana is much better (4-3 with him). This is a small edge (grade C). Bet small or skip, and pass if the price drops below -105."
+          "Jacksonville is 8-1 against the spread as a home favorite under Liam Coen, winning those games by 20.8 points on average.",
+          "Mason Rudolph is the Steelers' QB, and their offense ranks 23rd in efficiency over the last two games. Jacksonville has the NFL's best run defense by EPA.",
+          "Pittsburgh is 2-4 on the road. This is a small edge (grade C): only take +6.5, and pass if your book only offers +6."
         ]
       }
     ],
     "avoid": [
-      "Browns -3 vs Falcons. Atlanta is down to Andy Dalton at QB with rain and gusty wind in Cleveland, but the line has already moved from Cleveland -1.5 to -3 and the total crashed from 40.5 to 36.5. The good number is gone.",
-      "Bears -16.5 at Miami (moneyline about -1740). The line has jumped about 11 points since it opened. Laying that many points, or that price, has very little value.",
-      "Lions -9.5 vs Titans and Seahawks -9.5 vs Giants. Big favorites in big spreads, and both lines have moved up since they opened. No edge left for either side.",
-      "NHL bets this morning. Only 4 games and no starting goalies confirmed yet, and goalie news moves hockey lines a lot.",
-      "Big Sunday NFL parlays. With 13 games it is tempting to stack legs, but each leg cuts your chance to win and adds the book's fee again."
+      "Under 37.5 on Monday night. The rain is real, but the total already dropped 3 points since it opened. The good number is gone.",
+      "Celtics -10.5 vs Wizards. Boston is resting Paul George and Neemias Queta and Payton Pritchard is out, yet they still lay double digits.",
+      "Heat -7.5 at Chicago and Mavericks -7.5 vs Milwaukee. The Bucks are 5-21 and the Bulls are 10-14, so the favorites look easy, but those prices already reflect that and Kyrie Irving is day-to-day for Dallas.",
+      "NHL bets this morning. Five games and no starting goalies confirmed yet.",
+      "Big NBA parlays. An 11-game slate makes it tempting to stack favorites, but each leg cuts your chance to win and adds the book's fee again."
     ],
     "watch": [
-      "Pacers (5 PM): check Tyrese Haliburton's status before betting the Pistons. If he is cleared, the edge mostly goes away.",
-      "Spurs vs Clippers (7 PM): Victor Wembanyama is day-to-day with a hip issue, and De'Aaron Fox, Tobias Harris and Keldon Johnson are out. San Antonio is -6.5; do not lay the points if Wembanyama sits.",
-      "Lions vs Titans (1 PM): Jahmyr Gibbs (low ankle sprain) is questionable after being limited Friday. If he sits, Sione Vaki gets the carries.",
-      "Chiefs at Bengals (1 PM): Joe Burrow and Tee Higgins came off the injury report and are expected to play. Kansas City is -2.5.",
-      "Raiders vs Chargers (4:05 PM): Brock Bowers (ankle, quad) is questionable, but his coach expects him to play.",
-      "Bills at Packers (8:20 PM): Josh Jacobs is questionable. Christian Watson and Matthew Golden are off the report."
+      "Steelers at Jaguars (8:15 PM): RB Rico Dowdle (illness) and Jaguars RB Bhayshul Tuten (ankle, foot) are questionable. Check the line still says Pittsburgh +6.5 before betting.",
+      "Warriors at Grizzlies (8 PM): Draymond Green (shoulder) and Gary Payton II (knee) are questionable. Golden State is -1.5.",
+      "Timberwolves at Jazz (9 PM): Anthony Edwards and LaMelo Ball are out. Minnesota has fallen from -6.5 to -4.5.",
+      "Bucks at Mavericks (8 PM): Kyrie Irving (thumb) is day-to-day and expected to sit; Kyle Kuzma and Gary Trent Jr. (groin) are day-to-day for Milwaukee.",
+      "Knicks at Rockets (8:30 PM): Houston moved from -3.5 to -4.5. Miles McBride and Jordan Clarkson are out for New York."
     ],
-    "note": "We only bet when the price is better than our honest chance. Today that is one small play. Passing on the rest is part of making money over time."
+    "note": "Yesterday's small Pistons pick lost (Pacers won 122-108). Keep bets small; one bet is enough on a thin Monday."
   },
   "games": [
     {
-      "key": "NFL:ATL@CLE",
-      "id": "atl-cle",
-      "note": "1 PM ET. Andy Dalton starts for Atlanta (Michael Penix Jr. on IR). Falcons 3-9, five straight losses, 14 or fewer points in five straight. Forecast near 49°F, rain likely, wind 15 mph with gusts to 24.",
+      "key": "NFL:PIT@JAX",
+      "id": "pit-jax",
+      "note": "8:15 PM ET, Monday Night Football. Both teams 8-4. Mason Rudolph starts for Pittsburgh. Rain likely, about 68°F, wind 12 mph with gusts to 23.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "CLE -3 (-119) / ATL +3 (-101)",
-          "ml": "CLE -172 / ATL +145",
-          "total": "36.5 (O -104 / U -116)"
+          "spread": "JAX -6.5 (-112) / PIT +6.5 (-107)",
+          "ml": "JAX -285 / PIT +233",
+          "total": "37.5 (O -110 / U -109)"
         },
         {
           "book": "FanDuel",
-          "spread": "CLE -3.5 (+100) / ATL +3.5 (-120)",
-          "ml": "",
-          "total": ""
+          "spread": "JAX -6.5 (-112) / PIT +6.5 (-108)",
+          "ml": "JAX -310 / PIT +250",
+          "total": "39.5 (O -100 / U -120)"
+        },
+        {
+          "book": "BetMGM",
+          "spread": "JAX -6.5 (-110) / PIT +6.5 (-108)",
+          "ml": "JAX -295 / PIT +240",
+          "total": "37.5 (O -108 / U -110)"
         }
       ]
     },
     {
-      "key": "NFL:CHI@MIA",
-      "id": "chi-mia",
-      "note": "1 PM ET. Line opened Chicago -5.5 and has jumped to -16.5. Kyle McCord starts for Miami; RB Ollie Gordon is doubtful.",
+      "key": "NBA:TOR@CHA",
+      "id": "tor-cha",
+      "note": "7 PM. Toronto on a road back-to-back after losing at OKC. Kon Knueppel out for Charlotte. ET",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "CHI -16.5 (-119) / MIA +16.5 (-101)",
-          "ml": "CHI -1740 / MIA +940",
-          "total": "39.5 (O -116 / U -103)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "CHI -16.5 (-115) / MIA +16.5 (-105)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:DEN@NYJ",
-      "id": "den-nyj",
-      "note": "1 PM ET. Opened Denver -5.5, now -3 at DraftKings and -2.5 at FanDuel.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "DEN -3 (-107) / NYJ +3 (-112)",
-          "ml": "DEN -162 / NYJ +137",
-          "total": "42.5 (O -119 / U +100)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "DEN -2.5 (-124) / NYJ +2.5 (+104)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:HOU@WSH",
-      "id": "hou-wsh",
-      "note": "1 PM ET. Houston WR Kayshon Boutte is out and Tank Dell (shoulder) is questionable.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "HOU -3 (-112) / WSH +3 (-107)",
-          "ml": "HOU -155 / WSH +131",
-          "total": "45.5 (O -104 / U -115)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "HOU -2.5 (-132) / WSH +2.5 (+104)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:IND@PHI",
-      "id": "ind-phi",
-      "note": "1 PM ET. Opened Philadelphia -5.5, now -3 or -2.5. Colts WR Alec Pierce is on IR.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "PHI -3 (-102) / IND +3 (-118)",
-          "ml": "PHI -150 / IND +127",
-          "total": "42.5 (O -106 / U -113)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "PHI -2.5 (-116) / IND +2.5 (-104)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:NO@CAR",
-      "id": "no-car",
-      "note": "1 PM ET. Opened Carolina -2.5, now -5.5.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "CAR -5.5 (-108) / NO +5.5 (-111)",
-          "ml": "CAR -252 / NO +208",
-          "total": "45.5 (O -109 / U -111)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "CAR -5.5 (-115) / NO +5.5 (-105)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:TB@BAL",
-      "id": "tb-bal",
-      "note": "1 PM ET. Lamar Jackson and Tyler Huntley are out for the season. Opened Baltimore -6, now -2.5. Ravens WR Rashod Bateman (illness) is doubtful.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "BAL -2.5 (-113) / TB +2.5 (-107)",
-          "ml": "BAL -136 / TB +115",
-          "total": "43.5 (O -107 / U -112)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "BAL -2.5 (-106) / TB +2.5 (-114)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:TEN@DET",
-      "id": "ten-det",
-      "note": "1 PM ET. Jahmyr Gibbs (ankle) is questionable. Highest total of the day at 53.5.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "DET -9.5 (-109) / TEN +9.5 (-110)",
-          "ml": "DET -579 / TEN +433",
-          "total": "53.5 (O -114 / U -105)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "DET -10.5 (-106) / TEN +10.5 (-120)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:KC@CIN",
-      "id": "kc-cin",
-      "note": "1 PM ET. Joe Burrow and Tee Higgins expected to play. Opened Cincinnati -1.5, now Kansas City -2.5. Bengals 4-1 at home.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "KC -2.5 (-117) / CIN +2.5 (-103)",
-          "ml": "KC -138 / CIN +116",
-          "total": "48.5 (O -111 / U -108)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "KC -2.5 (-112) / CIN +2.5 (+108)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:LAC@LV",
-      "id": "lac-lv",
-      "note": "4:05 PM ET. Opened Chargers -5.5, now Raiders -3. Brock Bowers questionable but expected to play; Chargers RB Kimani Vidal out.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "LV -3 (-112) / LAC +3 (-107)",
-          "ml": "LV -178 / LAC +150",
-          "total": "43.5 (O -104 / U -115)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "LV -3.5 (+100) / LAC +3.5 (-128)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:LAR@SF",
-      "id": "lar-sf",
-      "note": "4:25 PM ET. Opened Rams -1.5, now 49ers -5.5.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "SF -5.5 (-108) / LAR +5.5 (-111)",
-          "ml": "SF -250 / LAR +206",
-          "total": "46.5 (O -111 / U -108)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "SF -5.5 (-110) / LAR +5.5 (-110)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:NYG@SEA",
-      "id": "nyg-sea",
-      "note": "4:25 PM ET. J.J. McCarthy at QB for New York. Nabers and Skattebo expected to play. Seattle is 6-1 to the under in its last seven.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "SEA -9.5 (-106) / NYG +9.5 (-113)",
-          "ml": "SEA -466 / NYG +361",
-          "total": "39.5 (O -118 / U -102)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "SEA -9.5 (-111) / NYG +9.5 (-115)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NFL:BUF@GB",
-      "id": "buf-gb",
-      "note": "8:20 PM ET, Sunday night. Opened Green Bay -1.5, now Buffalo -2.5. Josh Jacobs questionable.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "BUF -2.5 (-114) / GB +2.5 (-105)",
-          "ml": "BUF -145 / GB +122",
-          "total": "50.5 (O -113 / U -106)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "BUF -2.5 (-112) / GB +2.5 (-108)",
-          "ml": "",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NBA:BOS@BKN",
-      "id": "bos-bkn",
-      "note": "3 PM ET. Boston (16-8) won the NBA Cup on Friday. Brooklyn 8-15.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "BOS -8.5 (-105) / BKN +8.5 (-115)",
-          "ml": "BOS -310 / BKN +251",
+          "spread": "TOR -1.5 (-108) / CHA +1.5 (-112)",
+          "ml": "TOR -120 / CHA +101",
           "total": "212.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "BOS -8.5 (-115) / BKN +8.5 (-105)",
-          "ml": "BOS -330 / BKN +265",
-          "total": ""
+          "book": "Consensus (FantasyData)",
+          "spread": "TOR -0.5",
+          "ml": "TOR -121 / CHA -102",
+          "total": "209.5"
         }
       ]
     },
     {
-      "key": "NBA:TOR@OKC",
-      "id": "tor-okc",
-      "note": "3:30 PM ET. Toronto 10-13, Oklahoma City 12-12. Opened OKC -5.5.",
+      "key": "NBA:BKN@DET",
+      "id": "bkn-det",
+      "note": "7 PM. Detroit still without Cade Cunningham, Jalen Duren, Paul Reed and Javonte Green. ET",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "OKC -4.5 (-112) / TOR +4.5 (-108)",
-          "ml": "OKC -184 / TOR +154",
-          "total": "223.5"
+          "spread": "DET -8.5 (-106) / BKN +8.5 (-115)",
+          "ml": "DET -325 / BKN +262",
+          "total": "213.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:PHI@ORL",
+      "id": "phi-orl",
+      "note": "7 PM. Jaylen Brown out for Philadelphia; Paolo Banchero and Franz Wagner out for Orlando. ET",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "PHI -2.5 (-106) / ORL +2.5 (-114)",
+          "ml": "PHI -135 / ORL +114",
+          "total": "210.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "OKC -4.5 (-105) / TOR +4.5 (-115)",
-          "ml": "OKC -178 / TOR +148",
-          "total": ""
+          "book": "Consensus (FantasyData)",
+          "spread": "PHI -2.5",
+          "ml": "PHI -143 / ORL +118",
+          "total": "210.5"
         }
       ]
     },
     {
-      "key": "NBA:DET@IND",
-      "id": "det-ind",
-      "note": "5 PM ET. Pistons 15-8 without Cunningham and Duren. Pacers 9-15, Haliburton day-to-day (calf). Line flipped from DET -1.5 to IND -1.5.",
+      "key": "NBA:WSH@BOS",
+      "id": "wsh-bos",
+      "note": "7:30 PM. Boston resting Paul George and Neemias Queta; Payton Pritchard out (personal). ET",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "IND -1.5 (-109) / DET +1.5 (-111)",
-          "ml": "DET -104 / IND -114",
-          "total": "218.5"
+          "spread": "BOS -10.5 (-108) / WSH +10.5 (-112)",
+          "ml": "BOS -423 / WSH +331",
+          "total": "214.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "DET +102 / IND -120",
-          "total": ""
+          "book": "Consensus (FantasyData)",
+          "spread": "BOS -11.5",
+          "ml": "BOS -530 / WSH +389",
+          "total": "212.5"
         }
       ]
     },
     {
-      "key": "NBA:HOU@CHI",
-      "id": "hou-chi",
-      "note": "6 PM ET. Houston 19-5, Chicago 9-14.",
+      "key": "NBA:MIA@CHI",
+      "id": "mia-chi",
+      "note": "8 PM. Norman Powell out for Chicago (hamstring). ET",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "HOU -10.5 (-110) / CHI +10.5 (-110)",
-          "ml": "HOU -448 / CHI +348",
-          "total": "226.5"
+          "spread": "MIA -7.5 (-117) / CHI +7.5 (-103)",
+          "ml": "MIA -300 / CHI +243",
+          "total": "235.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "HOU -450 / CHI +350",
-          "total": ""
+          "book": "Consensus (FantasyData)",
+          "spread": "MIA -7.5",
+          "ml": "MIA -297 / CHI +233",
+          "total": "235.5"
         }
       ]
     },
     {
-      "key": "NBA:LAC@SA",
-      "id": "lac-sa",
-      "note": "7 PM ET. Spurs 20-5 (10-3 at home) but without Fox, Harris and Keldon Johnson; Wembanyama day-to-day (hip). Clippers 5-18, 1-11 on the road.",
+      "key": "NBA:MIL@DAL",
+      "id": "mil-dal",
+      "note": "8 PM. Bucks 5-21 and 1-11 on the road; Myles Turner out. Kyrie Irving day-to-day for Dallas. ET",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "SA -6.5 (-115) / LAC +6.5 (-105)",
-          "ml": "SA -237 / LAC +196",
-          "total": "221.5"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "SA -235 / LAC +194",
-          "total": ""
-        }
-      ]
-    },
-    {
-      "key": "NBA:NO@SAC",
-      "id": "no-sac",
-      "note": "9 PM ET. Kings 3-20, Pelicans 7-18.",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "NO -4.5 (-105) / SAC +4.5 (-115)",
-          "ml": "NO -166 / SAC +140",
+          "spread": "DAL -7.5 (-108) / MIL +7.5 (-112)",
+          "ml": "DAL -279 / MIL +228",
           "total": "231.5"
         },
         {
-          "book": "FanDuel",
-          "spread": "",
-          "ml": "NO -162 / SAC +136",
-          "total": ""
+          "book": "Consensus (FantasyData)",
+          "spread": "DAL -7.5",
+          "ml": "DAL -282 / MIL +225",
+          "total": "229.5"
         }
       ]
     },
     {
-      "key": "NHL:BOS@CAR",
-      "id": "bos-car",
-      "note": "1 PM ET. Carolina a heavy home favorite.",
+      "key": "NBA:GS@MEM",
+      "id": "gs-mem",
+      "note": "8 PM. Draymond Green and Gary Payton II questionable; Jimmy Butler out. Ty Jerome out for Memphis. ET",
       "books": [
         {
+          "book": "DraftKings",
+          "spread": "GS -1.5 (-105) / MEM +1.5 (-115)",
+          "ml": "GS -113 / MEM -104",
+          "total": "224.5"
+        },
+        {
           "book": "Consensus (FantasyData)",
-          "spread": "CAR -1.5",
-          "ml": "CAR -369 / BOS +295",
-          "total": "6.5"
+          "spread": "GS -1.5",
+          "ml": "GS -125 / MEM +103",
+          "total": "224.5"
         }
       ]
     },
     {
-      "key": "NHL:CBJ@NYR",
-      "id": "cbj-nyr",
-      "note": "6 PM ET.",
+      "key": "NBA:NY@HOU",
+      "id": "ny-hou",
+      "note": "8:30 PM. Houston 19-6. Miles McBride and Jordan Clarkson out for New York. ET",
       "books": [
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "NYR -1.5",
-          "ml": "NYR -142 / CBJ +120",
-          "total": "6"
+          "book": "DraftKings",
+          "spread": "HOU -4.5 (-108) / NY +4.5 (-112)",
+          "ml": "HOU -179 / NY +150",
+          "total": "212.5"
         }
       ]
     },
     {
-      "key": "NHL:ANA@TOR",
-      "id": "ana-tor",
-      "note": "7 PM ET.",
+      "key": "NBA:ATL@PHX",
+      "id": "atl-phx",
+      "note": "9 PM. Atlanta without Jalen Johnson, CJ McCollum and Luguentz Dort. ET",
       "books": [
         {
+          "book": "DraftKings",
+          "spread": "PHX -2.5 (-110) / ATL +2.5 (-110)",
+          "ml": "PHX -135 / ATL +114",
+          "total": "223.5"
+        },
+        {
           "book": "Consensus (FantasyData)",
-          "spread": "TOR -1.5",
-          "ml": "TOR -130 / ANA +110",
-          "total": "6.5"
+          "spread": "PHX -0.5",
+          "ml": "PHX -145 / ATL +119",
+          "total": "224.5"
         }
       ]
     },
     {
-      "key": "NHL:TB@STL",
-      "id": "tb-stl",
-      "note": "8 PM ET.",
+      "key": "NBA:MIN@UTAH",
+      "id": "min-utah",
+      "note": "9 PM. Anthony Edwards and LaMelo Ball out for Minnesota; line down from -6.5 to -4.5. ET",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "MIN -4.5 (-112) / UTAH +4.5 (-108)",
+          "ml": "MIN -203 / UTAH +169",
+          "total": "225.5"
+        }
+      ]
+    },
+    {
+      "key": "NBA:NO@LAL",
+      "id": "no-lal",
+      "note": "10 PM. Luka Doncic out for the Lakers (calf). Bennedict Mathurin out for New Orleans. ET",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "LAL -6.5 (-110) / NO +6.5 (-110)",
+          "ml": "LAL -265 / NO +217",
+          "total": "227.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:FLA@PHI",
+      "id": "fla-phi",
+      "note": "7 PM ET. Goalies not confirmed yet.",
       "books": [
         {
           "book": "Consensus (FantasyData)",
-          "spread": "TB -1.5",
-          "ml": "TB -129 / STL +110",
-          "total": "6.5"
+          "spread": "FLA -1.5 / PHI +1.5",
+          "ml": "FLA -137 / PHI +116",
+          "total": "5.5"
         }
       ]
     }
   ],
   "picks": [
     {
-      "game": "NBA:DET@IND",
-      "pick": "Pistons to win",
-      "est": 51,
-      "odds": 102,
-      "book": "FanDuel",
-      "why": "Detroit is 15-8, 9-3 on the road and 6-2 without Cade Cunningham, while Indiana is 5-12 without Haliburton. Small edge only; Duren is also out and Haliburton could return."
+      "game": "NFL:PIT@JAX",
+      "pick": "Steelers +6.5",
+      "est": 54,
+      "odds": -108,
+      "book": "BetMGM",
+      "why": "Sharp books moved from Jacksonville -6.5 to -6, rain should keep scoring low (total 37.5), and Pittsburgh's defense allowed 15 points in its last two games. Small edge only: the Jaguars are 8-1 against the spread as home favorites under Coen."
     }
   ],
   "props": [],
   "news": [
     {
       "league": "NFL",
-      "head": "Vikings edge Patriots 10-9 on Thursday night",
-      "body": "Jordan Mason scored the only touchdown and a late interception of Tommy DeVito sealed it, despite three Kirk Cousins turnovers.",
-      "url": "https://www.thescore.com/nfl/news/3680943",
-      "src": "theScore",
-      "img": "https://assets-cms.thescore.com/uploads/image/file/862648/w1280xh720_GettyImages-2309296377.jpg?ts=1796962927"
-    },
-    {
-      "league": "NFL",
-      "head": "Penix to IR, Dalton starts for Falcons at Cleveland",
-      "body": "Michael Penix Jr. hurt his shoulder against Detroit and is likely done for the season. Andy Dalton starts Sunday.",
-      "url": "https://www.atlantanewsfirst.com/2026/12/09/falcons-quarterback-michael-penix-jr-headed-injured-reserve/",
-      "src": "Atlanta News First",
-      "img": "https://gray-wgcl-prod.gtv-cdn.com/resizer/v2/B2Q2WU3PGRG5JFWDEUXQKRFK6I.jpg?auth=e74cda48d592e73da564b66a5708b461716c20bfeec58df6853c31602783c65a&width=1200&height=600&smart=true"
-    },
-    {
-      "league": "NFL",
-      "head": "Burrow and Higgins set to play vs Chiefs",
-      "body": "Both came off Cincinnati's injury report Friday. Kansas City is a 2.5-point road favorite.",
-      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-      "src": "NBC Sports",
+      "head": "Bills rally from 17 down to beat Packers 40-37",
+      "body": "Josh Allen threw four touchdowns, passed Jim Kelly for the Bills' career record, and ran in the winner with 24 seconds left. Cincinnati also beat Kansas City 30-20.",
+      "url": "https://respectmyregion.com/nfl-week-14-recap-december-13-2026/",
+      "src": "Respect My Region",
       "img": ""
     },
     {
       "league": "NFL",
-      "head": "Gibbs questionable for Lions vs Titans",
-      "body": "Jahmyr Gibbs has a low ankle sprain and was limited Friday. Sione Vaki would lead the backfield if he sits.",
-      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-      "src": "NBC Sports",
-      "img": ""
+      "head": "Browns handle Falcons 27-13 in the rain",
+      "body": "Shedeur Sanders went 30 of 33 for 235 yards and Raheim Sanders ran for 107 yards and two scores. Cleveland is 8-5.",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
+      "src": "ESPN",
+      "img": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873110.png?templateId=espn.com.share.1"
     },
     {
       "league": "NFL",
-      "head": "Giants get Nabers and Skattebo back at Seattle",
-      "body": "Malik Nabers and Cam Skattebo came off the report, and Tyrone Tracy was activated from injured reserve.",
-      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
-      "src": "NBC Sports",
+      "head": "Week 14 winners and losers",
+      "body": "Chicago moved to 11-2 by beating Miami, and Detroit ran for 388 yards without Jahmyr Gibbs to beat Tennessee 31-24.",
+      "url": "https://www.nbcbayarea.com/news/sports/nfl/nfl-week-14-winners-losers-browns-chiefs-bengals-commanders-49ers-rams/4190769/",
+      "src": "NBC Bay Area",
+      "img": "https://media.nbcbayarea.com/2026/12/261213-sanders-mahomes-getty.jpg?quality=85&strip=all&resize=1200%2C675"
+    },
+    {
+      "league": "NFL",
+      "head": "Steelers at Jaguars: can Jacksonville bounce back?",
+      "body": "Both teams are 8-4. The Jaguars lost 27-9 to Chicago last week, and rain is in Monday night's forecast.",
+      "url": "https://www.si.com/betting/steelers-vs-jaguars-score-prediction-for-nfl-week-14-can-jacksonville-bounce-back-01m9f33ze8rb",
+      "src": "Sports Illustrated",
+      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_150,w_5052,h_2841/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m9f35pntbq6ssmjnpv.jpg"
+    },
+    {
+      "league": "NFL",
+      "head": "MNF line drifts toward Pittsburgh",
+      "body": "Jacksonville reopened at -6.5 everywhere; DraftKings, Circa and BookMaker are now at -6 and the total is down to 37.5 from 40.5.",
+      "url": "https://www.bleachernation.com/betting/2026/12/14/steelers-vs-jaguars-odds/",
+      "src": "Bleacher Nation",
       "img": ""
     },
     {
       "league": "NBA",
-      "head": "Spurs short-handed after Cup final loss",
-      "body": "De'Aaron Fox, Tobias Harris and Keldon Johnson are out against the Clippers, and Victor Wembanyama is day-to-day with a hip issue.",
-      "url": "https://www.predictem.com/nba/clippers-vs-spurs-odds-nba-pick-prediction-tonight/",
-      "src": "Predictem",
-      "img": ""
+      "head": "Warriors vs Grizzlies: 8 players ruled out",
+      "body": "Jimmy Butler, Moses Moody and Kristaps Porzingis are out for Golden State, with Draymond Green and Gary Payton II questionable.",
+      "url": "https://athlonsports.com/nba/memphis-grizzlies/golden-state-warriors-vs-memphis-grizzlies-injury-report-december-14-2026",
+      "src": "Athlon Sports",
+      "img": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxMTEyOTc2/ty-jerome-grizzlies.jpg?profile=share16-9"
     },
     {
       "league": "NBA",
-      "head": "Pistons without Cunningham and Duren at Indiana",
-      "body": "Detroit is 6-2 without Cade Cunningham this season. Tyrese Haliburton is day-to-day for the Pacers.",
-      "url": "https://www.predictem.com/nba/pistons-vs-pacers-prediction-nba-odds-pick-for-dec-13/",
-      "src": "Predictem",
+      "head": "Celtics rest Paul George vs Wizards",
+      "body": "Boston lists George and Neemias Queta out for rest and Payton Pritchard out for personal reasons. Minnesota is also without Anthony Edwards and LaMelo Ball at Utah.",
+      "url": "https://www.espn.com/nba/injuries",
+      "src": "ESPN",
       "img": ""
+    },
+    {
+      "league": "NFL",
+      "head": "Chargers fire OC Mike McDaniel",
+      "body": "Los Angeles fell to 1-11 and was eliminated from the playoffs. Quarterbacks coach Shane Day takes over play-calling.",
+      "url": "https://www.hawaiitribune-herald.com/2026/12/08/sports/chargers-fire-oc-mike-mcdaniel-after-falling-to-1-11-and-out-of-playoff-contention/",
+      "src": "Associated Press",
+      "img": "https://www.hawaiitribune-herald.com/wp-content/uploads/sites/6/2026/12/web1_USATSI_30249151.jpg"
     }
   ],
   "players": {
-    "Andy Dalton": {
-      "why": "Starting for Atlanta with Penix on IR. In relief last week he went 23 of 40 for 253 yards, 1 TD and 2 INTs."
+    "Mason Rudolph": {
+      "why": "Pittsburgh's starter (Aaron Rodgers was benched and waived). Two straight wins, but the offense ranks 23rd in EPA per play over those games."
     },
-    "Shedeur Sanders": {
-      "why": "Cleveland's starter after Deshaun Watson's season-ending injury. Went 14 of 21 for 209 yards and 2 TDs last week."
+    "Trevor Lawrence": {
+      "why": "Threw three interceptions with four turnovers in last week's 27-9 loss to Chicago; both starting tackles are out for the season."
     },
-    "Joe Burrow": {
-      "why": "Off the injury report and expected to play vs Kansas City. Cincinnati leads the NFL in pass rate (64.3%)."
+    "Rico Dowdle": {
+      "why": "Questionable with an illness; cleared the concussion protocol."
     },
-    "Jahmyr Gibbs": {
-      "why": "Questionable with a low ankle sprain; limited in Friday's practice."
+    "Kyrie Irving": {
+      "why": "Day-to-day with a thumb injury and expected to sit against Milwaukee."
     },
-    "Victor Wembanyama": {
-      "why": "Day-to-day with a hip issue. San Antonio outscores teams by 10.3 points a game when he plays."
+    "Draymond Green": {
+      "why": "Questionable with a right shoulder impingement at Memphis."
     },
-    "Tyrese Haliburton": {
-      "why": "Day-to-day (calf). Indiana is 4-3 with him and 5-12 without him."
+    "Anthony Edwards": {
+      "why": "Out (knee), expected back around Dec 21."
     }
   }
 }
