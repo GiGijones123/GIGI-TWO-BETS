@@ -1,374 +1,394 @@
 {
-  "date": "2026-12-14",
-  "updated": "2026-12-14T12:50:00Z",
-  "label": "Monday, Dec 14",
+  "date": "2026-12-15",
+  "updated": "2026-12-15T12:54:03Z",
+  "label": "Tuesday, Dec 15",
   "report": {
-    "headline": "One small MNF bet: Steelers +6.5",
-    "summary": "Monday has Steelers at Jaguars on Monday Night Football, 11 NBA games and 5 NHL games. Our only bet is a small one on Pittsburgh +6.5 in a rainy, low-scoring game; the NBA lines have already moved on today's injury and rest news, so we pass there.",
+    "headline": "One small bowl bet: Kennesaw St +7",
+    "summary": "Tuesday has two early bowl games, 2 NBA games and 11 NHL games. Our only bet is a small one on Kennesaw State +7 against a Tulsa team missing its starting QB; the NBA and NHL prices look fair or are still waiting on injury and goalie news, so we pass there.",
     "slate": [
-      "1 NFL game (Monday Night Football)",
-      "11 NBA games",
-      "5 NHL games",
-      "No college football today"
+      "2 college bowl games",
+      "2 NBA games",
+      "11 NHL games",
+      "No NFL today"
     ],
     "picks": [
       {
-        "game": "NFL:PIT@JAX",
-        "label": "NFL · Steelers at Jaguars",
+        "game": "COLLEGE:KENN@TLSA",
+        "label": "College · Kennesaw State vs Tulsa (Salute to Veterans Bowl)",
         "kind": "spread",
-        "pick": "Steelers +6.5",
+        "pick": "Kennesaw State +7",
         "est": 54,
         "odds": -108,
-        "book": "BetMGM",
+        "book": "DraftKings",
         "up": [
-          "The market is moving toward Pittsburgh. Every book reopened Jacksonville at -6.5, and DraftKings, Circa and BookMaker have since dropped to -6.",
-          "Rain is likely (85% chance, gusts up to 23 mph) and the total has fallen from 40.5 to 37.5. In a low-scoring game, getting 6.5 points is a big cushion.",
-          "Pittsburgh's defense allowed just 15 points total over its last two games and ranks 7th in sacks. The Steelers have covered 13 of their last 20 games.",
-          "Jacksonville scored only 9 points last week, with Trevor Lawrence throwing three interceptions. Both starting tackles Anton Harrison and Walker Little are out for the season, and WR Parker Washington is out."
+          "Tulsa's starting QB Baylor Hayes (2,492 yards, 22 TD) is in the transfer portal and won't play. Backup Dexter Williams II has thrown only 34 passes this season and has a negative EPA per dropback.",
+          "Tulsa also loses starting cornerbacks Tyson Williams and Devin Robinson to the portal, and offensive tackles JaQuan Adams and Cam East are hurt.",
+          "Kennesaw State is mostly intact and comes in hot: the Owls started 1-6 and won their last five games, with Landon Varnes playing well at QB.",
+          "DraftKings still offers +7 while BetMGM is at +6.5 and Circa is at +5.5, so +7 is the best number on the board."
         ],
         "down": [
-          "Jacksonville is 8-1 against the spread as a home favorite under Liam Coen, winning those games by 20.8 points on average.",
-          "Mason Rudolph is the Steelers' QB, and their offense ranks 23rd in efficiency over the last two games. Jacksonville has the NFL's best run defense by EPA.",
-          "Pittsburgh is 2-4 on the road. This is a small edge (grade C): only take +6.5, and pass if your book only offers +6."
+          "The market already moved toward Kennesaw State because of the QB news, so much of the value is priced in.",
+          "Tulsa played a tougher schedule and gained more yards per play this season, and Kennesaw State's offense ranks 96th in explosive plays.",
+          "Small edge (grade C). Only bet it at +7; at +6.5 or worse, pass."
         ]
       }
     ],
     "avoid": [
-      "Under 37.5 on Monday night. The rain is real, but the total already dropped 3 points since it opened. The good number is gone.",
-      "Celtics -10.5 vs Wizards. Boston is resting Paul George and Neemias Queta and Payton Pritchard is out, yet they still lay double digits.",
-      "Heat -7.5 at Chicago and Mavericks -7.5 vs Milwaukee. The Bucks are 5-21 and the Bulls are 10-14, so the favorites look easy, but those prices already reflect that and Kyrie Irving is day-to-day for Dallas.",
-      "NHL bets this morning. Five games and no starting goalies confirmed yet.",
-      "Big NBA parlays. An 11-game slate makes it tempting to stack favorites, but each leg cuts your chance to win and adds the book's fee again."
+      "North Texas -11.5 vs Buffalo. Buffalo's 9-4 record is soft, but North Texas's starting QB Tayven Jackson (collarbone) is questionable and the Mean Green are 4-16 all time in bowls. Laying double digits with a QB question is not worth it.",
+      "Spurs -4.5 at Cleveland. The Spurs are 21-5 but De'Aaron Fox is out for several weeks with a hamstring strain and they are 1-5 against the spread in their last six. The price looks fair.",
+      "Devils -225 vs Rangers. New Jersey has won 10 straight, but that is a heavy price and starting goalies are not confirmed.",
+      "NHL bets this morning. Eleven games and no confirmed starting goalies yet.",
+      "Parlays of NHL favorites like Carolina -250, New Jersey -225 and Minnesota -198. Each leg adds the book's fee and one upset kills the ticket."
     ],
     "watch": [
-      "Steelers at Jaguars (8:15 PM): RB Rico Dowdle (illness) and Jaguars RB Bhayshul Tuten (ankle, foot) are questionable. Check the line still says Pittsburgh +6.5 before betting.",
-      "Warriors at Grizzlies (8 PM): Draymond Green (shoulder) and Gary Payton II (knee) are questionable. Golden State is -1.5.",
-      "Timberwolves at Jazz (9 PM): Anthony Edwards and LaMelo Ball are out. Minnesota has fallen from -6.5 to -4.5.",
-      "Bucks at Mavericks (8 PM): Kyrie Irving (thumb) is day-to-day and expected to sit; Kyle Kuzma and Gary Trent Jr. (groin) are day-to-day for Milwaukee.",
-      "Knicks at Rockets (8:30 PM): Houston moved from -3.5 to -4.5. Miles McBride and Jordan Clarkson are out for New York."
+      "Kennesaw State vs Tulsa (5:30 PM): Kennesaw State's usual starter Rickie Collins has missed three games, but Landon Varnes is expected to play either way. Check DraftKings still says +7.",
+      "Buffalo vs North Texas (9 PM): watch whether North Texas QB Tayven Jackson (collarbone, questionable) plays. The total is 57.5 at DraftKings and BetMGM.",
+      "Nuggets at Trail Blazers (11 PM): Damian Lillard (calf) is doubtful and Toumani Camara (illness) is questionable for Portland; Jrue Holiday and Shaedon Sharpe are out. One preview has the total moving up from 230.5 to 232.5; Portland games have gone over 232.5 only once in seven since Lillard got hurt.",
+      "Spurs at Cavaliers (8 PM): Dylan Harper (ankle) is questionable for San Antonio.",
+      "Panthers at Bruins (7 PM): Matthew Tkachuk and David Pastrnak are both out."
     ],
-    "note": "Yesterday's small Pistons pick lost (Pacers won 122-108). Keep bets small; one bet is enough on a thin Monday."
+    "note": "One bet on a Tuesday is fine. Waiting for a good number is how you stay ahead over time."
   },
   "games": [
     {
-      "key": "NFL:PIT@JAX",
-      "id": "pit-jax",
-      "note": "8:15 PM ET, Monday Night Football. Both teams 8-4. Mason Rudolph starts for Pittsburgh. Rain likely, about 68°F, wind 12 mph with gusts to 23.",
+      "key": "COLLEGE:KENN@TLSA",
+      "id": "kenn-tlsa",
+      "note": "5:30 PM ET, ESPN. Salute to Veterans Bowl at Cramton Bowl, Montgomery, AL. Kennesaw State 6-6 (won last 5), Tulsa 7-5. Tulsa QB Baylor Hayes out (transfer portal). Dry, low 40s, light wind.",
       "books": [
         {
           "book": "DraftKings",
-          "spread": "JAX -6.5 (-112) / PIT +6.5 (-107)",
-          "ml": "JAX -285 / PIT +233",
-          "total": "37.5 (O -110 / U -109)"
-        },
-        {
-          "book": "FanDuel",
-          "spread": "JAX -6.5 (-112) / PIT +6.5 (-108)",
-          "ml": "JAX -310 / PIT +250",
-          "total": "39.5 (O -100 / U -120)"
+          "spread": "TLSA -7 (-112) / KENN +7 (-108)",
+          "ml": "TLSA -290 / KENN +235",
+          "total": "53.5 (O -110 / U -110)"
         },
         {
           "book": "BetMGM",
-          "spread": "JAX -6.5 (-110) / PIT +6.5 (-108)",
-          "ml": "JAX -295 / PIT +240",
-          "total": "37.5 (O -108 / U -110)"
-        }
-      ]
-    },
-    {
-      "key": "NBA:TOR@CHA",
-      "id": "tor-cha",
-      "note": "7 PM. Toronto on a road back-to-back after losing at OKC. Kon Knueppel out for Charlotte. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "TOR -1.5 (-108) / CHA +1.5 (-112)",
-          "ml": "TOR -120 / CHA +101",
-          "total": "212.5"
+          "spread": "TLSA -6.5 / KENN +6.5 (-110)",
+          "ml": "TLSA -235 / KENN +200",
+          "total": "53.5 (O -110 / U -110)"
         },
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "TOR -0.5",
-          "ml": "TOR -121 / CHA -102",
-          "total": "209.5"
+          "book": "Circa",
+          "spread": "TLSA -5.5",
+          "ml": "",
+          "total": "53.5"
         }
       ]
     },
     {
-      "key": "NBA:BKN@DET",
-      "id": "bkn-det",
-      "note": "7 PM. Detroit still without Cade Cunningham, Jalen Duren, Paul Reed and Javonte Green. ET",
+      "key": "COLLEGE:BUFF@UNT",
+      "id": "buff-unt",
+      "note": "9 PM ET, ESPN. Frisco Football Classic at Ford Center, Frisco, TX (indoors). Buffalo 9-4, North Texas 8-5. North Texas QB Tayven Jackson (collarbone) questionable.",
       "books": [
         {
-          "book": "DraftKings",
-          "spread": "DET -8.5 (-106) / BKN +8.5 (-115)",
-          "ml": "DET -325 / BKN +262",
-          "total": "213.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:PHI@ORL",
-      "id": "phi-orl",
-      "note": "7 PM. Jaylen Brown out for Philadelphia; Paolo Banchero and Franz Wagner out for Orlando. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "PHI -2.5 (-106) / ORL +2.5 (-114)",
-          "ml": "PHI -135 / ORL +114",
-          "total": "210.5"
+          "book": "BetMGM",
+          "spread": "UNT -11.5 / BUFF +11.5",
+          "ml": "UNT -450",
+          "total": "57.5 (O -110 / U -108)"
         },
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "PHI -2.5",
-          "ml": "PHI -143 / ORL +118",
-          "total": "210.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:WSH@BOS",
-      "id": "wsh-bos",
-      "note": "7:30 PM. Boston resting Paul George and Neemias Queta; Payton Pritchard out (personal). ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "BOS -10.5 (-108) / WSH +10.5 (-112)",
-          "ml": "BOS -423 / WSH +331",
-          "total": "214.5"
+          "book": "BetRivers",
+          "spread": "UNT -12.5 (-110)",
+          "ml": "",
+          "total": ""
         },
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "BOS -11.5",
-          "ml": "BOS -530 / WSH +389",
-          "total": "212.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:MIA@CHI",
-      "id": "mia-chi",
-      "note": "8 PM. Norman Powell out for Chicago (hamstring). ET",
-      "books": [
-        {
           "book": "DraftKings",
-          "spread": "MIA -7.5 (-117) / CHI +7.5 (-103)",
-          "ml": "MIA -300 / CHI +243",
-          "total": "235.5"
+          "spread": "",
+          "ml": "",
+          "total": "57.5 (O -108)"
         },
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "MIA -7.5",
-          "ml": "MIA -297 / CHI +233",
-          "total": "235.5"
+          "book": "Caesars",
+          "spread": "",
+          "ml": "BUFF +360",
+          "total": ""
         }
       ]
     },
     {
-      "key": "NBA:MIL@DAL",
-      "id": "mil-dal",
-      "note": "8 PM. Bucks 5-21 and 1-11 on the road; Myles Turner out. Kyrie Irving day-to-day for Dallas. ET",
+      "key": "NBA:SA@CLE",
+      "id": "sa-cle",
+      "note": "8 PM ET, NBC/Peacock. Spurs 21-5, Cavaliers 10-15 (lost 3 straight). Spurs without De'Aaron Fox, Keldon Johnson and Jayden Quaintance; Dylan Harper questionable.",
       "books": [
         {
-          "book": "DraftKings",
-          "spread": "DAL -7.5 (-108) / MIL +7.5 (-112)",
-          "ml": "DAL -279 / MIL +228",
-          "total": "231.5"
+          "book": "BetMGM",
+          "spread": "SA -4.5 (-112) / CLE +4.5 (-105)",
+          "ml": "SA -200 / CLE +160",
+          "total": "226.5 (O -112 / U -105)"
         },
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "DAL -7.5",
-          "ml": "DAL -282 / MIL +225",
-          "total": "229.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:GS@MEM",
-      "id": "gs-mem",
-      "note": "8 PM. Draymond Green and Gary Payton II questionable; Jimmy Butler out. Ty Jerome out for Memphis. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "GS -1.5 (-105) / MEM +1.5 (-115)",
-          "ml": "GS -113 / MEM -104",
-          "total": "224.5"
-        },
-        {
-          "book": "Consensus (FantasyData)",
-          "spread": "GS -1.5",
-          "ml": "GS -125 / MEM +103",
-          "total": "224.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:NY@HOU",
-      "id": "ny-hou",
-      "note": "8:30 PM. Houston 19-6. Miles McBride and Jordan Clarkson out for New York. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "HOU -4.5 (-108) / NY +4.5 (-112)",
-          "ml": "HOU -179 / NY +150",
-          "total": "212.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:ATL@PHX",
-      "id": "atl-phx",
-      "note": "9 PM. Atlanta without Jalen Johnson, CJ McCollum and Luguentz Dort. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "PHX -2.5 (-110) / ATL +2.5 (-110)",
-          "ml": "PHX -135 / ATL +114",
-          "total": "223.5"
-        },
-        {
-          "book": "Consensus (FantasyData)",
-          "spread": "PHX -0.5",
-          "ml": "PHX -145 / ATL +119",
-          "total": "224.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:MIN@UTAH",
-      "id": "min-utah",
-      "note": "9 PM. Anthony Edwards and LaMelo Ball out for Minnesota; line down from -6.5 to -4.5. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "MIN -4.5 (-112) / UTAH +4.5 (-108)",
-          "ml": "MIN -203 / UTAH +169",
-          "total": "225.5"
-        }
-      ]
-    },
-    {
-      "key": "NBA:NO@LAL",
-      "id": "no-lal",
-      "note": "10 PM. Luka Doncic out for the Lakers (calf). Bennedict Mathurin out for New Orleans. ET",
-      "books": [
-        {
-          "book": "DraftKings",
-          "spread": "LAL -6.5 (-110) / NO +6.5 (-110)",
-          "ml": "LAL -265 / NO +217",
+          "book": "FanDuel",
+          "spread": "SA -4.5",
+          "ml": "SA -200 / CLE +168",
           "total": "227.5"
         }
       ]
     },
     {
-      "key": "NHL:FLA@PHI",
-      "id": "fla-phi",
-      "note": "7 PM ET. Goalies not confirmed yet.",
+      "key": "NBA:DEN@POR",
+      "id": "den-por",
+      "note": "11 PM ET, NBC/Peacock. Nuggets 13-10, Trail Blazers 15-10. Portland without Jrue Holiday and Shaedon Sharpe, Lillard doubtful, Camara questionable.",
       "books": [
         {
-          "book": "Consensus (FantasyData)",
-          "spread": "FLA -1.5 / PHI +1.5",
-          "ml": "FLA -137 / PHI +116",
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "DEN -121",
+          "total": ""
+        },
+        {
+          "book": "Consensus",
+          "spread": "DEN -1.5 (-114) / POR +1.5 (-106)",
+          "ml": "DEN -124 / POR +105",
+          "total": "230.5 to 232.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:FLA@BOS",
+      "id": "fla-bos",
+      "note": "7 PM ET, TNT. Tkachuk (FLA) and Pastrnak (BOS) out.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "BOS -122",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:CGY@BUF",
+      "id": "cgy-buf",
+      "note": "7 PM ET.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "BUF -155",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:NYR@NJ",
+      "id": "nyr-nj",
+      "note": "7 PM ET. Devils 25-8-0 on a 10-game win streak; Bratt and Rodrigues may return.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "NJ -225 / NYR +185",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:TB@PIT",
+      "id": "tb-pit",
+      "note": "7 PM ET. Kucherov, Cirelli and Hagel could return for Tampa Bay.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "TB -135",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:CAR@CBJ",
+      "id": "car-cbj",
+      "note": "7 PM ET. Carolina leads the NHL.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "CAR -250",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:LA@DET",
+      "id": "la-det",
+      "note": "7:30 PM ET, ESPN+/Hulu.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "LA -118",
           "total": "5.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:WPG@STL",
+      "id": "wpg-stl",
+      "note": "8 PM ET. Blues 12-6-1 at home, Jets 7-8-3 on the road.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "STL -125",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:SEA@NSH",
+      "id": "sea-nsh",
+      "note": "8 PM ET.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "NSH -185",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:TOR@MIN",
+      "id": "tor-min",
+      "note": "8 PM ET. Wild first in the Central but without Kirill Kaprizov (lower body).",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "MIN -198",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:NYI@UTAH",
+      "id": "nyi-utah",
+      "note": "9 PM ET.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "UTAH -130",
+          "total": "6.5"
+        }
+      ]
+    },
+    {
+      "key": "NHL:WSH@DAL",
+      "id": "wsh-dal",
+      "note": "9:30 PM ET, TNT. Ovechkin's last regular-season trip to Dallas.",
+      "books": [
+        {
+          "book": "DraftKings",
+          "spread": "",
+          "ml": "DAL -135",
+          "total": "6.5"
         }
       ]
     }
   ],
   "picks": [
     {
-      "game": "NFL:PIT@JAX",
-      "pick": "Steelers +6.5",
+      "game": "COLLEGE:KENN@TLSA",
+      "pick": "Kennesaw State +7",
       "est": 54,
       "odds": -108,
-      "book": "BetMGM",
-      "why": "Sharp books moved from Jacksonville -6.5 to -6, rain should keep scoring low (total 37.5), and Pittsburgh's defense allowed 15 points in its last two games. Small edge only: the Jaguars are 8-1 against the spread as home favorites under Coen."
+      "book": "DraftKings",
+      "why": "Tulsa is without its starting QB and both starting cornerbacks, while Kennesaw State has won five straight. Only at +7."
     }
   ],
   "props": [],
   "news": [
     {
-      "league": "NFL",
-      "head": "Bills rally from 17 down to beat Packers 40-37",
-      "body": "Josh Allen threw four touchdowns, passed Jim Kelly for the Bills' career record, and ran in the winner with 24 seconds left. Cincinnati also beat Kansas City 30-20.",
-      "url": "https://respectmyregion.com/nfl-week-14-recap-december-13-2026/",
-      "src": "Respect My Region",
-      "img": ""
-    },
-    {
-      "league": "NFL",
-      "head": "Browns handle Falcons 27-13 in the rain",
-      "body": "Shedeur Sanders went 30 of 33 for 235 yards and Raheim Sanders ran for 107 yards and two scores. Cleveland is 8-5.",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
-      "src": "ESPN",
-      "img": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873110.png?templateId=espn.com.share.1"
-    },
-    {
-      "league": "NFL",
-      "head": "Week 14 winners and losers",
-      "body": "Chicago moved to 11-2 by beating Miami, and Detroit ran for 388 yards without Jahmyr Gibbs to beat Tennessee 31-24.",
-      "url": "https://www.nbcbayarea.com/news/sports/nfl/nfl-week-14-winners-losers-browns-chiefs-bengals-commanders-49ers-rams/4190769/",
-      "src": "NBC Bay Area",
-      "img": "https://media.nbcbayarea.com/2026/12/261213-sanders-mahomes-getty.jpg?quality=85&strip=all&resize=1200%2C675"
-    },
-    {
-      "league": "NFL",
-      "head": "Steelers at Jaguars: can Jacksonville bounce back?",
-      "body": "Both teams are 8-4. The Jaguars lost 27-9 to Chicago last week, and rain is in Monday night's forecast.",
-      "url": "https://www.si.com/betting/steelers-vs-jaguars-score-prediction-for-nfl-week-14-can-jacksonville-bounce-back-01m9f33ze8rb",
-      "src": "Sports Illustrated",
-      "img": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_150,w_5052,h_2841/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m9f35pntbq6ssmjnpv.jpg"
-    },
-    {
-      "league": "NFL",
-      "head": "MNF line drifts toward Pittsburgh",
-      "body": "Jacksonville reopened at -6.5 everywhere; DraftKings, Circa and BookMaker are now at -6 and the total is down to 37.5 from 40.5.",
-      "url": "https://www.bleachernation.com/betting/2026/12/14/steelers-vs-jaguars-odds/",
-      "src": "Bleacher Nation",
-      "img": ""
+      "league": "NBA",
+      "head": "Fox out several weeks with hamstring strain",
+      "body": "De'Aaron Fox hurt his right hamstring in the Spurs' NBA Cup final loss to Boston, and the Spurs gave no return date after an MRI.",
+      "url": "https://www.tsn.ca/nba/article/report-spurs-fox-to-miss-several-weeks-with-hamstring-strain-n1-50773886/",
+      "src": "TSN",
+      "img": "https://www.tsn.ca/resizer/v2/LA7L6MO2MIDKBG7BDOT2R5OGGY.jpg?smart=true&auth=18707ca7fe052dd62ddf1aff0a4bd69123b50736557979980276eb43b78939bf&width=1200&height=630"
     },
     {
       "league": "NBA",
-      "head": "Warriors vs Grizzlies: 8 players ruled out",
-      "body": "Jimmy Butler, Moses Moody and Kristaps Porzingis are out for Golden State, with Draymond Green and Gary Payton II questionable.",
-      "url": "https://athlonsports.com/nba/memphis-grizzlies/golden-state-warriors-vs-memphis-grizzlies-injury-report-december-14-2026",
-      "src": "Athlon Sports",
-      "img": "https://athlonsports.com/.image/MjY6MDAwMDAwMDAxMTEyOTc2/ty-jerome-grizzlies.jpg?profile=share16-9"
+      "head": "Celtics beat Spurs 94-84 to win NBA Cup",
+      "body": "Boston won the NBA Cup final on Friday. Fox left the game with the hamstring injury and did not return.",
+      "url": "https://surprisesports.com/news/deaaron-fox-hamstring-injury-nba-cup-final-2026/",
+      "src": "Surprise Sports",
+      "img": "https://surprisesports.com/wp-content/uploads/ssai-newsroom/post-378645-293f61d253cb501c267976ed9c34185beaa7aa3c63e9d04e5a9a19031e3239b7.jpg"
     },
     {
-      "league": "NBA",
-      "head": "Celtics rest Paul George vs Wizards",
-      "body": "Boston lists George and Neemias Queta out for rest and Payton Pritchard out for personal reasons. Minnesota is also without Anthony Edwards and LaMelo Ball at Utah.",
-      "url": "https://www.espn.com/nba/injuries",
-      "src": "ESPN",
+      "league": "NHL",
+      "head": "Devils win 10th straight, beat Bruins 5-3",
+      "body": "Timo Meier scored on the power play and short-handed, and Jack and Luke Hughes scored 36 seconds apart. New Jersey hosts the Rangers tonight.",
+      "url": "https://www.thescore.com/nhl/news/3682117",
+      "src": "theScore",
+      "img": "https://assets-cms.thescore.com/uploads/image/file/862871/w1280xh720_GettyImages-2309531213.jpg?ts=1797110147"
+    },
+    {
+      "league": "NHL",
+      "head": "Wild put Kaprizov on injured reserve",
+      "body": "Kirill Kaprizov will miss at least a week with a lower-body injury, just as Minnesota got Quinn Hughes back. The Wild host Toronto tonight.",
+      "url": "https://dailyfaceoff.com/news/minesota-wild-kirill-kaprizov-out-week-lower-body-injury-nhl-news",
+      "src": "Daily Faceoff",
+      "img": "https://www.dailyfaceoff.com/_next/image?url=https://publish.dailyfaceoff.com/wp-content/uploads/2026/11/2026-11-20T022532Z_1075355843_MT1USATODAY30388179_RTRMADP_3_NHL-MINNESOTA-WILD-AT-CALGARY-FLAMES-scaled.jpg&w=1200&q=75"
+    },
+    {
+      "league": "NHL",
+      "head": "Pastrnak back on injured reserve",
+      "body": "The Bruins captain's lower-body injury from Nov. 27 has lingered, and he is out again. Boston hosts Florida tonight.",
+      "url": "https://boston.com/sports/boston-bruins/2026/12/09/david-pastrnak-injury-update-nhl-hockey-boston-bruins-injured-reserve",
+      "src": "Boston.com",
+      "img": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/Bruins_Hockey_37855-6b19d285b1ff3-768x432.jpg"
+    },
+    {
+      "league": "NHL",
+      "head": "Rangers trade for Ryan McLeod",
+      "body": "Buffalo sent center Ryan McLeod to the Rangers for defenseman Braden Schneider. McLeod had eight points in 28 games with the Sabres.",
+      "url": "https://nhl.com/news/buffalo-sabres-trade-ryan-mcleod-to-new-york-rangers-for-braden-schneider",
+      "src": "NHL.com",
+      "img": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/jxzjnjwsjayfogslpfpg.jpg"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Tulsa QB Baylor Hayes enters transfer portal",
+      "body": "The two-year starter is leaving, so former Kennesaw State QB Dexter Williams II starts against his old team in tonight's Salute to Veterans Bowl.",
+      "url": "https://heavy.com/sports/college-football/tulsa-qb-baylor-hayes-makes-major-transfer-decision/",
+      "src": "Heavy",
+      "img": "https://heavy.com/wp-content/uploads/2026/12/oklahoma-state-v-tulsa-tulsa-ok-september-05-quarterback-baylor-hayes.jpg?resize=1024,721"
+    },
+    {
+      "league": "COLLEGE",
+      "head": "Frisco Football Classic: Buffalo vs North Texas",
+      "body": "North Texas is an 11.5-point favorite, and its starting QB Tayven Jackson (collarbone) is questionable after missing games since Week 11.",
+      "url": "https://www.cbssports.com/betting/news/buffalo-north-texas-odds-prediction-time-2026-frisco-football-classic-picks/",
+      "src": "CBS Sports",
       "img": ""
-    },
-    {
-      "league": "NFL",
-      "head": "Chargers fire OC Mike McDaniel",
-      "body": "Los Angeles fell to 1-11 and was eliminated from the playoffs. Quarterbacks coach Shane Day takes over play-calling.",
-      "url": "https://www.hawaiitribune-herald.com/2026/12/08/sports/chargers-fire-oc-mike-mcdaniel-after-falling-to-1-11-and-out-of-playoff-contention/",
-      "src": "Associated Press",
-      "img": "https://www.hawaiitribune-herald.com/wp-content/uploads/sites/6/2026/12/web1_USATSI_30249151.jpg"
     }
   ],
   "players": {
-    "Mason Rudolph": {
-      "why": "Pittsburgh's starter (Aaron Rodgers was benched and waived). Two straight wins, but the offense ranks 23rd in EPA per play over those games."
+    "Dexter Williams II": {
+      "why": "Starts for Tulsa in place of Baylor Hayes; only 34 pass attempts this season."
     },
-    "Trevor Lawrence": {
-      "why": "Threw three interceptions with four turnovers in last week's 27-9 loss to Chicago; both starting tackles are out for the season."
+    "Landon Varnes": {
+      "why": "Kennesaw State QB during its five-game win streak: 7 TD, 1 INT."
     },
-    "Rico Dowdle": {
-      "why": "Questionable with an illness; cleared the concussion protocol."
+    "Boogie Woods III": {
+      "why": "Kennesaw State RB with 10 rushing TDs at 5.48 yards a carry."
     },
-    "Kyrie Irving": {
-      "why": "Day-to-day with a thumb injury and expected to sit against Milwaukee."
+    "Chance Morrow": {
+      "why": "Buffalo's top target: led the MAC with 116 targets and 10 TD catches; North Texas's pass defense is leaky."
     },
-    "Draymond Green": {
-      "why": "Questionable with a right shoulder impingement at Memphis."
+    "Victor Wembanyama": {
+      "why": "Carries more of the load with De'Aaron Fox out; DraftKings has 33+ points at -107."
     },
-    "Anthony Edwards": {
-      "why": "Out (knee), expected back around Dec 21."
+    "Donovan Mitchell": {
+      "why": "Cleveland has lost 3 straight and 7 of 8; DraftKings has 25+ points at -118."
+    },
+    "Nikola Jokic": {
+      "why": "About 24 points, 11 rebounds and 9 assists a game; faces a Portland team missing Holiday, Sharpe and likely Lillard."
+    },
+    "Deni Avdija": {
+      "why": "Portland's top scorer at 24 points and 6.2 assists a game with the guards out."
     }
   }
 }
